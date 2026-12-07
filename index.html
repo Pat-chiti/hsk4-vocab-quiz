@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>HSK 4 · แบบฝึกหัดคำศัพท์ 1,000 คำ</title>
+  <title>HSK Vocab with Sunny</title>
   <script>
     try {
       var savedTheme = localStorage.getItem('hsk4_theme');
@@ -166,12 +166,42 @@
     body {
       margin: 0;
       min-height: 100dvh;
+      position: relative;
       background-color: var(--bg);
       color: var(--ink);
       font-family: var(--font-sans);
       font-size: 16px;
       line-height: 1.55;
       overflow-x: clip;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMjgwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjI4MCI+IDwhLS0gUG9zZSAxICh0b3AtbGVmdCk6IEhhcHB5IHdhdmluZyBOYWlsb25nIC0tPiA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMiwgMTgpIHJvdGF0ZSgtNyA0NSA0NSkiPiA8cGF0aCBkPSJNNjIgNjYgQzc0IDY1LCA3OCA1NSwgNzIgNTAgQzY5IDQ4LCA2NiA1MiwgNjcgNTcgQzY0IDYwLCA2MCA2MSwgNTggNjEgWiIgZmlsbD0iI0ZGRDk0QSIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPiA8cGF0aCBkPSJNMzEgMTggQzI4IDExLCAzNCA5LCAzNyAxNSBaIiBmaWxsPSIjRkZFNjc4IiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxwYXRoIGQ9Ik01OSAxOCBDNjIgMTEsIDU2IDksIDUzIDE1IFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTQ1IDE0IEM2MCAxNCwgNjkgMjQsIDY3IDM4IEM2NiA0MiwgNjggNDYsIDcwIDUxIEM3MiA2NCwgNjMgNzYsIDQ1IDc2IEMyNyA3NiwgMTggNjQsIDIwIDUxIEMyMiA0NiwgMjQgNDIsIDIzIDM4IEMyMSAyNCwgMzAgMTQsIDQ1IDE0IFoiIGZpbGw9IiNGRkUxNTkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPGVsbGlwc2UgY3g9IjQ1IiBjeT0iNjAiIHJ4PSIxNSIgcnk9IjEyIiBmaWxsPSIjRkZGNkQxIi8+IDxlbGxpcHNlIGN4PSIzMyIgY3k9Ijc2IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxlbGxpcHNlIGN4PSI1NyIgY3k9Ijc2IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxwYXRoIGQ9Ik0yMiA0OCBDMTMgNDMsIDEyIDM1LCAxOCAzMiBDMjIgMzAsIDI1IDM2LCAyNiA0MiIgZmlsbD0iI0ZGRTE1OSIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+IDxlbGxpcHNlIGN4PSIyOSIgY3k9IjM5IiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDxlbGxpcHNlIGN4PSI2MSIgY3k9IjM5IiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDxlbGxpcHNlIGN4PSIzNCIgY3k9IjMyIiByeD0iMy44IiByeT0iNC41IiBmaWxsPSIjM0IyMjEyIi8+IDxjaXJjbGUgY3g9IjMyLjgiIGN5PSIzMC4yIiByPSIxLjUiIGZpbGw9IiNGRkZGRkYiLz4gPGVsbGlwc2UgY3g9IjU2IiBjeT0iMzIiIHJ4PSIzLjgiIHJ5PSI0LjUiIGZpbGw9IiMzQjIyMTIiLz4gPGNpcmNsZSBjeD0iNTQuOCIgY3k9IjMwLjIiIHI9IjEuNSIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMzkgMzkgUTQyIDQyIDQ1IDM5IFE0OCA0MiA1MSAzOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPiA8L2c+ICA8IS0tIFBvc2UgMiAodG9wLXJpZ2h0KTogQ296eSBOYWlsb25nIHdpdGggdGlueSBoZWFydCAtLT4gPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU4LCAyMikgcm90YXRlKDggNDUgNDUpIj4gPHBhdGggZD0iTTMxIDE5IEMyOCAxMiwgMzQgMTAsIDM3IDE2IFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTU5IDE5IEM2MiAxMiwgNTYgMTAsIDUzIDE2IFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTQ1IDE1IEM2MCAxNSwgNjkgMjUsIDY3IDM5IEM2NiA0MywgNjggNDcsIDcwIDUyIEM3MiA2NSwgNjMgNzcsIDQ1IDc3IEMyNyA3NywgMTggNjUsIDIwIDUyIEMyMiA0NywgMjQgNDMsIDIzIDM5IEMyMSAyNSwgMzAgMTUsIDQ1IDE1IFoiIGZpbGw9IiNGRkUxNTkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPGVsbGlwc2UgY3g9IjQ1IiBjeT0iNjEiIHJ4PSIxNSIgcnk9IjEyIiBmaWxsPSIjRkZGNkQxIi8+IDxlbGxpcHNlIGN4PSIzMyIgY3k9Ijc3IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxlbGxpcHNlIGN4PSI1NyIgY3k9Ijc3IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxlbGxpcHNlIGN4PSIyOSIgY3k9IjQwIiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDxlbGxpcHNlIGN4PSI2MSIgY3k9IjQwIiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDwhLS0gSGFwcHkgY3VydmVkIGV5ZXMgXl9eIC0tPiA8cGF0aCBkPSJNMzAgMzMgUTM0IDI4IDM4IDMzIiBmaWxsPSJub25lIiBzdHJva2U9IiMzQjIyMTIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4gPHBhdGggZD0iTTUyIDMzIFE1NiAyOCA2MCAzMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0IyMjEyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+IDxwYXRoIGQ9Ik00MCA0MCBRNDUgNDUgNTAgNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4gPCEtLSBGbG9hdGluZyBjdXRlIGhlYXJ0IC0tPiA8cGF0aCBkPSJNNzcgMjAgQzc3IDE2LCA4MyAxNiwgODMgMjAgQzgzIDE2LCA4OSAxNiwgODkgMjAgQzg5IDI1LCA4MyAyOSwgODMgMjkgQzgzIDI5LCA3NyAyNSwgNzcgMjAgWiIgZmlsbD0iI0ZGNkI4MSIvPiA8L2c+ICA8IS0tIFBvc2UgMyAoYm90dG9tLWxlZnQpOiBQZWVraW5nIE5haWxvbmcgZmFjZSArIHRpbnkgc3RhciAtLT4gPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYsIDE1OCkgcm90YXRlKDYgNDUgNDUpIj4gPHBhdGggZD0iTTMxIDE5IEMyOCAxMiwgMzQgMTAsIDM3IDE2IFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTU5IDE5IEM2MiAxMiwgNTYgMTAsIDUzIDE2IFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTQ1IDE1IEM2MCAxNSwgNjkgMjUsIDY3IDM5IEM2NiA0MywgNjggNDcsIDcwIDUyIEM3MiA2NSwgNjMgNzcsIDQ1IDc3IEMyNyA3NywgMTggNjUsIDIwIDUyIEMyMiA0NywgMjQgNDMsIDIzIDM5IEMyMSAyNSwgMzAgMTUsIDQ1IDE1IFoiIGZpbGw9IiNGRkUxNTkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPGVsbGlwc2UgY3g9IjQ1IiBjeT0iNjEiIHJ4PSIxNSIgcnk9IjEyIiBmaWxsPSIjRkZGNkQxIi8+IDxlbGxpcHNlIGN4PSIzMyIgY3k9Ijc3IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxlbGxpcHNlIGN4PSI1NyIgY3k9Ijc3IiByeD0iNy41IiByeT0iNC41IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi4yIi8+IDxlbGxpcHNlIGN4PSIyOSIgY3k9IjQwIiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDxlbGxpcHNlIGN4PSI2MSIgY3k9IjQwIiByeD0iNSIgcnk9IjMuMiIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC43Ii8+IDxlbGxpcHNlIGN4PSIzNCIgY3k9IjMzIiByeD0iMy44IiByeT0iNC41IiBmaWxsPSIjM0IyMjEyIi8+IDxjaXJjbGUgY3g9IjMyLjgiIGN5PSIzMS4yIiByPSIxLjUiIGZpbGw9IiNGRkZGRkYiLz4gPGVsbGlwc2UgY3g9IjU2IiBjeT0iMzMiIHJ4PSIzLjgiIHJ5PSI0LjUiIGZpbGw9IiMzQjIyMTIiLz4gPGNpcmNsZSBjeD0iNTQuOCIgY3k9IjMxLjIiIHI9IjEuNSIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNNDEgNDAgUTQ1IDQ3IDQ5IDQwIFoiIGZpbGw9IiNGMjZCN0EiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPCEtLSBDdXRlIHN0YXIgYmFkZ2UgLS0+IDxwYXRoIGQ9Ik0xMyA1NSBMMTUgNTkgTDE5IDYxIEwxNSA2MyBMMTMgNjcgTDExIDYzIEw3IDYxIEwxMSA1OSBaIiBmaWxsPSIjRjJDMTRFIiBzdHJva2U9IiNDNDkzMUUiIHN0cm9rZS13aWR0aD0iMSIvPiA8L2c+ICA8IS0tIFBvc2UgNCAoYm90dG9tLXJpZ2h0KTogQ2h1YmJ5IHNpZGUtc3RlcCBOYWlsb25nIC0tPiA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTQsIDE1Mikgcm90YXRlKC02IDQ1IDQ1KSI+IDxwYXRoIGQ9Ik0yNyA2NSBDMTUgNjQsIDExIDU0LCAxNyA0OSBDMjAgNDcsIDIzIDUxLCAyMiA1NiBDMjUgNTksIDI5IDYwLCAzMSA2MCBaIiBmaWxsPSIjRkZEOTRBIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxwYXRoIGQ9Ik0zMSAxOSBDMjggMTIsIDM0IDEwLCAzNyAxNiBaIiBmaWxsPSIjRkZFNjc4IiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxwYXRoIGQ9Ik01OSAxOSBDNjIgMTIsIDU2IDEwLCA1MyAxNiBaIiBmaWxsPSIjRkZFNjc4IiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxwYXRoIGQ9Ik00NSAxNSBDNjAgMTUsIDY5IDI1LCA2NyAzOSBDNjYgNDMsIDY4IDQ3LCA3MCA1MiBDNzIgNjUsIDYzIDc3LCA0NSA3NyBDMjcgNzcsIDE4IDY1LCAyMCA1MiBDMjIgNDcsIDI0IDQzLCAyMyAzOSBDMjEgMjUsIDMwIDE1LCA0NSAxNSBaIiBmaWxsPSIjRkZFMTU5IiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxlbGxpcHNlIGN4PSI0NSIgY3k9IjYxIiByeD0iMTUiIHJ5PSIxMiIgZmlsbD0iI0ZGRjZEMSIvPiA8ZWxsaXBzZSBjeD0iMzMiIGN5PSI3NyIgcng9IjcuNSIgcnk9IjQuNSIgZmlsbD0iI0ZGRDQzQiIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIuMiIvPiA8ZWxsaXBzZSBjeD0iNTciIGN5PSI3NyIgcng9IjcuNSIgcnk9IjQuNSIgZmlsbD0iI0ZGRDQzQiIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIuMiIvPiA8cGF0aCBkPSJNNjggNDggQzc3IDQzLCA3OCAzNSwgNzIgMzIgQzY4IDMwLCA2NSAzNiwgNjQgNDIiIGZpbGw9IiNGRkUxNTkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPiA8ZWxsaXBzZSBjeD0iMjkiIGN5PSI0MCIgcng9IjUiIHJ5PSIzLjIiIGZpbGw9IiNGRjhEQTEiIG9wYWNpdHk9IjAuNyIvPiA8ZWxsaXBzZSBjeD0iNjEiIGN5PSI0MCIgcng9IjUiIHJ5PSIzLjIiIGZpbGw9IiNGRjhEQTEiIG9wYWNpdHk9IjAuNyIvPiA8ZWxsaXBzZSBjeD0iMzQiIGN5PSIzMyIgcng9IjMuOCIgcnk9IjQuNSIgZmlsbD0iIzNCMjIxMiIvPiA8Y2lyY2xlIGN4PSIzMi44IiBjeT0iMzEuMiIgcj0iMS41IiBmaWxsPSIjRkZGRkZGIi8+IDxlbGxpcHNlIGN4PSI1NiIgY3k9IjMzIiByeD0iMy44IiByeT0iNC41IiBmaWxsPSIjM0IyMjEyIi8+IDxjaXJjbGUgY3g9IjU0LjgiIGN5PSIzMS4yIiByPSIxLjUiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZD0iTTM5IDQwIFE0MiA0MyA0NSA0MCBRNDggNDMgNTEgNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4gPC9nPiAgPCEtLSBTdWJ0bGUgZmlsbGVyIHNwYXJrbGVzICYgbWlsayBkcm9wcyAtLT4gPGNpcmNsZSBjeD0iMTM2IiBjeT0iMjQiIHI9IjMuMiIgZmlsbD0iI0YyQzE0RSIvPiA8Y2lyY2xlIGN4PSIxNDQiIGN5PSIxMzYiIHI9IjQiIGZpbGw9IiNGRjhEQTEiIG9wYWNpdHk9IjAuNzUiLz4gPHBhdGggZD0iTTI1NiAxMzIgQzI1OSAxMzcsIDI2MSAxNDAsIDI1NiAxNDMgQzI1MSAxNDAsIDI1MyAxMzcsIDI1NiAxMzIgWiIgZmlsbD0iI0ZGRjdENiIgc3Ryb2tlPSIjRDlBODJFIiBzdHJva2Utd2lkdGg9IjEuNCIvPiA8cGF0aCBkPSJNMTggMTI4IEwyMCAxMzIgTDI0IDEzNCBMMjAgMTM2IEwxOCAxNDAgTDE2IDEzNiBMMTIgMTM0IEwxNiAxMzIgWiIgZmlsbD0iI0YyQzE0RSIvPiA8Y2lyY2xlIGN4PSIxMzIiIGN5PSIyNTYiIHI9IjMiIGZpbGw9IiNFMDUyNUIiIG9wYWNpdHk9IjAuNjUiLz4gPC9zdmc+");
+      background-repeat: repeat;
+      background-size: 260px 260px;
+      opacity: 0.16;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) body::before {
+        opacity: 0.08;
+        filter: brightness(0.9);
+      }
+    }
+
+    :root[data-theme="dark"] body::before {
+      opacity: 0.08;
+      filter: brightness(0.9);
+    }
+
+    #app {
+      position: relative;
+      z-index: 1;
     }
 
     :focus-visible {
@@ -291,6 +321,17 @@
       align-items: center;
       gap: 12px;
       min-width: 0;
+    }
+
+    .brand-mascot {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      border: 2px solid rgba(242, 193, 78, 0.85);
+      background-color: rgba(255, 255, 255, 0.14);
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
     }
 
     .brand-badge {
@@ -442,6 +483,342 @@
     .switch-btn[aria-checked="true"] .switch-thumb {
       transform: translateX(22px);
       background-color: #FFFFFF;
+    }
+
+    /* Home Mode Tabs */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      padding: 6px;
+      margin-bottom: 16px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mode-tab {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .mode-tab:hover:not([aria-selected="true"]) {
+      background-color: var(--surface-muted);
+      color: var(--ink);
+    }
+
+    .mode-tab[aria-selected="true"] {
+      background-color: var(--crimson);
+      color: var(--crimson-ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .direction-control {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .direction-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .seg-btn {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      border: 1.5px solid var(--border);
+      background-color: var(--surface-muted);
+      color: var(--ink);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .seg-btn:hover:not([aria-pressed="true"]) {
+      background-color: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background-color: var(--crimson-tint);
+      border-color: var(--crimson);
+      color: var(--crimson-text);
+      font-weight: 700;
+    }
+
+    .controls-divider {
+      width: 100%;
+      height: 1px;
+      background-color: var(--border);
+      margin-block: 2px;
+    }
+
+    .pill-unanswered {
+      background-color: var(--surface-muted);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-strong);
+    }
+
+    /* Flashcard Mode */
+    .fc-main {
+      padding-block: 18px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .fc-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fc-progress-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fc-counters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fc-pill-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fc-stage {
+      perspective: 1200px;
+      width: 100%;
+      max-width: 680px;
+      margin-inline: auto;
+      touch-action: pan-y;
+    }
+
+    .fc-card {
+      width: 100%;
+      padding: 0;
+      border: none;
+      background: transparent;
+      text-align: center;
+      display: block;
+    }
+
+    .fc-card-inner {
+      display: grid;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      min-height: 300px;
+    }
+
+    .fc-card-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+
+    .fc-face {
+      grid-area: 1 / 1;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      background-color: var(--surface);
+      border: 1.5px solid var(--border);
+      border-top: 5px solid var(--crimson);
+      border-radius: 18px;
+      box-shadow: var(--shadow-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 300px;
+    }
+
+    .fc-front {
+      transform: rotateY(0deg);
+    }
+
+    .fc-back {
+      transform: rotateY(180deg);
+      border-top-color: var(--crimson);
+    }
+
+    .fc-card-inner:not(.is-flipped) .fc-back {
+      pointer-events: none;
+    }
+
+    .fc-card-inner.is-flipped .fc-front {
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fc-card-inner.is-flipped {
+        transform: none;
+      }
+      .fc-back {
+        transform: none;
+      }
+      .fc-card-inner:not(.is-flipped) .fc-back {
+        display: none;
+      }
+      .fc-card-inner.is-flipped .fc-front {
+        display: none;
+      }
+    }
+
+    .fc-face-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .fc-side-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background-color: var(--surface-muted);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .fc-hsk2-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background-color: var(--gold);
+      color: var(--gold-ink);
+    }
+
+    .fc-hanzi-lg {
+      font-family: var(--font-hanzi);
+      font-size: clamp(2.5rem, 10vw, 4rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+
+    .fc-hanzi-sm {
+      font-family: var(--font-hanzi);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--crimson-text);
+    }
+
+    .fc-pinyin-lg {
+      font-family: var(--font-pinyin);
+      font-size: clamp(1.5rem, 5vw, 2.1rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .fc-meaning-lg {
+      font-size: clamp(1.05rem, 3.4vw, 1.3rem);
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.5;
+      max-width: 520px;
+    }
+
+    .fc-hint {
+      margin-top: 6px;
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+    }
+
+    .fc-controls-wrap {
+      width: 100%;
+      max-width: 680px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fc-rate-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .fc-btn-unknown {
+      background-color: var(--surface);
+      color: var(--wrong-ink);
+      border: 1.5px solid var(--wrong-border);
+      min-height: 48px;
+    }
+
+    .fc-btn-unknown:hover:not(:disabled),
+    .fc-btn-unknown[aria-pressed="true"] {
+      background-color: var(--wrong-bg);
+      border-width: 2px;
+    }
+
+    .fc-btn-known {
+      background-color: var(--surface);
+      color: var(--correct-ink);
+      border: 1.5px solid var(--correct-border);
+      min-height: 48px;
+    }
+
+    .fc-btn-known:hover:not(:disabled),
+    .fc-btn-known[aria-pressed="true"] {
+      background-color: var(--correct-bg);
+      border-width: 2px;
+    }
+
+    .fc-nav-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+    }
+
+    .fc-shortcuts {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
     }
 
     .section-heading {
@@ -627,7 +1004,8 @@
       white-space: nowrap;
     }
 
-    progress#exam-progress-bar {
+    progress#exam-progress-bar,
+    progress#fc-progress-bar {
       width: 100%;
       height: 8px;
       border-radius: 999px;
@@ -637,17 +1015,20 @@
       accent-color: var(--crimson);
     }
 
-    progress#exam-progress-bar::-webkit-progress-bar {
+    progress#exam-progress-bar::-webkit-progress-bar,
+    progress#fc-progress-bar::-webkit-progress-bar {
       background-color: var(--surface-muted);
       border-radius: 999px;
     }
 
-    progress#exam-progress-bar::-webkit-progress-value {
+    progress#exam-progress-bar::-webkit-progress-value,
+    progress#fc-progress-bar::-webkit-progress-value {
       background-color: var(--crimson);
       border-radius: 999px;
     }
 
-    progress#exam-progress-bar::-moz-progress-bar {
+    progress#exam-progress-bar::-moz-progress-bar,
+    progress#fc-progress-bar::-moz-progress-bar {
       background-color: var(--crimson);
       border-radius: 999px;
     }
@@ -1248,6 +1629,34 @@
       .results-actions .btn {
         flex: 1 1 100%;
       }
+
+      .brand-mascot {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+      }
+
+      .fc-face,
+      .fc-card-inner {
+        min-height: 250px;
+      }
+
+      .fc-face {
+        padding: 18px 14px;
+      }
+
+      .fc-nav-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .fc-nav-row .fc-flip-btn {
+        grid-column: 1 / -1;
+        order: -1;
+      }
+
+      .fc-shortcuts {
+        display: none;
+      }
     }
   </style>
 </head>
@@ -1258,10 +1667,21 @@
   <dialog id="reset-dialog" aria-labelledby="reset-dialog-title">
     <div class="dialog-body">
       <h1 id="reset-dialog-title" class="dialog-title">ยืนยันการล้างข้อมูล</h1>
-      <p class="dialog-desc">การล้างสถิติจะลบคะแนนสูงสุด คะแนนล่าสุด จำนวนครั้งที่ทำ และแบบฝึกหัดที่ทำค้างไว้ทั้งหมดออกจากอุปกรณ์นี้</p>
+      <p class="dialog-desc">การล้างสถิติจะลบคะแนนสูงสุด คะแนนล่าสุด สถิติแฟลชการ์ด และแบบฝึกหัดหรือชุดการ์ดที่ทำค้างไว้ทั้งหมดออกจากอุปกรณ์นี้</p>
       <form method="dialog" class="dialog-actions">
         <button type="submit" value="cancel" class="btn btn-secondary" autofocus>ยกเลิก</button>
         <button type="submit" value="confirm" class="btn btn-danger">ล้างข้อมูลทั้งหมด</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="partial-submit-dialog" aria-labelledby="partial-dialog-title">
+    <div class="dialog-body">
+      <h1 id="partial-dialog-title" class="dialog-title">ยืนยันการส่งคำตอบ</h1>
+      <p id="partial-dialog-desc" class="dialog-desc"></p>
+      <form method="dialog" class="dialog-actions">
+        <button type="submit" value="cancel" class="btn btn-secondary" autofocus>กลับไปทำต่อ</button>
+        <button type="submit" value="confirm" class="btn btn-primary">ส่งคำตอบเลย</button>
       </form>
     </div>
   </dialog>
@@ -1283,7 +1703,10 @@
     const appEl = document.getElementById('app');
     const announcerEl = document.getElementById('live-announcer');
     const resetDialog = document.getElementById('reset-dialog');
+    const partialSubmitDialog = document.getElementById('partial-submit-dialog');
+    const partialDialogDesc = document.getElementById('partial-dialog-desc');
     const colorSchemeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+    const NAILONG_MASCOT_URI = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI+IDxkZWZzPiA8cmFkaWFsR3JhZGllbnQgaWQ9ImJvZHlHcmFkIiBjeD0iNDIlIiBjeT0iMzUlIiByPSI2NSUiPiA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRkZFQzgwIi8+IDxzdG9wIG9mZnNldD0iNjUlIiBzdG9wLWNvbG9yPSIjRkZEOTRBIi8+IDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI0Y3QzIyRSIvPiA8L3JhZGlhbEdyYWRpZW50PiA8bGluZWFyR3JhZGllbnQgaWQ9ImJlbGx5R3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPiA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRkZGQkU2Ii8+IDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI0ZGRjFCRCIvPiA8L2xpbmVhckdyYWRpZW50PiA8L2RlZnM+IDwhLS0gU29mdCBwYXN0ZWwgaGFsbyAtLT4gPGNpcmNsZSBjeD0iNjQiIGN5PSI2NiIgcj0iNTYiIGZpbGw9IiNGRkY3RDYiIG9wYWNpdHk9IjAuOTIiLz4gPCEtLSBDdXRlIHRhaWwgLS0+IDxwYXRoIGQ9Ik05MCA4OCBDMTA4IDg2LCAxMTQgNzIsIDEwNiA2NCBDMTAxIDYwLCA5NiA2NiwgOTggNzMgQzk0IDc4LCA4OCA4MCwgODQgODAgWiIgZmlsbD0idXJsKCNib2R5R3JhZCkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDxwYXRoIGQ9Ik0xMDQgNjcgQzEwOSA2NiwgMTEyIDcwLCAxMDkgNzMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y3QkUyNiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4gPCEtLSBUaW55IHRhaWwgc3Bpa2UgLS0+IDxwYXRoIGQ9Ik05OSA3MiBRMTA1IDY2IDEwOCA3MSIgZmlsbD0iI0ZGRDk0QSIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+IDwhLS0gVGlueSByb3VuZGVkIGhvcm5zIC0tPiA8cGF0aCBkPSJNNDQgMjYgQzQwIDE2LCA0OCAxMywgNTIgMjIgWiIgZmlsbD0iI0ZGRTY3OCIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPHBhdGggZD0iTTgyIDI2IEM4NiAxNiwgNzggMTMsIDc0IDIyIFoiIGZpbGw9IiNGRkU2NzgiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDwhLS0gQ2h1YmJ5IHBlYXItc2hhcGVkIGJvZHkgJiBoZWFkIC0tPiA8cGF0aCBkPSJNNjQgMjEgQzg0IDIxLCA5NyAzNCwgOTUgNTMgQzk0IDU4LCA5NyA2MywgOTkgNzAgQzEwMiA4OCwgOTAgMTA1LCA2NCAxMDUgQzM4IDEwNSwgMjYgODgsIDI5IDcwIEMzMSA2MywgMzQgNTgsIDMzIDUzIEMzMSAzNCwgNDQgMjEsIDY0IDIxIFoiIGZpbGw9InVybCgjYm9keUdyYWQpIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDwhLS0gQ3JlYW0gYmVsbHkgcGF0Y2ggLS0+IDxlbGxpcHNlIGN4PSI2NCIgY3k9IjgzIiByeD0iMjIiIHJ5PSIxOCIgZmlsbD0idXJsKCNiZWxseUdyYWQpIiBzdHJva2U9IiNFOEJBNDYiIHN0cm9rZS13aWR0aD0iMS42Ii8+IDxwYXRoIGQ9Ik00OCA3OSBRNjQgODMgODAgNzkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0VGQ0E2NSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPiA8cGF0aCBkPSJNNDcgODcgUTY0IDkxIDgxIDg3IiBmaWxsPSJub25lIiBzdHJva2U9IiNFRkNBNjUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4gPCEtLSBDaHViYnkgbGl0dGxlIGZlZXQgLS0+IDxlbGxpcHNlIGN4PSI0NyIgY3k9IjEwNSIgcng9IjExIiByeT0iNyIgZmlsbD0iI0ZGRDQzQiIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjMiLz4gPGVsbGlwc2UgY3g9IjgxIiBjeT0iMTA1IiByeD0iMTEiIHJ5PSI3IiBmaWxsPSIjRkZENDNCIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMyIvPiA8IS0tIExlZnQgd2F2aW5nIGFybSAtLT4gPHBhdGggZD0iTTMyIDY2IEMyMCA1OSwgMTcgNDgsIDI1IDQ0IEMzMSA0MSwgMzUgNDgsIDM4IDU2IiBmaWxsPSIjRkZFMTU5IiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+IDwhLS0gUmlnaHQgYXJtIGhvbGRpbmcgY3V0ZSBzdGFyIC0tPiA8cGF0aCBkPSJNOTUgNjYgQzEwNSA2NCwgMTA4IDcyLCAxMDEgNzYgQzk2IDc4LCA5MiA3NSwgOTAgNzMiIGZpbGw9IiNGRkUxNTkiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPCEtLSBSb3N5IGNoZWVrcyAtLT4gPGVsbGlwc2UgY3g9IjQxIiBjeT0iNTQiIHJ4PSI3IiByeT0iNC41IiBmaWxsPSIjRkY4REExIiBvcGFjaXR5PSIwLjY4Ii8+IDxlbGxpcHNlIGN4PSI4NyIgY3k9IjU0IiByeD0iNyIgcnk9IjQuNSIgZmlsbD0iI0ZGOERBMSIgb3BhY2l0eT0iMC42OCIvPiA8IS0tIEJpZyBnbG9zc3kga2F3YWlpIGV5ZXMgLS0+IDxlbGxpcHNlIGN4PSI0OSIgY3k9IjQ1IiByeD0iNS41IiByeT0iNi41IiBmaWxsPSIjM0IyMjEyIi8+IDxjaXJjbGUgY3g9IjQ3LjIiIGN5PSI0Mi41IiByPSIyLjIiIGZpbGw9IiNGRkZGRkYiLz4gPGNpcmNsZSBjeD0iNTEiIGN5PSI0Ny4yIiByPSIxLjEiIGZpbGw9IiNGRkZGRkYiLz4gPGVsbGlwc2UgY3g9Ijc5IiBjeT0iNDUiIHJ4PSI1LjUiIHJ5PSI2LjUiIGZpbGw9IiMzQjIyMTIiLz4gPGNpcmNsZSBjeD0iNzcuMiIgY3k9IjQyLjUiIHI9IjIuMiIgZmlsbD0iI0ZGRkZGRiIvPiA8Y2lyY2xlIGN4PSI4MSIgY3k9IjQ3LjIiIHI9IjEuMSIgZmlsbD0iI0ZGRkZGRiIvPiA8IS0tIFRpbnkgY3V0ZSBleWVicm93cyAtLT4gPHBhdGggZD0iTTQ1IDM2IFE0OSAzNCA1MyAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNUUzQTE3IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPiA8cGF0aCBkPSJNNzUgMzYgUTc5IDM0IDgzIDM2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1RTNBMTciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+IDwhLS0gQ3V0ZSBzbm91dCAmIGhhcHB5IHNtaWxlIC0tPiA8Y2lyY2xlIGN4PSI2MS41IiBjeT0iNDkuNSIgcj0iMS4xIiBmaWxsPSIjNUUzQTE3Ii8+IDxjaXJjbGUgY3g9IjY2LjUiIGN5PSI0OS41IiByPSIxLjEiIGZpbGw9IiM1RTNBMTciLz4gPHBhdGggZD0iTTU2IDU0IFE2MCA1OCA2NCA1NCBRNjggNTggNzIgNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPiA8cGF0aCBkPSJNNTkgNTYgUTY0IDY0IDY5IDU2IFoiIGZpbGw9IiNGMjZCN0EiIHN0cm9rZT0iIzVFM0ExNyIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4gPCEtLSBMaXR0bGUgZ29sZC9jcmltc29uIHNwYXJrbGUgc3RhciAtLT4gPHBhdGggZD0iTTIyIDI1IEwyNCAzMCBMMjkgMzIgTDI0IDM0IEwyMiAzOSBMMjAgMzQgTDE1IDMyIEwyMCAzMCBaIiBmaWxsPSIjRTA1MjVCIi8+IDxjaXJjbGUgY3g9IjEwNSIgY3k9IjMwIiByPSIzIiBmaWxsPSIjRjJDMTRFIi8+IDxjaXJjbGUgY3g9IjEwOSIgY3k9IjM5IiByPSIxLjgiIGZpbGw9IiNGRjhEQTEiLz4gPC9zdmc+';
 
     function hanziLen(entry) {
       return Array.from(String(entry && entry.hanzi ? entry.hanzi : '').trim()).length;
@@ -1346,8 +1769,13 @@
       return {
         version: 1,
         shuffle: false,
+        activeHomeTab: 'quiz',
+        flashcardDirection: 'hanzi-to-th',
+        flashcardShuffle: false,
         sets: {},
-        inProgress: null
+        inProgress: null,
+        flashcardSets: {},
+        flashcardInProgress: null
       };
     }
 
@@ -1376,6 +1804,9 @@
         return clean;
       }
       clean.shuffle = Boolean(raw.shuffle);
+      clean.activeHomeTab = raw.activeHomeTab === 'flashcard' ? 'flashcard' : 'quiz';
+      clean.flashcardDirection = raw.flashcardDirection === 'th-to-hanzi' ? 'th-to-hanzi' : 'hanzi-to-th';
+      clean.flashcardShuffle = Boolean(raw.flashcardShuffle);
 
       if (raw.sets && typeof raw.sets === 'object' && !Array.isArray(raw.sets)) {
         for (let s = 1; s <= TOTAL_SETS; s++) {
@@ -1419,6 +1850,62 @@
             correctIndex: q.correctIndex,
             selectedIndex: q.selectedIndex
           }))
+        };
+      }
+
+      if (raw.flashcardSets && typeof raw.flashcardSets === 'object' && !Array.isArray(raw.flashcardSets)) {
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const key = String(s);
+          const rec = raw.flashcardSets[key];
+          if (!rec || typeof rec !== 'object') continue;
+          if (
+            Number.isInteger(rec.bestKnown) && rec.bestKnown >= 0 && rec.bestKnown <= WORDS_PER_SET &&
+            Number.isInteger(rec.lastKnown) && rec.lastKnown >= 0 && rec.lastKnown <= WORDS_PER_SET &&
+            Number.isInteger(rec.sessions) && rec.sessions >= 0
+          ) {
+            clean.flashcardSets[key] = {
+              bestKnown: rec.bestKnown,
+              lastKnown: rec.lastKnown,
+              sessions: rec.sessions
+            };
+          }
+        }
+      }
+
+      const fip = raw.flashcardInProgress;
+      if (
+        fip &&
+        typeof fip === 'object' &&
+        fip.mode === 'set' &&
+        Number.isInteger(fip.setId) &&
+        fip.setId >= 1 &&
+        fip.setId <= TOTAL_SETS &&
+        Array.isArray(fip.cardIds) &&
+        fip.cardIds.length === WORDS_PER_SET &&
+        fip.cardIds.every((id) => VOCAB_BY_ID.has(id)) &&
+        Number.isInteger(fip.currentIndex) &&
+        fip.currentIndex >= 0 &&
+        fip.currentIndex < WORDS_PER_SET
+      ) {
+        const cleanMarks = {};
+        if (fip.marks && typeof fip.marks === 'object' && !Array.isArray(fip.marks)) {
+          const allowedSet = new Set(fip.cardIds);
+          for (const [k, v] of Object.entries(fip.marks)) {
+            const numId = Number(k);
+            if (allowedSet.has(numId) && (v === 'known' || v === 'unknown')) {
+              cleanMarks[String(numId)] = v;
+            }
+          }
+        }
+        clean.flashcardInProgress = {
+          active: Boolean(fip.active),
+          mode: 'set',
+          setId: fip.setId,
+          shuffled: Boolean(fip.shuffled),
+          direction: fip.direction === 'th-to-hanzi' ? 'th-to-hanzi' : 'hanzi-to-th',
+          cardIds: fip.cardIds.slice(),
+          currentIndex: fip.currentIndex,
+          marks: cleanMarks
         };
       }
 
@@ -1529,7 +2016,9 @@
       quiz: null,
       results: null,
       reviewFilter: 'all',
-      isSubmitting: false
+      isSubmitting: false,
+      flashcard: null,
+      flashcardSummary: null
     };
 
     function startNewSet(setId) {
@@ -1592,6 +2081,124 @@
       window.scrollTo({ top: 0, behavior: 'auto' });
     }
 
+    function startContinueUnanswered(setId, unansweredVocabIds) {
+      const entries = unansweredVocabIds
+        .map((id) => VOCAB_BY_ID.get(id))
+        .filter(Boolean);
+      if (entries.length === 0) return;
+
+      const ordered = state.data.shuffle ? shuffleArray(entries) : entries.slice();
+      const questions = ordered.map((entry) => generateOptions(entry, VOCAB_DATA));
+
+      state.quiz = {
+        active: true,
+        mode: 'continue_unanswered',
+        setId,
+        shuffled: Boolean(state.data.shuffle),
+        questions
+      };
+      state.results = null;
+      state.isSubmitting = false;
+      state.screen = 'quiz';
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function countFlashcardMarks(cardIds, marks) {
+      let known = 0;
+      let unknown = 0;
+      for (const id of cardIds) {
+        const m = marks[String(id)];
+        if (m === 'known') known++;
+        else if (m === 'unknown') unknown++;
+      }
+      return { known, unknown, rated: known + unknown };
+    }
+
+    function startNewFlashcardSet(setId) {
+      const rawEntries = getSetEntries(setId);
+      const shouldShuffle = Boolean(state.data.flashcardShuffle);
+      const ordered = shouldShuffle ? shuffleArray(rawEntries) : rawEntries.slice();
+      const session = {
+        active: true,
+        mode: 'set',
+        setId,
+        shuffled: shouldShuffle,
+        direction: state.data.flashcardDirection || 'hanzi-to-th',
+        cardIds: ordered.map((e) => e.id),
+        currentIndex: 0,
+        marks: {}
+      };
+      state.data.flashcardInProgress = session;
+      saveQuizData(state.data);
+      state.flashcard = { ...session, flipped: false };
+      state.flashcardSummary = null;
+      state.screen = 'flashcard';
+      renderFlashcard();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function resumeFlashcardSet() {
+      const fip = state.data.flashcardInProgress;
+      if (!fip || fip.mode !== 'set') return;
+      fip.active = true;
+      saveQuizData(state.data);
+      state.flashcard = {
+        active: true,
+        mode: 'set',
+        setId: fip.setId,
+        shuffled: fip.shuffled,
+        direction: fip.direction || state.data.flashcardDirection || 'hanzi-to-th',
+        cardIds: fip.cardIds.slice(),
+        currentIndex: fip.currentIndex,
+        marks: { ...fip.marks },
+        flipped: false
+      };
+      state.flashcardSummary = null;
+      state.screen = 'flashcard';
+      renderFlashcard();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function startRetryUnknownFlashcards(setId, unknownVocabIds) {
+      const entries = unknownVocabIds
+        .map((id) => VOCAB_BY_ID.get(id))
+        .filter(Boolean);
+      if (entries.length === 0) return;
+
+      const shouldShuffle = Boolean(state.data.flashcardShuffle);
+      const ordered = shouldShuffle ? shuffleArray(entries) : entries.slice();
+      state.flashcard = {
+        active: true,
+        mode: 'retry_unknown',
+        setId,
+        shuffled: shouldShuffle,
+        direction: state.data.flashcardDirection || 'hanzi-to-th',
+        cardIds: ordered.map((e) => e.id),
+        currentIndex: 0,
+        marks: {},
+        flipped: false
+      };
+      state.flashcardSummary = null;
+      state.screen = 'flashcard';
+      renderFlashcard();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function exitFlashcardToHome() {
+      if (state.flashcard && state.flashcard.mode === 'set' && state.data.flashcardInProgress) {
+        state.data.flashcardInProgress.active = false;
+        saveQuizData(state.data);
+      }
+      state.flashcard = null;
+      state.flashcardSummary = null;
+      state.data.activeHomeTab = 'flashcard';
+      saveQuizData(state.data);
+      state.screen = 'home';
+      renderHome();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
     function exitQuizToHome() {
       if (state.quiz && state.quiz.mode === 'set' && state.data.inProgress) {
         state.data.inProgress.active = false;
@@ -1608,81 +2215,69 @@
 
     function renderHome() {
       state.screen = 'home';
-      const setsData = state.data.sets;
-      let completedSets = 0;
-      let totalAttempts = 0;
-      let bestSum = 0;
-
-      for (let s = 1; s <= TOTAL_SETS; s++) {
-        const rec = setsData[String(s)];
-        if (rec && rec.attempts > 0) {
-          completedSets++;
-          totalAttempts += rec.attempts;
-          bestSum += rec.bestScore;
-        }
-      }
-
-      const avgBestPct = completedSets > 0
-        ? Math.round((bestSum / (completedSets * WORDS_PER_SET)) * 100) + '%'
-        : '—';
-
-      const ip = state.data.inProgress;
-      const cardsHtml = [];
-      for (let s = 1; s <= TOTAL_SETS; s++) {
-        const startWord = (s - 1) * WORDS_PER_SET + 1;
-        const endWord = s * WORDS_PER_SET;
-        const rec = setsData[String(s)];
-        const hasProgress = Boolean(ip && ip.mode === 'set' && ip.setId === s);
-        const answeredInProgress = hasProgress ? countAnswered(ip.questions) : 0;
-
-        const bestText = rec && rec.attempts > 0 ? rec.bestScore + ' / 50' : 'ยังไม่มี';
-        const latestText = rec && rec.attempts > 0 ? rec.latestScore + ' / 50' : '—';
-        const attemptsText = rec ? rec.attempts + ' ครั้ง' : '0 ครั้ง';
-
-        cardsHtml.push(
-          '<article class="set-card ' + (hasProgress ? 'has-progress' : 'is-clickable') + '" data-set-card="' + s + '">' +
-            '<div class="set-card-top">' +
-              '<h3 class="set-name">ชุดที่ ' + s + '</h3>' +
-              '<span class="set-range">คำที่ ' + startWord + '–' + endWord + '</span>' +
-            '</div>' +
-            (hasProgress
-              ? '<div class="set-progress-badge">กำลังทำค้างไว้: ' + answeredInProgress + ' / 50</div>'
-              : '') +
-            '<div class="set-stats">' +
-              '<div class="set-stat-item"><span class="set-stat-k">ดีที่สุด</span><span class="set-stat-v">' + bestText + '</span></div>' +
-              '<div class="set-stat-item"><span class="set-stat-k">ล่าสุด</span><span class="set-stat-v">' + latestText + '</span></div>' +
-              '<div class="set-stat-item"><span class="set-stat-k">จำนวนครั้ง</span><span class="set-stat-v">' + attemptsText + '</span></div>' +
-            '</div>' +
-            '<div class="set-actions">' +
-              (hasProgress
-                ? '<button type="button" class="btn btn-primary" data-action="resume-set">ทำต่อ (' + answeredInProgress + '/50)</button>' +
-                  '<button type="button" class="btn btn-secondary" data-action="restart-set" data-set-id="' + s + '">เริ่มใหม่</button>'
-                : '<button type="button" class="btn btn-primary" data-action="start-set" data-set-id="' + s + '">เริ่มทำแบบฝึกหัด</button>') +
-            '</div>' +
-          '</article>'
-        );
-      }
-
+      const activeTab = state.data.activeHomeTab === 'flashcard' ? 'flashcard' : 'quiz';
       const isDark = getResolvedTheme() === 'dark';
 
-      appEl.innerHTML =
-        '<header class="home-header">' +
-          '<div class="container home-header-inner">' +
-            '<div class="brand-group">' +
-              '<span class="brand-badge">HSK 4</span>' +
-              '<div>' +
-                '<h1 class="home-title">HSK 4 · แบบฝึกหัดคำศัพท์ 1,000 คำ</h1>' +
-                '<p class="home-subtitle">เลือกชุดคำศัพท์ 20 ชุด (ชุดละ 50 คำ) พร้อมตัวช่วยทบทวนคำที่ตอบผิด</p>' +
+      let tabContentHtml = '';
+
+      if (activeTab === 'quiz') {
+        const setsData = state.data.sets;
+        let completedSets = 0;
+        let totalAttempts = 0;
+        let bestSum = 0;
+
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const rec = setsData[String(s)];
+          if (rec && rec.attempts > 0) {
+            completedSets++;
+            totalAttempts += rec.attempts;
+            bestSum += rec.bestScore;
+          }
+        }
+
+        const avgBestPct = completedSets > 0
+          ? Math.round((bestSum / (completedSets * WORDS_PER_SET)) * 100) + '%'
+          : '—';
+
+        const ip = state.data.inProgress;
+        const cardsHtml = [];
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const startWord = (s - 1) * WORDS_PER_SET + 1;
+          const endWord = s * WORDS_PER_SET;
+          const rec = setsData[String(s)];
+          const hasProgress = Boolean(ip && ip.mode === 'set' && ip.setId === s);
+          const answeredInProgress = hasProgress ? countAnswered(ip.questions) : 0;
+
+          const bestText = rec && rec.attempts > 0 ? rec.bestScore + ' / 50' : 'ยังไม่มี';
+          const latestText = rec && rec.attempts > 0 ? rec.latestScore + ' / 50' : '—';
+          const attemptsText = rec ? rec.attempts + ' ครั้ง' : '0 ครั้ง';
+
+          cardsHtml.push(
+            '<article class="set-card ' + (hasProgress ? 'has-progress' : 'is-clickable') + '" data-set-card="' + s + '">' +
+              '<div class="set-card-top">' +
+                '<h3 class="set-name">ชุดที่ ' + s + '</h3>' +
+                '<span class="set-range">คำที่ ' + startWord + '–' + endWord + '</span>' +
               '</div>' +
-            '</div>' +
-            '<div class="header-actions">' +
-              '<button type="button" id="theme-toggle-btn" class="btn btn-header" data-theme-toggle aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
-              '<button type="button" id="reset-stats-btn" class="btn btn-header">ล้างสถิติ</button>' +
-            '</div>' +
-          '</div>' +
-        '</header>' +
-        '<main class="container home-main">' +
-          '<section class="summary-strip" aria-label="สรุปสถิติรวม">' +
+              (hasProgress
+                ? '<div class="set-progress-badge">กำลังทำค้างไว้: ' + answeredInProgress + ' / 50</div>'
+                : '') +
+              '<div class="set-stats">' +
+                '<div class="set-stat-item"><span class="set-stat-k">ดีที่สุด</span><span class="set-stat-v">' + bestText + '</span></div>' +
+                '<div class="set-stat-item"><span class="set-stat-k">ล่าสุด</span><span class="set-stat-v">' + latestText + '</span></div>' +
+                '<div class="set-stat-item"><span class="set-stat-k">จำนวนครั้ง</span><span class="set-stat-v">' + attemptsText + '</span></div>' +
+              '</div>' +
+              '<div class="set-actions">' +
+                (hasProgress
+                  ? '<button type="button" class="btn btn-primary" data-action="resume-set">ทำต่อ (' + answeredInProgress + '/50)</button>' +
+                    '<button type="button" class="btn btn-secondary" data-action="restart-set" data-set-id="' + s + '">เริ่มใหม่</button>'
+                  : '<button type="button" class="btn btn-primary" data-action="start-set" data-set-id="' + s + '">เริ่มทำแบบฝึกหัด</button>') +
+              '</div>' +
+            '</article>'
+          );
+        }
+
+        tabContentHtml =
+          '<section class="summary-strip" aria-label="สรุปสถิติแบบทดสอบ">' +
             '<div class="stat-card"><p class="stat-label">ชุดที่ทำแล้ว</p><p class="stat-value">' + completedSets + ' / 20 ชุด</p></div>' +
             '<div class="stat-card"><p class="stat-label">จำนวนครั้งที่ทำรวม</p><p class="stat-value">' + totalAttempts + ' ครั้ง</p></div>' +
             '<div class="stat-card"><p class="stat-label">ค่าเฉลี่ยคะแนนสูงสุด</p><p class="stat-value">' + avgBestPct + '</p></div>' +
@@ -1699,9 +2294,118 @@
             '</div>' +
           '</section>' +
           '<section aria-label="รายการชุดคำศัพท์ทั้งหมด 20 ชุด">' +
-            '<h2 class="section-heading">ชุดแบบฝึกหัดทั้งหมด (ชุดที่ 1–20)</h2>' +
+            '<h2 class="section-heading">ชุดแบบทดสอบทั้งหมด (ชุดที่ 1–20)</h2>' +
             '<div class="sets-grid">' + cardsHtml.join('') + '</div>' +
+          '</section>';
+      } else {
+        const fcSets = state.data.flashcardSets || {};
+        let practicedSets = 0;
+        let totalSessions = 0;
+        let bestKnownSum = 0;
+
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const rec = fcSets[String(s)];
+          if (rec && rec.sessions > 0) {
+            practicedSets++;
+            totalSessions += rec.sessions;
+            bestKnownSum += rec.bestKnown;
+          }
+        }
+
+        const fip = state.data.flashcardInProgress;
+        const dir = state.data.flashcardDirection === 'th-to-hanzi' ? 'th-to-hanzi' : 'hanzi-to-th';
+        const cardsHtml = [];
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const startWord = (s - 1) * WORDS_PER_SET + 1;
+          const endWord = s * WORDS_PER_SET;
+          const rec = fcSets[String(s)];
+          const hasProgress = Boolean(fip && fip.mode === 'set' && fip.setId === s);
+          const progressInfo = hasProgress ? countFlashcardMarks(fip.cardIds, fip.marks) : null;
+
+          const bestText = rec && rec.sessions > 0 ? rec.bestKnown + ' / 50' : 'ยังไม่มี';
+          const latestText = rec && rec.sessions > 0 ? rec.lastKnown + ' / 50' : '—';
+          const sessionsText = rec ? rec.sessions + ' รอบ' : '0 รอบ';
+
+          cardsHtml.push(
+            '<article class="set-card ' + (hasProgress ? 'has-progress' : 'is-clickable') + '" data-fc-card="' + s + '">' +
+              '<div class="set-card-top">' +
+                '<h3 class="set-name">ชุดที่ ' + s + '</h3>' +
+                '<span class="set-range">คำที่ ' + startWord + '–' + endWord + '</span>' +
+              '</div>' +
+              (hasProgress
+                ? '<div class="set-progress-badge">กำลังฝึกค้างไว้: การ์ดที่ ' + (fip.currentIndex + 1) + ' / 50 (จำได้ ' + progressInfo.known + ')</div>'
+                : '') +
+              '<div class="set-stats">' +
+                '<div class="set-stat-item"><span class="set-stat-k">จำได้สูงสุด</span><span class="set-stat-v">' + bestText + '</span></div>' +
+                '<div class="set-stat-item"><span class="set-stat-k">ล่าสุด</span><span class="set-stat-v">' + latestText + '</span></div>' +
+                '<div class="set-stat-item"><span class="set-stat-k">จำนวนรอบ</span><span class="set-stat-v">' + sessionsText + '</span></div>' +
+              '</div>' +
+              '<div class="set-actions">' +
+                (hasProgress
+                  ? '<button type="button" class="btn btn-primary" data-fc-action="resume-fc">ฝึกต่อ (' + (fip.currentIndex + 1) + '/50)</button>' +
+                    '<button type="button" class="btn btn-secondary" data-fc-action="restart-fc" data-set-id="' + s + '">เริ่มใหม่</button>'
+                  : '<button type="button" class="btn btn-primary" data-fc-action="start-fc" data-set-id="' + s + '">เริ่มฝึกแฟลชการ์ด</button>') +
+              '</div>' +
+            '</article>'
+          );
+        }
+
+        tabContentHtml =
+          '<section class="summary-strip" aria-label="สรุปสถิติแฟลชการ์ด">' +
+            '<div class="stat-card"><p class="stat-label">ชุดที่ฝึกแล้ว</p><p class="stat-value">' + practicedSets + ' / 20 ชุด</p></div>' +
+            '<div class="stat-card"><p class="stat-label">จำนวนรอบที่ฝึก</p><p class="stat-value">' + totalSessions + ' รอบ</p></div>' +
+            '<div class="stat-card"><p class="stat-label">คำที่จำได้สูงสุดรวม</p><p class="stat-value">' + bestKnownSum + ' / 1,000</p></div>' +
           '</section>' +
+          '<section class="controls-bar" aria-label="ตั้งค่าแฟลชการ์ด">' +
+            '<div class="direction-control">' +
+              '<div class="switch-text">' +
+                '<span class="switch-title">ทิศทางแฟลชการ์ดเริ่มต้น</span>' +
+                '<span class="switch-hint">เลือกด้านหน้า–หลังของการ์ด (สลับระหว่างฝึกได้ตลอด)</span>' +
+              '</div>' +
+              '<div class="direction-group" role="group" aria-label="เลือกทิศทางการ์ด">' +
+                '<button type="button" class="seg-btn" data-fc-dir="hanzi-to-th" aria-pressed="' + (dir === 'hanzi-to-th' ? 'true' : 'false') + '">จีน → พินอิน + ไทย</button>' +
+                '<button type="button" class="seg-btn" data-fc-dir="th-to-hanzi" aria-pressed="' + (dir === 'th-to-hanzi' ? 'true' : 'false') + '">พินอิน + ไทย → จีน</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="controls-divider" aria-hidden="true"></div>' +
+            '<div class="switch-row">' +
+              '<div class="switch-text">' +
+                '<span id="fc-shuffle-label" class="switch-title">สลับลำดับการ์ดในชุด</span>' +
+                '<span class="switch-hint">สุ่มลำดับคำศัพท์ทั้ง 50 คำทุกครั้งที่เริ่มฝึกชุดใหม่</span>' +
+              '</div>' +
+              '<button type="button" id="fc-shuffle-toggle" class="switch-btn" role="switch" aria-checked="' + (state.data.flashcardShuffle ? 'true' : 'false') + '" aria-labelledby="fc-shuffle-label">' +
+                '<span class="switch-thumb" aria-hidden="true"></span>' +
+              '</button>' +
+            '</div>' +
+          '</section>' +
+          '<section aria-label="รายการชุดแฟลชการ์ดทั้งหมด 20 ชุด">' +
+            '<h2 class="section-heading">ชุดแฟลชการ์ดทั้งหมด (ชุดที่ 1–20)</h2>' +
+            '<div class="sets-grid">' + cardsHtml.join('') + '</div>' +
+          '</section>';
+      }
+
+      appEl.innerHTML =
+        '<header class="home-header">' +
+          '<div class="container home-header-inner">' +
+            '<div class="brand-group">' +
+              '<img class="brand-mascot" src="' + NAILONG_MASCOT_URI + '" alt="" width="50" height="50">' +
+              '<span class="brand-badge">HSK 4</span>' +
+              '<h1 class="home-title">HSK Vocab with Sunny</h1>' +
+            '</div>' +
+            '<div class="header-actions">' +
+              '<button type="button" id="theme-toggle-btn" class="btn btn-header" data-theme-toggle aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+              '<button type="button" id="reset-stats-btn" class="btn btn-header">ล้างสถิติ</button>' +
+            '</div>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container home-main">' +
+          '<div id="home-mode-tablist" class="mode-tabs" role="tablist" aria-label="เลือกโหมดการฝึก">' +
+            '<button type="button" role="tab" id="mode-tab-quiz" class="mode-tab" data-home-tab="quiz" aria-selected="' + (activeTab === 'quiz' ? 'true' : 'false') + '" tabindex="' + (activeTab === 'quiz' ? '0' : '-1') + '">แบบทดสอบ (Quiz)</button>' +
+            '<button type="button" role="tab" id="mode-tab-flashcard" class="mode-tab" data-home-tab="flashcard" aria-selected="' + (activeTab === 'flashcard' ? 'true' : 'false') + '" tabindex="' + (activeTab === 'flashcard' ? '0' : '-1') + '">แฟลชการ์ด (Flashcard)</button>' +
+          '</div>' +
+          '<div role="tabpanel" aria-labelledby="' + (activeTab === 'quiz' ? 'mode-tab-quiz' : 'mode-tab-flashcard') + '">' +
+            tabContentHtml +
+          '</div>' +
         '</main>';
 
       syncThemeToggleButtons();
@@ -1711,32 +2415,103 @@
         resetDialog.showModal();
       });
 
-      const shuffleBtn = document.getElementById('shuffle-toggle');
-      shuffleBtn.addEventListener('click', () => {
-        state.data.shuffle = !state.data.shuffle;
-        shuffleBtn.setAttribute('aria-checked', state.data.shuffle ? 'true' : 'false');
-        saveQuizData(state.data);
+      const modeTablist = document.getElementById('home-mode-tablist');
+      const modeTabs = Array.from(modeTablist.querySelectorAll('[role="tab"]'));
+      modeTablist.addEventListener('click', (e) => {
+        const tab = e.target.closest('[data-home-tab]');
+        if (!tab) return;
+        const nextTab = tab.dataset.homeTab === 'flashcard' ? 'flashcard' : 'quiz';
+        if (state.data.activeHomeTab !== nextTab) {
+          state.data.activeHomeTab = nextTab;
+          saveQuizData(state.data);
+          renderHome();
+        }
+      });
+      modeTablist.addEventListener('keydown', (e) => {
+        const idx = modeTabs.indexOf(document.activeElement);
+        if (idx === -1) return;
+        let nextIdx = -1;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          nextIdx = (idx + 1) % modeTabs.length;
+        }
+        if (nextIdx !== -1) {
+          e.preventDefault();
+          const nextTab = modeTabs[nextIdx].dataset.homeTab === 'flashcard' ? 'flashcard' : 'quiz';
+          state.data.activeHomeTab = nextTab;
+          saveQuizData(state.data);
+          renderHome();
+          const focused = document.getElementById(nextTab === 'flashcard' ? 'mode-tab-flashcard' : 'mode-tab-quiz');
+          if (focused) focused.focus();
+        }
       });
 
-      const grid = appEl.querySelector('.sets-grid');
-      grid.addEventListener('click', (e) => {
-        const actionBtn = e.target.closest('button[data-action]');
-        if (actionBtn) {
-          const action = actionBtn.dataset.action;
-          if (action === 'resume-set') {
-            resumeSet();
-          } else if (action === 'start-set' || action === 'restart-set') {
-            const setId = Number(actionBtn.dataset.setId);
+      if (activeTab === 'quiz') {
+        const shuffleBtn = document.getElementById('shuffle-toggle');
+        shuffleBtn.addEventListener('click', () => {
+          state.data.shuffle = !state.data.shuffle;
+          shuffleBtn.setAttribute('aria-checked', state.data.shuffle ? 'true' : 'false');
+          saveQuizData(state.data);
+        });
+
+        const grid = appEl.querySelector('.sets-grid');
+        grid.addEventListener('click', (e) => {
+          const actionBtn = e.target.closest('button[data-action]');
+          if (actionBtn) {
+            const action = actionBtn.dataset.action;
+            if (action === 'resume-set') {
+              resumeSet();
+            } else if (action === 'start-set' || action === 'restart-set') {
+              const setId = Number(actionBtn.dataset.setId);
+              startNewSet(setId);
+            }
+            return;
+          }
+          const clickableCard = e.target.closest('.set-card.is-clickable');
+          if (clickableCard) {
+            const setId = Number(clickableCard.dataset.setCard);
             startNewSet(setId);
           }
-          return;
+        });
+      } else {
+        const dirBtns = appEl.querySelectorAll('[data-fc-dir]');
+        for (const btn of dirBtns) {
+          btn.addEventListener('click', () => {
+            const nextDir = btn.dataset.fcDir === 'th-to-hanzi' ? 'th-to-hanzi' : 'hanzi-to-th';
+            state.data.flashcardDirection = nextDir;
+            saveQuizData(state.data);
+            for (const b of dirBtns) {
+              b.setAttribute('aria-pressed', b.dataset.fcDir === nextDir ? 'true' : 'false');
+            }
+          });
         }
-        const clickableCard = e.target.closest('.set-card.is-clickable');
-        if (clickableCard) {
-          const setId = Number(clickableCard.dataset.setCard);
-          startNewSet(setId);
-        }
-      });
+
+        const fcShuffleBtn = document.getElementById('fc-shuffle-toggle');
+        fcShuffleBtn.addEventListener('click', () => {
+          state.data.flashcardShuffle = !state.data.flashcardShuffle;
+          fcShuffleBtn.setAttribute('aria-checked', state.data.flashcardShuffle ? 'true' : 'false');
+          saveQuizData(state.data);
+        });
+
+        const grid = appEl.querySelector('.sets-grid');
+        grid.addEventListener('click', (e) => {
+          const actionBtn = e.target.closest('button[data-fc-action]');
+          if (actionBtn) {
+            const action = actionBtn.dataset.fcAction;
+            if (action === 'resume-fc') {
+              resumeFlashcardSet();
+            } else if (action === 'start-fc' || action === 'restart-fc') {
+              const setId = Number(actionBtn.dataset.setId);
+              startNewFlashcardSet(setId);
+            }
+            return;
+          }
+          const clickableCard = e.target.closest('.set-card.is-clickable');
+          if (clickableCard) {
+            const setId = Number(clickableCard.dataset.fcCard);
+            startNewFlashcardSet(setId);
+          }
+        });
+      }
     }
 
     function renderQuiz() {
@@ -1750,7 +2525,9 @@
       const endWord = quiz.setId * WORDS_PER_SET;
       const headerLabel = quiz.mode === 'set'
         ? 'ชุดที่ ' + quiz.setId + ' (#' + startWord + '–#' + endWord + ')'
-        : 'ทำซ้ำเฉพาะข้อที่ผิด · ชุดที่ ' + quiz.setId;
+        : (quiz.mode === 'continue_unanswered'
+          ? 'ทำข้อที่ยังไม่ได้ตอบต่อ · ชุดที่ ' + quiz.setId
+          : 'ทำซ้ำเฉพาะข้อที่ผิด · ชุดที่ ' + quiz.setId);
 
       const isDark = getResolvedTheme() === 'dark';
 
@@ -1809,7 +2586,9 @@
         '<main class="container exam-main">' +
           (quiz.mode === 'retry_wrong'
             ? '<div class="mode-banner" role="note">โหมดทำซ้ำเฉพาะข้อที่ผิด (' + total + ' ข้อ) — คะแนนในโหมดนี้จะไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
-            : '') +
+            : (quiz.mode === 'continue_unanswered'
+              ? '<div class="mode-banner" role="note">โหมดทำข้อที่ยังไม่ได้ตอบต่อ (' + total + ' ข้อ) — คะแนนในโหมดนี้จะไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+              : '')) +
           '<div id="questions-list" class="questions-list">' + questionsHtml + '</div>' +
           '<div class="exam-footer-submit">' +
             '<button type="button" id="bottom-submit-btn" class="btn btn-primary">ส่งคำตอบ</button>' +
@@ -1927,17 +2706,34 @@
     function handleSubmitExam() {
       if (!state.quiz || state.isSubmitting) return;
       const questions = state.quiz.questions;
-      const firstUnanswered = questions.findIndex((q) => q.selectedIndex === null);
+      const total = questions.length;
+      const answeredCount = countAnswered(questions);
 
-      if (firstUnanswered !== -1) {
-        let remaining = 0;
-        for (const q of questions) {
-          if (q.selectedIndex === null) remaining++;
-        }
-        focusAndScrollToQuestion(firstUnanswered, true);
-        announce('ยังตอบไม่ครบ กรุณาทำข้อที่ ' + (firstUnanswered + 1) + ' (เหลืออีก ' + remaining + ' ข้อ)');
+      if (answeredCount === 0) {
+        const alert0 = document.getElementById('q-alert-0');
+        if (alert0) alert0.textContent = 'กรุณาตอบอย่างน้อย 1 ข้อก่อนส่งคำตอบ';
+        focusAndScrollToQuestion(0, true);
+        announce('กรุณาตอบอย่างน้อย 1 ข้อก่อนส่งคำตอบ');
         return;
       }
+
+      if (answeredCount < total) {
+        const unansweredCount = total - answeredCount;
+        partialDialogDesc.textContent =
+          'คุณตอบไปแล้ว ' + answeredCount + ' / ' + total + ' ข้อ (ยังไม่ได้ตอบ ' + unansweredCount + ' ข้อ) — หน้าเฉลยจะแสดงเฉพาะข้อที่ตอบแล้วเท่านั้น และระบบจะบันทึกสถิติสูงสุดเฉพาะเมื่อทำครบทั้ง 50 ข้อ';
+        partialSubmitDialog.showModal();
+        return;
+      }
+
+      finalizeQuizSubmission();
+    }
+
+    function finalizeQuizSubmission() {
+      if (!state.quiz || state.isSubmitting) return;
+      const questions = state.quiz.questions;
+      const total = questions.length;
+      const answeredCount = countAnswered(questions);
+      if (answeredCount === 0) return;
 
       state.isSubmitting = true;
       const topSubmit = document.getElementById('submit-exam-btn');
@@ -1946,31 +2742,40 @@
       if (bottomSubmit) bottomSubmit.disabled = true;
 
       let correctCount = 0;
+      let wrongCount = 0;
       const wrongVocabIds = [];
+      const unansweredVocabIds = [];
       for (const q of questions) {
+        if (q.selectedIndex === null) {
+          unansweredVocabIds.push(q.vocabId);
+          continue;
+        }
         if (q.selectedIndex === q.correctIndex) {
           correctCount++;
         } else {
+          wrongCount++;
           wrongVocabIds.push(q.vocabId);
         }
       }
 
-      const total = questions.length;
-      const wrongCount = total - correctCount;
-      const percentage = Math.round((correctCount / total) * 100);
+      const unansweredCount = unansweredVocabIds.length;
+      const isPartial = unansweredCount > 0;
+      const percentage = Math.round((correctCount / answeredCount) * 100);
       let isNewBest = false;
 
       if (state.quiz.mode === 'set') {
         state.data.inProgress = null;
-        const setKey = String(state.quiz.setId);
-        const prev = state.data.sets[setKey];
-        const previousBest = prev ? prev.bestScore : null;
-        isNewBest = correctCount > (previousBest ?? 0);
-        state.data.sets[setKey] = {
-          bestScore: prev ? Math.max(prev.bestScore, correctCount) : correctCount,
-          latestScore: correctCount,
-          attempts: (prev ? prev.attempts : 0) + 1
-        };
+        if (!isPartial) {
+          const setKey = String(state.quiz.setId);
+          const prev = state.data.sets[setKey];
+          const previousBest = prev ? prev.bestScore : null;
+          isNewBest = correctCount > (previousBest ?? 0);
+          state.data.sets[setKey] = {
+            bestScore: prev ? Math.max(prev.bestScore, correctCount) : correctCount,
+            latestScore: correctCount,
+            attempts: (prev ? prev.attempts : 0) + 1
+          };
+        }
         saveQuizData(state.data);
       }
 
@@ -1984,11 +2789,15 @@
           selectedIndex: q.selectedIndex
         })),
         total,
+        answeredCount,
+        unansweredCount,
+        isPartial,
         correctCount,
         wrongCount,
         percentage,
         isNewBest,
-        wrongVocabIds
+        wrongVocabIds,
+        unansweredVocabIds
       };
       state.quiz = null;
       state.reviewFilter = 'all';
@@ -2014,6 +2823,7 @@
       const items = [];
       for (let i = 0; i < res.questions.length; i++) {
         const q = res.questions[i];
+        if (q.selectedIndex === null) continue;
         const isCorrect = q.selectedIndex === q.correctIndex;
         if (filter === 'wrong' && isCorrect) continue;
         if (filter === 'correct' && !isCorrect) continue;
@@ -2094,10 +2904,12 @@
       const isDark = getResolvedTheme() === 'dark';
       const titleText = res.mode === 'set'
         ? 'สรุปผลคะแนน · ชุดที่ ' + res.setId
-        : 'สรุปผลคะแนน · ทำซ้ำเฉพาะข้อที่ผิด (ชุดที่ ' + res.setId + ')';
+        : (res.mode === 'continue_unanswered'
+          ? 'สรุปผลคะแนน · ข้อที่ทำต่อ (ชุดที่ ' + res.setId + ')'
+          : 'สรุปผลคะแนน · ทำซ้ำเฉพาะข้อที่ผิด (ชุดที่ ' + res.setId + ')');
 
       const tabConfigs = [
-        { id: 'tab-all', filter: 'all', label: 'ทั้งหมด (' + res.total + ')' },
+        { id: 'tab-all', filter: 'all', label: (res.isPartial ? 'ทั้งหมดที่ตอบ (' + res.answeredCount + ')' : 'ทั้งหมด (' + res.total + ')') },
         { id: 'tab-wrong', filter: 'wrong', label: 'เฉพาะข้อที่ผิด (' + res.wrongCount + ')' },
         { id: 'tab-correct', filter: 'correct', label: 'เฉพาะข้อที่ถูก (' + res.correctCount + ')' }
       ];
@@ -2113,6 +2925,16 @@
 
       const activeTabId = tabConfigs.find((t) => t.filter === state.reviewFilter)?.id || 'tab-all';
 
+      const partialBanner = res.isPartial
+        ? '<div class="mode-banner" role="note">ส่งคำตอบบางส่วน (' + res.answeredCount + ' / ' + res.total + ' ข้อ) — ซ่อนเฉลยของ ' + res.unansweredCount + ' ข้อที่ยังไม่ได้ตอบ และยังไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+        : '';
+
+      const modeBanner = res.mode === 'retry_wrong'
+        ? '<div class="mode-banner" role="note">โหมดทำซ้ำเฉพาะข้อที่ผิด — คะแนนนี้ไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+        : (res.mode === 'continue_unanswered'
+          ? '<div class="mode-banner" role="note">โหมดทำข้อที่ยังไม่ได้ตอบต่อ — คะแนนนี้ไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+          : '');
+
       appEl.innerHTML =
         '<header class="results-topbar">' +
           '<div class="container results-topbar-inner">' +
@@ -2124,24 +2946,27 @@
           '<section class="score-card" aria-labelledby="results-heading">' +
             '<div class="score-card-top">' +
               '<h1 id="results-heading" class="score-heading" tabindex="-1">' + escapeHtml(titleText) + '</h1>' +
-              (res.mode === 'set' && res.isNewBest ? '<span class="new-best-badge">★ สถิติใหม่!</span>' : '') +
+              (res.mode === 'set' && !res.isPartial && res.isNewBest ? '<span class="new-best-badge">★ สถิติใหม่!</span>' : '') +
             '</div>' +
-            (res.mode === 'retry_wrong'
-              ? '<div class="mode-banner" role="note">โหมดทำซ้ำเฉพาะข้อที่ผิด — คะแนนนี้ไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
-              : '') +
+            partialBanner +
+            modeBanner +
             '<div class="score-metrics">' +
-              '<span class="score-big">' + res.correctCount + ' / ' + res.total + '</span>' +
-              '<span class="score-pct">' + res.percentage + '%</span>' +
+              '<span class="score-big">' + res.correctCount + ' / ' + (res.isPartial ? res.answeredCount : res.total) + '</span>' +
+              '<span class="score-pct">' + (res.isPartial ? 'ข้อที่ตอบ (' + res.percentage + '%)' : res.percentage + '%') + '</span>' +
             '</div>' +
             '<div class="score-breakdown">' +
               '<span class="pill pill-correct">ถูก ' + res.correctCount + ' ข้อ</span>' +
               '<span class="pill pill-wrong">ผิด ' + res.wrongCount + ' ข้อ</span>' +
+              (res.isPartial ? '<span class="pill pill-unanswered">ไม่ได้ตอบ ' + res.unansweredCount + ' ข้อ</span>' : '') +
             '</div>' +
             '<div class="results-actions">' +
-              (res.wrongCount > 0
-                ? '<button type="button" id="retry-wrong-btn" class="btn btn-primary">ทำซ้ำเฉพาะข้อที่ผิด (' + res.wrongCount + ' ข้อ)</button>'
+              (res.isPartial
+                ? '<button type="button" id="continue-unanswered-btn" class="btn btn-primary">ทำข้อที่ยังไม่ได้ตอบต่อ (' + res.unansweredCount + ' ข้อ)</button>'
                 : '') +
-              '<button type="button" id="retake-set-btn" class="btn ' + (res.wrongCount > 0 ? 'btn-secondary' : 'btn-primary') + '">ทำชุดนี้ใหม่ทั้งหมด</button>' +
+              (res.wrongCount > 0
+                ? '<button type="button" id="retry-wrong-btn" class="btn ' + (res.isPartial ? 'btn-secondary' : 'btn-primary') + '">ทำซ้ำเฉพาะข้อที่ผิด (' + res.wrongCount + ' ข้อ)</button>'
+                : '') +
+              '<button type="button" id="retake-set-btn" class="btn ' + (!res.isPartial && res.wrongCount === 0 ? 'btn-primary' : 'btn-secondary') + '">ทำชุดนี้ใหม่ทั้งหมด</button>' +
               (res.setId < TOTAL_SETS
                 ? '<button type="button" id="next-set-btn" class="btn btn-secondary">ชุดถัดไป →</button>'
                 : '') +
@@ -2164,6 +2989,11 @@
       document.getElementById('results-top-home-btn').addEventListener('click', renderHome);
       document.getElementById('results-home-btn').addEventListener('click', renderHome);
       document.getElementById('retake-set-btn').addEventListener('click', () => startNewSet(res.setId));
+
+      const continueBtn = document.getElementById('continue-unanswered-btn');
+      if (continueBtn) {
+        continueBtn.addEventListener('click', () => startContinueUnanswered(res.setId, res.unansweredVocabIds));
+      }
 
       const retryBtn = document.getElementById('retry-wrong-btn');
       if (retryBtn) {
@@ -2218,12 +3048,406 @@
       });
     }
 
+    function persistFlashcardSession() {
+      const fc = state.flashcard;
+      if (!fc || fc.mode !== 'set') return;
+      state.data.flashcardInProgress = {
+        active: true,
+        mode: 'set',
+        setId: fc.setId,
+        shuffled: fc.shuffled,
+        direction: fc.direction,
+        cardIds: fc.cardIds.slice(),
+        currentIndex: fc.currentIndex,
+        marks: { ...fc.marks }
+      };
+      saveQuizData(state.data);
+    }
+
+    function toggleFlashcardFlip() {
+      const fc = state.flashcard;
+      if (!fc) return;
+      fc.flipped = !fc.flipped;
+      const inner = document.getElementById('fc-card-inner');
+      const btn = document.getElementById('fc-card-btn');
+      if (inner) inner.classList.toggle('is-flipped', fc.flipped);
+      if (btn) btn.setAttribute('aria-pressed', fc.flipped ? 'true' : 'false');
+    }
+
+    function moveFlashcard(delta) {
+      const fc = state.flashcard;
+      if (!fc) return;
+      const nextIdx = fc.currentIndex + delta;
+      if (nextIdx < 0) return;
+      if (nextIdx >= fc.cardIds.length) {
+        finishFlashcardSession();
+        return;
+      }
+      fc.currentIndex = nextIdx;
+      fc.flipped = false;
+      persistFlashcardSession();
+      renderFlashcard();
+    }
+
+    function rateFlashcard(markVal) {
+      const fc = state.flashcard;
+      if (!fc) return;
+      const vocabId = fc.cardIds[fc.currentIndex];
+      if (!vocabId) return;
+      fc.marks[String(vocabId)] = markVal;
+      if (fc.currentIndex + 1 >= fc.cardIds.length) {
+        finishFlashcardSession();
+        return;
+      }
+      fc.currentIndex += 1;
+      fc.flipped = false;
+      persistFlashcardSession();
+      renderFlashcard();
+    }
+
+    function finishFlashcardSession() {
+      const fc = state.flashcard;
+      if (!fc) return;
+      const total = fc.cardIds.length;
+      let knownCount = 0;
+      const unknownVocabIds = [];
+      for (const id of fc.cardIds) {
+        const m = fc.marks[String(id)];
+        if (m === 'known') knownCount++;
+        else if (m === 'unknown') unknownVocabIds.push(id);
+      }
+      const unknownCount = unknownVocabIds.length;
+      const unratedCount = total - knownCount - unknownCount;
+      const percentage = total > 0 ? Math.round((knownCount / total) * 100) : 0;
+      let isNewBest = false;
+
+      if (fc.mode === 'set') {
+        state.data.flashcardInProgress = null;
+        const setKey = String(fc.setId);
+        const prev = state.data.flashcardSets[setKey];
+        const prevBest = prev ? prev.bestKnown : null;
+        isNewBest = knownCount > (prevBest ?? 0);
+        state.data.flashcardSets[setKey] = {
+          bestKnown: prev ? Math.max(prev.bestKnown, knownCount) : knownCount,
+          lastKnown: knownCount,
+          sessions: (prev ? prev.sessions : 0) + 1
+        };
+        saveQuizData(state.data);
+      }
+
+      state.flashcardSummary = {
+        mode: fc.mode,
+        setId: fc.setId,
+        total,
+        knownCount,
+        unknownCount,
+        unratedCount,
+        percentage,
+        isNewBest,
+        unknownVocabIds
+      };
+      state.flashcard = null;
+      state.screen = 'flashcard_summary';
+      renderFlashcardSummary();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      const heading = document.getElementById('fc-summary-heading');
+      if (heading) heading.focus({ preventScroll: true });
+    }
+
+    function renderFlashcard() {
+      const fc = state.flashcard;
+      if (!fc) return;
+      state.screen = 'flashcard';
+
+      const total = fc.cardIds.length;
+      const idx = fc.currentIndex;
+      const entry = VOCAB_BY_ID.get(fc.cardIds[idx]);
+      if (!entry) return;
+
+      const isDark = getResolvedTheme() === 'dark';
+      const startWord = (fc.setId - 1) * WORDS_PER_SET + 1;
+      const endWord = fc.setId * WORDS_PER_SET;
+      const headerLabel = fc.mode === 'set'
+        ? 'แฟลชการ์ด · ชุดที่ ' + fc.setId + ' (#' + startWord + '–#' + endWord + ')'
+        : 'ทวนคำที่ยังจำไม่ได้ · ชุดที่ ' + fc.setId;
+
+      const counts = countFlashcardMarks(fc.cardIds, fc.marks);
+      const currentMark = fc.marks[String(entry.id)] || null;
+      const statusPill = currentMark === 'known'
+        ? '<span class="fc-pill-sm pill-correct">✓ จำได้แล้ว</span>'
+        : (currentMark === 'unknown'
+          ? '<span class="fc-pill-sm pill-wrong">✗ ยังจำไม่ได้</span>'
+          : '');
+
+      const posBadge = entry.pos
+        ? '<span class="q-pos">[' + escapeHtml(entry.pos) + ']</span>'
+        : '';
+      const hsk2Badge = entry.hsk2 && entry.hsk2 !== '—' && entry.hsk2 !== '-'
+        ? '<span class="fc-hsk2-badge">เทียบ ' + escapeHtml(entry.hsk2) + '</span>'
+        : '';
+
+      const isHanziFront = fc.direction === 'hanzi-to-th';
+
+      const frontHtml = isHanziFront
+        ? '<div class="fc-face-top">' +
+            '<span class="fc-side-tag">ด้านหน้า · ภาษาจีน</span>' +
+            statusPill +
+          '</div>' +
+          '<div class="fc-hanzi-lg" lang="zh-Hans">' + escapeHtml(entry.hanzi) + '</div>' +
+          '<p class="fc-hint">แตะการ์ดเพื่อดูพินอินและความหมาย</p>'
+        : '<div class="fc-face-top">' +
+            '<span class="fc-side-tag">ด้านหน้า · พินอิน + ความหมาย</span>' +
+            statusPill +
+          '</div>' +
+          '<div class="fc-pinyin-lg" lang="zh-Latn">' + escapeHtml(entry.pinyin) + '</div>' +
+          (posBadge ? '<div>' + posBadge + '</div>' : '') +
+          '<div class="fc-meaning-lg">' + escapeHtml(entry.meaning) + '</div>' +
+          '<p class="fc-hint">แตะการ์ดเพื่อดูคำภาษาจีน</p>';
+
+      const backHtml = isHanziFront
+        ? '<div class="fc-face-top">' +
+            '<span class="fc-side-tag">เฉลย · พินอิน + ความหมาย</span>' +
+            hsk2Badge +
+          '</div>' +
+          '<div class="fc-hanzi-sm" lang="zh-Hans">' + escapeHtml(entry.hanzi) + '</div>' +
+          '<div class="fc-pinyin-lg" lang="zh-Latn">' + escapeHtml(entry.pinyin) + '</div>' +
+          (posBadge ? '<div>' + posBadge + '</div>' : '') +
+          '<div class="fc-meaning-lg">' + escapeHtml(entry.meaning) + '</div>'
+        : '<div class="fc-face-top">' +
+            '<span class="fc-side-tag">เฉลย · ภาษาจีน</span>' +
+            hsk2Badge +
+          '</div>' +
+          '<div class="fc-hanzi-lg" lang="zh-Hans">' + escapeHtml(entry.hanzi) + '</div>' +
+          '<div class="fc-pinyin-lg" lang="zh-Latn" style="font-size:1.15rem;">' + escapeHtml(entry.pinyin) + (entry.pos ? ' [' + escapeHtml(entry.pos) + ']' : '') + '</div>' +
+          '<div class="fc-meaning-lg" style="font-size:1rem;color:var(--ink-secondary);">' + escapeHtml(entry.meaning) + '</div>';
+
+      const isLast = idx + 1 >= total;
+
+      appEl.innerHTML =
+        '<header class="exam-sticky-header">' +
+          '<div class="container exam-header-inner">' +
+            '<div class="exam-row-top">' +
+              '<button type="button" id="fc-back-home-btn" class="btn btn-secondary btn-compact">← หน้าหลัก</button>' +
+              '<div class="exam-title-wrap"><h1 class="exam-title">' + escapeHtml(headerLabel) + '</h1></div>' +
+              '<button type="button" id="fc-theme-toggle-btn" class="btn btn-secondary btn-compact" data-theme-toggle data-compact="true" aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+            '</div>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container fc-main">' +
+          (fc.mode === 'retry_unknown'
+            ? '<div class="mode-banner" role="note">โหมดทวนเฉพาะคำที่ยังจำไม่ได้ (' + total + ' คำ) — ไม่บันทึกทับสถิติชุดเต็ม</div>'
+            : '') +
+          '<div class="fc-toolbar">' +
+            '<div class="direction-group" role="group" aria-label="สลับทิศทางแฟลชการ์ด">' +
+              '<button type="button" class="seg-btn" data-fc-live-dir="hanzi-to-th" aria-pressed="' + (isHanziFront ? 'true' : 'false') + '">จีน → พินอิน/ไทย</button>' +
+              '<button type="button" class="seg-btn" data-fc-live-dir="th-to-hanzi" aria-pressed="' + (!isHanziFront ? 'true' : 'false') + '">พินอิน/ไทย → จีน</button>' +
+            '</div>' +
+            '<button type="button" id="fc-shuffle-now-btn" class="btn btn-secondary btn-compact">สลับลำดับการ์ด</button>' +
+          '</div>' +
+          '<div class="fc-progress-row">' +
+            '<div class="progress-wrap">' +
+              '<span id="fc-progress-text" class="progress-text">คำที่ ' + (idx + 1) + ' / ' + total + '</span>' +
+              '<progress id="fc-progress-bar" value="' + (idx + 1) + '" max="' + total + '"></progress>' +
+            '</div>' +
+            '<div class="fc-counters">' +
+              '<span class="fc-pill-sm pill-correct">จำได้ ' + counts.known + '</span>' +
+              '<span class="fc-pill-sm pill-wrong">ยังจำไม่ได้ ' + counts.unknown + '</span>' +
+            '</div>' +
+          '</div>' +
+          '<div id="fc-stage" class="fc-stage">' +
+            '<button type="button" id="fc-card-btn" class="fc-card" aria-pressed="' + (fc.flipped ? 'true' : 'false') + '" aria-label="การ์ดคำศัพท์ ' + escapeHtml(entry.hanzi) + ' กดเพื่อพลิกการ์ด">' +
+              '<div id="fc-card-inner" class="fc-card-inner' + (fc.flipped ? ' is-flipped' : '') + '">' +
+                '<div class="fc-face fc-front">' + frontHtml + '</div>' +
+                '<div class="fc-face fc-back">' + backHtml + '</div>' +
+              '</div>' +
+            '</button>' +
+          '</div>' +
+          '<div class="fc-controls-wrap">' +
+            '<div class="fc-rate-row">' +
+              '<button type="button" id="fc-mark-unknown-btn" class="btn fc-btn-unknown" aria-pressed="' + (currentMark === 'unknown' ? 'true' : 'false') + '">✗ ยังจำไม่ได้</button>' +
+              '<button type="button" id="fc-mark-known-btn" class="btn fc-btn-known" aria-pressed="' + (currentMark === 'known' ? 'true' : 'false') + '">✓ จำได้แล้ว</button>' +
+            '</div>' +
+            '<div class="fc-nav-row">' +
+              '<button type="button" id="fc-prev-btn" class="btn btn-secondary"' + (idx === 0 ? ' disabled' : '') + '>← คำก่อนหน้า</button>' +
+              '<button type="button" id="fc-flip-btn" class="btn btn-secondary fc-flip-btn">พลิกการ์ด</button>' +
+              '<button type="button" id="fc-next-btn" class="btn btn-primary">' + (isLast ? 'สรุปผลชุดนี้ →' : 'คำถัดไป →') + '</button>' +
+            '</div>' +
+            '<p class="fc-shortcuts">คีย์ลัด: Space พลิกการ์ด · ← / → เลื่อนคำ · 1 ยังจำไม่ได้ · 2 จำได้แล้ว</p>' +
+          '</div>' +
+        '</main>';
+
+      syncThemeToggleButtons();
+
+      document.getElementById('fc-theme-toggle-btn').addEventListener('click', toggleTheme);
+      document.getElementById('fc-back-home-btn').addEventListener('click', exitFlashcardToHome);
+      document.getElementById('fc-card-btn').addEventListener('click', toggleFlashcardFlip);
+      document.getElementById('fc-flip-btn').addEventListener('click', toggleFlashcardFlip);
+      document.getElementById('fc-prev-btn').addEventListener('click', () => moveFlashcard(-1));
+      document.getElementById('fc-next-btn').addEventListener('click', () => moveFlashcard(1));
+      document.getElementById('fc-mark-unknown-btn').addEventListener('click', () => rateFlashcard('unknown'));
+      document.getElementById('fc-mark-known-btn').addEventListener('click', () => rateFlashcard('known'));
+
+      const liveDirs = appEl.querySelectorAll('[data-fc-live-dir]');
+      for (const btn of liveDirs) {
+        btn.addEventListener('click', () => {
+          const nextDir = btn.dataset.fcLiveDir === 'th-to-hanzi' ? 'th-to-hanzi' : 'hanzi-to-th';
+          if (fc.direction !== nextDir) {
+            fc.direction = nextDir;
+            fc.flipped = false;
+            state.data.flashcardDirection = nextDir;
+            persistFlashcardSession();
+            saveQuizData(state.data);
+            renderFlashcard();
+          }
+        });
+      }
+
+      document.getElementById('fc-shuffle-now-btn').addEventListener('click', () => {
+        fc.cardIds = shuffleArray(fc.cardIds);
+        fc.currentIndex = 0;
+        fc.flipped = false;
+        fc.shuffled = true;
+        persistFlashcardSession();
+        renderFlashcard();
+        announce('สลับลำดับการ์ดเรียบร้อยแล้ว');
+      });
+
+      const stageEl = document.getElementById('fc-stage');
+      let touchStartX = null;
+      let touchStartY = null;
+      stageEl.addEventListener('touchstart', (e) => {
+        if (e.changedTouches && e.changedTouches.length > 0) {
+          touchStartX = e.changedTouches[0].clientX;
+          touchStartY = e.changedTouches[0].clientY;
+        }
+      }, { passive: true });
+      stageEl.addEventListener('touchend', (e) => {
+        if (touchStartX === null || !e.changedTouches || e.changedTouches.length === 0) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        touchStartX = null;
+        touchStartY = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          if (dx < 0) moveFlashcard(1);
+          else moveFlashcard(-1);
+        }
+      }, { passive: true });
+    }
+
+    function renderFlashcardSummary() {
+      const sum = state.flashcardSummary;
+      if (!sum) return;
+      state.screen = 'flashcard_summary';
+
+      const isDark = getResolvedTheme() === 'dark';
+      const titleText = sum.mode === 'set'
+        ? 'สรุปผลการฝึกแฟลชการ์ด · ชุดที่ ' + sum.setId
+        : 'สรุปผลทวนคำที่ยังจำไม่ได้ · ชุดที่ ' + sum.setId;
+
+      appEl.innerHTML =
+        '<header class="results-topbar">' +
+          '<div class="container results-topbar-inner">' +
+            '<button type="button" id="fc-sum-top-home-btn" class="btn btn-secondary btn-compact">← กลับหน้าหลัก</button>' +
+            '<button type="button" id="fc-sum-theme-btn" class="btn btn-secondary btn-compact" data-theme-toggle aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container results-main">' +
+          '<section class="score-card" aria-labelledby="fc-summary-heading">' +
+            '<div class="score-card-top">' +
+              '<h1 id="fc-summary-heading" class="score-heading" tabindex="-1">' + escapeHtml(titleText) + '</h1>' +
+              (sum.mode === 'set' && sum.isNewBest ? '<span class="new-best-badge">★ สถิติใหม่!</span>' : '') +
+            '</div>' +
+            (sum.mode === 'retry_unknown'
+              ? '<div class="mode-banner" role="note">โหมดทวนคำที่ยังจำไม่ได้ — ผลรอบนี้ไม่บันทึกทับสถิติชุด 50 คำ</div>'
+              : '') +
+            '<div class="score-metrics">' +
+              '<span class="score-big">จำได้ ' + sum.knownCount + ' / ' + sum.total + '</span>' +
+              '<span class="score-pct">' + sum.percentage + '%</span>' +
+            '</div>' +
+            '<div class="score-breakdown">' +
+              '<span class="pill pill-correct">จำได้แล้ว ' + sum.knownCount + ' คำ</span>' +
+              '<span class="pill pill-wrong">ยังจำไม่ได้ ' + sum.unknownCount + ' คำ</span>' +
+              (sum.unratedCount > 0 ? '<span class="pill pill-unanswered">ไม่ได้ประเมิน ' + sum.unratedCount + ' คำ</span>' : '') +
+            '</div>' +
+            '<div class="results-actions">' +
+              (sum.unknownCount > 0
+                ? '<button type="button" id="fc-retry-unknown-btn" class="btn btn-primary">ทวนเฉพาะคำที่ยังจำไม่ได้ (' + sum.unknownCount + ' คำ)</button>'
+                : '') +
+              '<button type="button" id="fc-retake-btn" class="btn ' + (sum.unknownCount > 0 ? 'btn-secondary' : 'btn-primary') + '">ฝึกชุดนี้ใหม่ทั้งหมด</button>' +
+              '<button type="button" id="fc-go-quiz-btn" class="btn btn-secondary">ไปทำ Quiz ชุดที่ ' + sum.setId + '</button>' +
+              (sum.setId < TOTAL_SETS
+                ? '<button type="button" id="fc-next-set-btn" class="btn btn-secondary">ชุดถัดไป →</button>'
+                : '') +
+              '<button type="button" id="fc-sum-home-btn" class="btn btn-secondary">กลับหน้าหลัก</button>' +
+            '</div>' +
+          '</section>' +
+        '</main>';
+
+      syncThemeToggleButtons();
+
+      const goHome = () => {
+        state.flashcardSummary = null;
+        state.data.activeHomeTab = 'flashcard';
+        saveQuizData(state.data);
+        renderHome();
+      };
+
+      document.getElementById('fc-sum-theme-btn').addEventListener('click', toggleTheme);
+      document.getElementById('fc-sum-top-home-btn').addEventListener('click', goHome);
+      document.getElementById('fc-sum-home-btn').addEventListener('click', goHome);
+      document.getElementById('fc-retake-btn').addEventListener('click', () => startNewFlashcardSet(sum.setId));
+      document.getElementById('fc-go-quiz-btn').addEventListener('click', () => startNewSet(sum.setId));
+
+      const retryBtn = document.getElementById('fc-retry-unknown-btn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', () => startRetryUnknownFlashcards(sum.setId, sum.unknownVocabIds));
+      }
+
+      const nextBtn = document.getElementById('fc-next-set-btn');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => startNewFlashcardSet(sum.setId + 1));
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (state.screen !== 'flashcard' || !state.flashcard) return;
+      if (resetDialog.open || partialSubmitDialog.open) return;
+      const tag = document.activeElement ? document.activeElement.tagName : '';
+      if (e.key === ' ') {
+        e.preventDefault();
+        toggleFlashcardFlip();
+      } else if (e.key === 'Enter' && tag !== 'BUTTON') {
+        e.preventDefault();
+        toggleFlashcardFlip();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        moveFlashcard(-1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        moveFlashcard(1);
+      } else if (e.key === '1') {
+        e.preventDefault();
+        rateFlashcard('unknown');
+      } else if (e.key === '2') {
+        e.preventDefault();
+        rateFlashcard('known');
+      }
+    });
+
     resetDialog.addEventListener('close', () => {
       const action = resetDialog.returnValue;
       resetDialog.returnValue = '';
       if (action === 'confirm') {
         clearAllQuizData();
         renderHome();
+      }
+    });
+
+    partialSubmitDialog.addEventListener('close', () => {
+      const action = partialSubmitDialog.returnValue;
+      partialSubmitDialog.returnValue = '';
+      if (action === 'confirm') {
+        finalizeQuizSubmission();
       }
     });
 
@@ -2247,6 +3471,8 @@
     if (state.data.inProgress && state.data.inProgress.active === true && state.data.inProgress.mode === 'set') {
       state.quiz = state.data.inProgress;
       renderQuiz();
+    } else if (state.data.flashcardInProgress && state.data.flashcardInProgress.active === true && state.data.flashcardInProgress.mode === 'set') {
+      resumeFlashcardSet();
     } else {
       renderHome();
     }
