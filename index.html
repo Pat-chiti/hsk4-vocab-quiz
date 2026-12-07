@@ -1,0 +1,2255 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>HSK 4 · แบบฝึกหัดคำศัพท์ 1,000 คำ</title>
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('hsk4_theme');
+      var metaScheme = document.querySelector('meta[name="color-scheme"]');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        if (metaScheme) metaScheme.content = savedTheme;
+        document.documentElement.dataset.theme = savedTheme;
+      } else {
+        if (metaScheme) metaScheme.content = 'light dark';
+        delete document.documentElement.dataset.theme;
+      }
+    } catch (err) {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-muted: #F5EFEA;
+      --surface-hover: #EDE4DC;
+      --border: #DFD3CA;
+      --border-strong: #9C8B82;
+
+      --crimson: #A61C24;
+      --crimson-hover: #8B151C;
+      --crimson-ink: #FFFFFF;
+      --crimson-text: #A61C24;
+      --crimson-tint: #FDF2F2;
+
+      --gold: #F2C14E;
+      --gold-ink: #1F1B1A;
+      --gold-border: #C4931E;
+
+      --ink: #1F1B1A;
+      --ink-secondary: #5C5250;
+
+      --correct-ink: #156E3F;
+      --correct-bg: #ECFDF3;
+      --correct-border: #156E3F;
+
+      --wrong-ink: #B42318;
+      --wrong-bg: #FEF3F2;
+      --wrong-border: #B42318;
+
+      --warn-ink: #8A4B00;
+      --warn-bg: #FFF7E0;
+      --warn-border: #D97706;
+
+      --focus-ring: #A61C24;
+      --shadow-sm: 0 1px 2px rgba(31, 27, 26, 0.06);
+      --shadow-md: 0 4px 12px rgba(31, 27, 26, 0.08);
+
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Sarabun", "Thonburi", "Sukhumvit Set", "Noto Sans Thai", "Segoe UI", sans-serif;
+      --font-pinyin: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      --font-hanzi: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Heiti SC", sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #141111;
+        --surface: #1E1919;
+        --surface-muted: #2A2222;
+        --surface-hover: #362C2C;
+        --border: #443737;
+        --border-strong: #736060;
+
+        --crimson: #B8252E;
+        --crimson-hover: #9C1D25;
+        --crimson-ink: #FFFFFF;
+        --crimson-text: #F5989D;
+        --crimson-tint: #33181A;
+
+        --gold: #F2C14E;
+        --gold-ink: #141111;
+        --gold-border: #F2C14E;
+
+        --ink: #F7F3F0;
+        --ink-secondary: #C9BEB9;
+
+        --correct-ink: #6CE9A6;
+        --correct-bg: #122B1E;
+        --correct-border: #6CE9A6;
+
+        --wrong-ink: #FDA29B;
+        --wrong-bg: #331618;
+        --wrong-border: #FDA29B;
+
+        --warn-ink: #FDBA74;
+        --warn-bg: #33210D;
+        --warn-border: #F59E0B;
+
+        --focus-ring: #F2C14E;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+        --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #141111;
+      --surface: #1E1919;
+      --surface-muted: #2A2222;
+      --surface-hover: #362C2C;
+      --border: #443737;
+      --border-strong: #736060;
+
+      --crimson: #B8252E;
+      --crimson-hover: #9C1D25;
+      --crimson-ink: #FFFFFF;
+      --crimson-text: #F5989D;
+      --crimson-tint: #33181A;
+
+      --gold: #F2C14E;
+      --gold-ink: #141111;
+      --gold-border: #F2C14E;
+
+      --ink: #F7F3F0;
+      --ink-secondary: #C9BEB9;
+
+      --correct-ink: #6CE9A6;
+      --correct-bg: #122B1E;
+      --correct-border: #6CE9A6;
+
+      --wrong-ink: #FDA29B;
+      --wrong-bg: #331618;
+      --wrong-border: #FDA29B;
+
+      --warn-ink: #FDBA74;
+      --warn-bg: #33210D;
+      --warn-border: #F59E0B;
+
+      --focus-ring: #F2C14E;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      line-height: 1.25;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--crimson);
+      color: var(--crimson-ink);
+      border-color: var(--crimson);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--crimson-hover);
+      border-color: var(--crimson-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--surface-muted);
+    }
+
+    .btn-danger {
+      background-color: var(--wrong-ink);
+      color: var(--surface);
+      border-color: var(--wrong-ink);
+    }
+
+    .btn-danger-outline {
+      background-color: var(--surface);
+      color: var(--wrong-ink);
+      border-color: var(--wrong-border);
+    }
+
+    .btn-danger-outline:hover:not(:disabled) {
+      background-color: var(--wrong-bg);
+    }
+
+    .btn-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Home Screen */
+    .home-header {
+      background: var(--crimson);
+      color: var(--crimson-ink);
+      border-bottom: 4px solid var(--gold);
+      padding-block: 16px;
+    }
+
+    .home-header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background-color: var(--gold);
+      color: var(--gold-ink);
+      font-weight: 800;
+      font-size: 0.875rem;
+      letter-spacing: 0.03em;
+      flex-shrink: 0;
+    }
+
+    .home-title {
+      margin: 0;
+      font-size: clamp(1.125rem, 2.5vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .home-subtitle {
+      margin: 2px 0 0;
+      font-size: 0.875rem;
+      opacity: 0.92;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-header {
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      min-height: 40px;
+      padding: 6px 12px;
+      font-size: 0.875rem;
+    }
+
+    .btn-header:hover:not(:disabled) {
+      background-color: rgba(255, 255, 255, 0.24);
+    }
+
+    .home-main {
+      padding-block: 20px 44px;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .stat-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-label {
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+      margin: 0 0 4px;
+    }
+
+    .stat-value {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--crimson-text);
+      margin: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .switch-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .switch-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .switch-hint {
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+    }
+
+    .switch-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      width: 52px;
+      height: 30px;
+      padding: 3px;
+      border-radius: 999px;
+      border: 2px solid var(--border-strong);
+      background-color: var(--surface-muted);
+      flex-shrink: 0;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .switch-btn[aria-checked="true"] {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+    }
+
+    .switch-thumb {
+      display: block;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--ink-secondary);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .switch-btn[aria-checked="true"] .switch-thumb {
+      transform: translateX(22px);
+      background-color: #FFFFFF;
+    }
+
+    .section-heading {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .sets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 14px;
+    }
+
+    .set-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .set-card.is-clickable {
+      cursor: pointer;
+    }
+
+    .set-card.is-clickable:hover {
+      border-color: var(--crimson-text);
+      box-shadow: var(--shadow-md);
+    }
+
+    .set-card.has-progress {
+      border-color: var(--gold-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .set-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .set-name {
+      margin: 0;
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .set-range {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background-color: var(--surface-muted);
+      color: var(--ink-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .set-progress-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background-color: var(--gold);
+      color: var(--gold-ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .set-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 10px;
+      border-radius: 10px;
+      background-color: var(--surface-muted);
+      font-size: 0.8125rem;
+    }
+
+    .set-stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .set-stat-k {
+      color: var(--ink-secondary);
+      font-size: 0.75rem;
+    }
+
+    .set-stat-v {
+      color: var(--ink);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .set-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .set-actions .btn {
+      flex: 1 1 0;
+      min-height: 42px;
+      font-size: 0.875rem;
+      padding: 8px 10px;
+    }
+
+    /* Quiz Exam Sheet */
+    .exam-sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: var(--surface);
+      border-bottom: 2px solid var(--crimson);
+      box-shadow: var(--shadow-md);
+      padding-block: 10px;
+    }
+
+    .exam-header-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .exam-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .exam-title-wrap {
+      flex: 1 1 auto;
+      min-width: 0;
+      text-align: center;
+    }
+
+    .exam-title {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--crimson-text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .exam-row-bottom {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .progress-wrap {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .progress-text {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    progress#exam-progress-bar {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      border: none;
+      background-color: var(--surface-muted);
+      accent-color: var(--crimson);
+    }
+
+    progress#exam-progress-bar::-webkit-progress-bar {
+      background-color: var(--surface-muted);
+      border-radius: 999px;
+    }
+
+    progress#exam-progress-bar::-webkit-progress-value {
+      background-color: var(--crimson);
+      border-radius: 999px;
+    }
+
+    progress#exam-progress-bar::-moz-progress-bar {
+      background-color: var(--crimson);
+      border-radius: 999px;
+    }
+
+    .btn-compact {
+      min-height: 38px;
+      padding: 6px 10px;
+      font-size: 0.8125rem;
+      white-space: nowrap;
+      border-radius: 8px;
+    }
+
+    .exam-main {
+      padding-block: 18px 48px;
+    }
+
+    .mode-banner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      border-radius: 12px;
+      background-color: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .question-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 140px;
+    }
+
+    .question-card.is-answered {
+      border-color: var(--border-strong);
+    }
+
+    .question-card.is-unanswered-alert {
+      border: 2px solid var(--wrong-border);
+      background-color: var(--wrong-bg);
+      box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.14);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 8px;
+      margin-bottom: 12px;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .q-num {
+      font-weight: 800;
+      color: var(--crimson-text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .q-pinyin {
+      font-family: var(--font-pinyin);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      color: var(--ink);
+    }
+
+    .q-pos {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 6px;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+
+    .q-dash {
+      color: var(--ink-secondary);
+    }
+
+    .q-meaning {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .q-alert {
+      margin: 0 0 10px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--wrong-border);
+      color: var(--wrong-ink);
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    .choices-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .choice-btn {
+      min-width: 0;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background-color: var(--surface-muted);
+      color: var(--ink);
+      text-align: left;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+
+    .choice-btn:hover:not(:disabled) {
+      background-color: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .choice-btn[aria-pressed="true"] {
+      background-color: var(--crimson-tint);
+      border: 2px solid var(--crimson);
+      box-shadow: inset 0 0 0 1px var(--crimson);
+    }
+
+    .choice-letter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      font-weight: 700;
+      font-size: 0.8125rem;
+      flex-shrink: 0;
+    }
+
+    .choice-btn[aria-pressed="true"] .choice-letter {
+      background-color: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+    }
+
+    .choice-hanzi {
+      font-family: var(--font-hanzi);
+      font-size: clamp(1.125rem, 4.2vw, 1.375rem);
+      font-weight: 600;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+
+    .exam-footer-submit {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .exam-footer-submit .btn {
+      width: 100%;
+      max-width: 340px;
+      min-height: 48px;
+      font-size: 1rem;
+    }
+
+    /* Results & Review */
+    .results-topbar {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding-block: 12px;
+    }
+
+    .results-topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .results-main {
+      padding-block: 20px 48px;
+    }
+
+    .score-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--crimson);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 18px;
+    }
+
+    .score-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .score-heading {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .new-best-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background-color: var(--gold);
+      color: var(--gold-ink);
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+
+    .score-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px 24px;
+      margin-bottom: 14px;
+    }
+
+    .score-big {
+      font-size: clamp(2rem, 6vw, 2.75rem);
+      font-weight: 800;
+      color: var(--crimson-text);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-pct {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-breakdown {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    .pill-correct {
+      background-color: var(--correct-bg);
+      color: var(--correct-ink);
+      border: 1px solid var(--correct-border);
+    }
+
+    .pill-wrong {
+      background-color: var(--wrong-bg);
+      color: var(--wrong-ink);
+      border: 1px solid var(--wrong-border);
+    }
+
+    .results-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Tabs */
+    .review-tablist {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 4px;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+      background-color: var(--surface);
+      border-radius: 12px 12px 0 0;
+      padding: 4px 8px 0;
+    }
+
+    .review-tab {
+      position: relative;
+      flex: none;
+      background: transparent;
+      border: none;
+      padding: 12px 14px;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .review-tab[aria-selected="true"] {
+      color: var(--crimson-text);
+    }
+
+    .review-tab[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 8px 0;
+      border-block-end: 3px solid var(--crimson-text);
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-card.is-correct-card {
+      border-left: 5px solid var(--correct-border);
+    }
+
+    .review-card.is-wrong-card {
+      border-left: 5px solid var(--wrong-border);
+    }
+
+    .review-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .review-status {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .review-status.correct {
+      background-color: var(--correct-bg);
+      color: var(--correct-ink);
+    }
+
+    .review-status.wrong {
+      background-color: var(--wrong-bg);
+      color: var(--wrong-ink);
+    }
+
+    .review-choice {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+      min-height: 50px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background-color: var(--surface-muted);
+      color: var(--ink);
+    }
+
+    .review-choice-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .review-choice.is-correct-opt {
+      background-color: var(--correct-bg);
+      border-color: var(--correct-border);
+      color: var(--correct-ink);
+    }
+
+    .review-choice.is-correct-opt .choice-letter {
+      background-color: var(--correct-ink);
+      border-color: var(--correct-ink);
+      color: var(--surface);
+    }
+
+    .review-choice.is-wrong-opt {
+      background-color: var(--wrong-bg);
+      border-color: var(--wrong-border);
+      color: var(--wrong-ink);
+    }
+
+    .review-choice.is-wrong-opt .choice-letter {
+      background-color: var(--wrong-ink);
+      border-color: var(--wrong-ink);
+      color: var(--surface);
+    }
+
+    .review-mark {
+      font-weight: 800;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .explanation-box {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .explain-row {
+      padding: 10px 12px;
+      border-radius: 10px;
+      line-height: 1.5;
+    }
+
+    .explain-wrong {
+      background-color: var(--wrong-bg);
+      border: 1px solid var(--wrong-border);
+      color: var(--wrong-ink);
+    }
+
+    .explain-correct {
+      background-color: var(--correct-bg);
+      border: 1px solid var(--correct-border);
+      color: var(--correct-ink);
+    }
+
+    .explain-hanzi {
+      font-family: var(--font-hanzi);
+      font-weight: 700;
+      font-size: 1.05em;
+    }
+
+    .explain-pinyin {
+      font-family: var(--font-pinyin);
+      font-weight: 700;
+    }
+
+    .empty-state {
+      background-color: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: 14px;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    /* Native Dialog */
+    dialog {
+      max-width: min(440px, calc(100vw - 32px));
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background-color: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-md);
+    }
+
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      overflow: hidden;
+      overscroll-behavior: contain;
+      background-color: rgba(20, 17, 17, 0.58);
+    }
+
+    .dialog-body {
+      padding: 22px;
+    }
+
+    .dialog-title {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--crimson-text);
+    }
+
+    .dialog-desc {
+      margin: 0 0 18px;
+      color: var(--ink-secondary);
+      font-size: 0.9375rem;
+      line-height: 1.5;
+    }
+
+    .dialog-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding-inline: 12px;
+      }
+
+      .summary-strip {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .stat-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+      }
+
+      .stat-label {
+        margin: 0;
+      }
+
+      .stat-value {
+        font-size: 1.15rem;
+      }
+
+      .exam-sticky-header {
+        padding-block: 6px;
+      }
+
+      .exam-header-inner {
+        gap: 5px;
+      }
+
+      .exam-row-top .btn-compact {
+        min-height: 34px;
+        padding: 4px 8px;
+        font-size: 0.78rem;
+      }
+
+      .exam-title {
+        font-size: 0.85rem;
+      }
+
+      .exam-row-bottom {
+        gap: 6px;
+      }
+
+      .exam-row-bottom .btn-compact {
+        min-height: 36px;
+        padding: 5px 8px;
+        font-size: 0.75rem;
+      }
+
+      .progress-text {
+        font-size: 0.75rem;
+      }
+
+      progress#exam-progress-bar {
+        height: 6px;
+      }
+
+      .question-card {
+        padding: 14px 12px;
+        scroll-margin-top: 130px;
+      }
+
+      .choices-grid {
+        gap: 8px;
+      }
+
+      .choice-btn {
+        padding: 8px 10px;
+        gap: 8px;
+      }
+
+      .choice-letter {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+      }
+
+      .results-actions .btn {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-dialog-title">
+    <div class="dialog-body">
+      <h1 id="reset-dialog-title" class="dialog-title">ยืนยันการล้างข้อมูล</h1>
+      <p class="dialog-desc">การล้างสถิติจะลบคะแนนสูงสุด คะแนนล่าสุด จำนวนครั้งที่ทำ และแบบฝึกหัดที่ทำค้างไว้ทั้งหมดออกจากอุปกรณ์นี้</p>
+      <form method="dialog" class="dialog-actions">
+        <button type="submit" value="cancel" class="btn btn-secondary" autofocus>ยกเลิก</button>
+        <button type="submit" value="confirm" class="btn btn-danger">ล้างข้อมูลทั้งหมด</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script>
+    const VOCAB_DATA = [{"id":1,"hanzi":"啊","pinyin":"ā","pos":"interj.","meaning":"อ๋อ, โอ้, อ้า (เสียงอุทาน)","hsk2":"HSK3"},{"id":2,"hanzi":"爱情","pinyin":"àiqíng","pos":"n.","meaning":"ความรัก (หนุ่มสาว), ความรักโรแมนติก","hsk2":"HSK4"},{"id":3,"hanzi":"爱心","pinyin":"àixīn","pos":"n.","meaning":"ความรักความเมตตา, น้ำใจ","hsk2":"HSK5"},{"id":4,"hanzi":"安检","pinyin":"ānjiǎn","pos":"v.","meaning":"ตรวจรักษาความปลอดภัย","hsk2":null},{"id":5,"hanzi":"安排","pinyin":"ānpái","pos":"v.","meaning":"จัดเตรียม, จัดการ, วางแผน","hsk2":"HSK4"},{"id":6,"hanzi":"按","pinyin":"àn","pos":"v., prep.","meaning":"กด, ตาม, ตามที่","hsk2":null},{"id":7,"hanzi":"按时","pinyin":"ànshí","pos":"adv.","meaning":"ตรงเวลา, ตามกำหนด","hsk2":"HSK4"},{"id":8,"hanzi":"按照","pinyin":"ànzhào","pos":"prep.","meaning":"ตามที่, ตาม, อ้างอิงตาม","hsk2":"HSK4"},{"id":9,"hanzi":"白酒","pinyin":"báijiǔ","pos":"n.","meaning":"เหล้าขาวจีน","hsk2":null},{"id":10,"hanzi":"办公","pinyin":"bàngōng","pos":"v.","meaning":"ทำงานออฟฟิศ, ทำงานธุรการ","hsk2":null},{"id":11,"hanzi":"办理","pinyin":"bànlǐ","pos":"v.","meaning":"จัดการ, ดำเนินการ (เอกสาร/ขั้นตอน)","hsk2":"HSK5"},{"id":12,"hanzi":"办事","pinyin":"bànshì","pos":"v.","meaning":"ทำธุระ, จัดการงาน","hsk2":null},{"id":13,"hanzi":"棒","pinyin":"bàng","pos":"adj.","meaning":"เยี่ยม, เก่ง, ไม้ท่อน","hsk2":"HSK4"},{"id":14,"hanzi":"保护","pinyin":"bǎohù","pos":"v.","meaning":"ปกป้อง, คุ้มครอง","hsk2":"HSK4"},{"id":15,"hanzi":"保证","pinyin":"bǎozhèng","pos":"v., n.","meaning":"รับรอง, รับประกัน, คำรับรอง","hsk2":"HSK4"},{"id":16,"hanzi":"抱","pinyin":"bào","pos":"v.","meaning":"กอด, อุ้ม","hsk2":"HSK4"},{"id":17,"hanzi":"报考","pinyin":"bàokǎo","pos":"v.","meaning":"สมัครสอบ (เข้าเรียน)","hsk2":null},{"id":18,"hanzi":"报名","pinyin":"bàomíng","pos":"v.","meaning":"สมัคร, ลงทะเบียน","hsk2":"HSK4"},{"id":19,"hanzi":"抱歉","pinyin":"bàoqiàn","pos":"adj.","meaning":"ขอโทษ, เสียใจ","hsk2":"HSK4"},{"id":20,"hanzi":"背","pinyin":"bēi","pos":"v.","meaning":"แบก, สะพายหลัง","hsk2":"HSK5"},{"id":21,"hanzi":"背包","pinyin":"bēibāo","pos":"n.","meaning":"กระเป๋าเป้","hsk2":null},{"id":22,"hanzi":"北部","pinyin":"běibù","pos":"n.","meaning":"ภาคเหนือ, ตอนเหนือ","hsk2":null},{"id":23,"hanzi":"倍","pinyin":"bèi","pos":"m.w.","meaning":"เท่า (ตัวคูณ)","hsk2":"HSK4"},{"id":24,"hanzi":"本科","pinyin":"běnkē","pos":"n.","meaning":"ระดับปริญญาตรี, หลักสูตรปริญญาตรี","hsk2":"HSK5"},{"id":25,"hanzi":"本来","pinyin":"běnlái","pos":"adj., adv.","meaning":"เดิม, แต่เดิม, ตอนแรก","hsk2":"HSK4"},{"id":26,"hanzi":"笨","pinyin":"bèn","pos":"adj.","meaning":"โง่, เซ่อ, ทื่อ","hsk2":"HSK4"},{"id":27,"hanzi":"鼻子","pinyin":"bízi","pos":"n.","meaning":"จมูก","hsk2":"HSK3"},{"id":28,"hanzi":"笔试","pinyin":"bǐshì","pos":"v.","meaning":"สอบข้อเขียน, ข้อสอบข้อเขียน","hsk2":null},{"id":29,"hanzi":"毕业","pinyin":"bìyè","pos":"v.","meaning":"จบการศึกษา, สำเร็จการศึกษา","hsk2":"HSK4"},{"id":30,"hanzi":"毕业生","pinyin":"bìyèshēng","pos":"n.","meaning":"บัณฑิต, ผู้จบการศึกษา","hsk2":null},{"id":31,"hanzi":"便于","pinyin":"biànyú","pos":"v.","meaning":"สะดวกต่อ, ง่ายต่อ","hsk2":"HSK6"},{"id":32,"hanzi":"标准","pinyin":"biāozhǔn","pos":"n., adj.","meaning":"มาตรฐาน, เกณฑ์","hsk2":"HSK4"},{"id":33,"hanzi":"表","pinyin":"biǎo","pos":"n.","meaning":"นาฬิกาข้อมือ, แบบฟอร์ม, ตาราง","hsk2":null},{"id":34,"hanzi":"表格","pinyin":"biǎogé","pos":"n.","meaning":"แบบฟอร์ม, ตาราง","hsk2":"HSK4"},{"id":35,"hanzi":"表示","pinyin":"biǎoshì","pos":"v.","meaning":"แสดงออก, บ่งบอก, แสดงให้เห็น","hsk2":"HSK4"},{"id":36,"hanzi":"表现","pinyin":"biǎoxiàn","pos":"v.","meaning":"แสดงออก, ปรากฏ, ผลงาน/พฤติกรรม","hsk2":"HSK5"},{"id":37,"hanzi":"表扬","pinyin":"biǎoyáng","pos":"v.","meaning":"ชมเชย, ยกย่อง","hsk2":"HSK4"},{"id":38,"hanzi":"饼干","pinyin":"bǐnggān","pos":"n.","meaning":"คุกกี้, บิสกิต, แครกเกอร์","hsk2":"HSK4"},{"id":39,"hanzi":"并","pinyin":"bìng","pos":"v., adv., conj.","meaning":"รวมกัน, (ใช้กับปฏิเสธ) ไม่เลย, และ","hsk2":null},{"id":40,"hanzi":"并且","pinyin":"bìngqiě","pos":"conj.","meaning":"และ, อีกทั้ง, นอกจากนี้","hsk2":"HSK4"},{"id":41,"hanzi":"播放","pinyin":"bōfàng","pos":"v.","meaning":"เปิดเล่น (ภาพ/เสียง), ออกอากาศ","hsk2":"HSK5"},{"id":42,"hanzi":"博士","pinyin":"bóshì","pos":"n.","meaning":"ปริญญาเอก, ดอกเตอร์","hsk2":"HSK4"},{"id":43,"hanzi":"不必","pinyin":"búbì","pos":"adv.","meaning":"ไม่จำเป็นต้อง, ไม่ต้อง","hsk2":null},{"id":44,"hanzi":"不便","pinyin":"búbiàn","pos":"adj., v.","meaning":"ไม่สะดวก, ลำบาก","hsk2":null},{"id":45,"hanzi":"不断","pinyin":"búduàn","pos":"v., adv.","meaning":"ต่อเนื่อง, ไม่หยุด, เรื่อย ๆ","hsk2":"HSK5"},{"id":46,"hanzi":"不够","pinyin":"búgòu","pos":"v., adv.","meaning":"ไม่พอ, ไม่เพียงพอ","hsk2":null},{"id":47,"hanzi":"不过","pinyin":"búguò","pos":"conj.","meaning":"แต่, อย่างไรก็ตาม, เพียงแต่","hsk2":"HSK4"},{"id":48,"hanzi":"不论","pinyin":"búlùn","pos":"conj.","meaning":"ไม่ว่า...ก็ตาม","hsk2":null},{"id":49,"hanzi":"步","pinyin":"bù","pos":"n.","meaning":"ก้าว, ขั้น","hsk2":null},{"id":50,"hanzi":"部","pinyin":"bù","pos":"n., m.w.","meaning":"ส่วน, แผนก, (ลักษณนามของหนัง)","hsk2":null},{"id":51,"hanzi":"不得不","pinyin":"bùdébù","pos":"adv.","meaning":"ต้อง, จำเป็นต้อง, ไม่มีทางเลือก","hsk2":"HSK4"},{"id":52,"hanzi":"部分","pinyin":"bùfen","pos":"n.","meaning":"ส่วน, ส่วนหนึ่ง","hsk2":"HSK4"},{"id":53,"hanzi":"不管","pinyin":"bùguǎn","pos":"conj.","meaning":"ไม่ว่า...ก็ตาม","hsk2":"HSK4"},{"id":54,"hanzi":"不光","pinyin":"bùguāng","pos":"adv., conj.","meaning":"ไม่เพียงแต่, ไม่ใช่แค่","hsk2":null},{"id":55,"hanzi":"不仅","pinyin":"bùjǐn","pos":"conj.","meaning":"ไม่เพียงแต่ (...แต่ยัง...)","hsk2":"HSK4"},{"id":56,"hanzi":"不满","pinyin":"bùmǎn","pos":"adj.","meaning":"ไม่พอใจ","hsk2":null},{"id":57,"hanzi":"部门","pinyin":"bùmén","pos":"n.","meaning":"แผนก, ฝ่าย, กอง","hsk2":"HSK5"},{"id":58,"hanzi":"不如","pinyin":"bùrú","pos":"v.","meaning":"สู้...ไม่ได้, สู้...ดีกว่า","hsk2":"HSK5"},{"id":59,"hanzi":"擦","pinyin":"cā","pos":"v.","meaning":"เช็ด, ถู, ขัด","hsk2":"HSK4"},{"id":60,"hanzi":"猜","pinyin":"cāi","pos":"v.","meaning":"เดา, ทาย","hsk2":"HSK4"},{"id":61,"hanzi":"材料","pinyin":"cáiliào","pos":"n.","meaning":"วัสดุ, เอกสาร, ข้อมูล","hsk2":"HSK4"},{"id":62,"hanzi":"参观","pinyin":"cānguān","pos":"v.","meaning":"เยี่ยมชม, ทัศนศึกษา","hsk2":"HSK4"},{"id":63,"hanzi":"参赛","pinyin":"cānsài","pos":"v.","meaning":"เข้าร่วมแข่งขัน","hsk2":null},{"id":64,"hanzi":"餐厅","pinyin":"cāntīng","pos":"n.","meaning":"ร้านอาหาร, โรงอาหาร","hsk2":"HSK4"},{"id":65,"hanzi":"操场","pinyin":"cāochǎng","pos":"n.","meaning":"สนามกีฬา, ลานกีฬา","hsk2":"HSK5"},{"id":66,"hanzi":"厕所","pinyin":"cèsuǒ","pos":"n.","meaning":"ห้องน้ำ, ส้วม","hsk2":"HSK4"},{"id":67,"hanzi":"查看","pinyin":"chákàn","pos":"v.","meaning":"ตรวจดู, เปิดดู, ตรวจสอบ","hsk2":null},{"id":68,"hanzi":"茶叶","pinyin":"cháyè","pos":"n.","meaning":"ใบชา","hsk2":null},{"id":69,"hanzi":"查找","pinyin":"cházhǎo","pos":"v.","meaning":"ค้นหา, สืบค้น","hsk2":null},{"id":70,"hanzi":"差点儿","pinyin":"chàdiǎnr","pos":"adj., adv.","meaning":"เกือบ, เกือบจะ, แย่กว่าเล็กน้อย","hsk2":null},{"id":71,"hanzi":"产生","pinyin":"chǎnshēng","pos":"v.","meaning":"เกิดขึ้น, ก่อให้เกิด, ผลิต","hsk2":"HSK5"},{"id":72,"hanzi":"厂","pinyin":"chǎng","pos":"n.","meaning":"โรงงาน","hsk2":null},{"id":73,"hanzi":"场","pinyin":"chǎng","pos":"m.w.","meaning":"ครั้ง, เกม, รอบ (ลักษณนามของการแข่ง/การแสดง)","hsk2":"HSK4"},{"id":74,"hanzi":"超过","pinyin":"chāoguò","pos":"v.","meaning":"เกิน, แซง, เหนือกว่า","hsk2":"HSK4"},{"id":75,"hanzi":"车速","pinyin":"chēsù","pos":"n.","meaning":"ความเร็วรถ","hsk2":null},{"id":76,"hanzi":"车位","pinyin":"chēwèi","pos":"n.","meaning":"ที่จอดรถ","hsk2":null},{"id":77,"hanzi":"城","pinyin":"chéng","pos":"n.","meaning":"เมือง, กำแพงเมือง","hsk2":null},{"id":78,"hanzi":"乘","pinyin":"chéng","pos":"v.","meaning":"โดยสาร, ขึ้น (รถ/เรือ/เครื่องบิน)","hsk2":"HSK6"},{"id":79,"hanzi":"成功","pinyin":"chénggōng","pos":"v., adj.","meaning":"สำเร็จ, ประสบความสำเร็จ","hsk2":"HSK4"},{"id":80,"hanzi":"乘客","pinyin":"chéngkè","pos":"n.","meaning":"ผู้โดยสาร","hsk2":null},{"id":81,"hanzi":"诚实","pinyin":"chéngshí","pos":"adj.","meaning":"ซื่อสัตย์, จริงใจ","hsk2":"HSK4"},{"id":82,"hanzi":"成为","pinyin":"chéngwéi","pos":"v.","meaning":"กลายเป็น, เป็น","hsk2":"HSK4"},{"id":83,"hanzi":"乘坐","pinyin":"chéngzuò","pos":"v.","meaning":"โดยสาร, นั่ง (รถ/เรือ/เครื่องบิน)","hsk2":"HSK4"},{"id":84,"hanzi":"吃惊","pinyin":"chījīng","pos":"v.","meaning":"ตกใจ, ประหลาดใจ","hsk2":"HSK4"},{"id":85,"hanzi":"迟","pinyin":"chí","pos":"adj.","meaning":"สาย, ช้า","hsk2":null},{"id":86,"hanzi":"重","pinyin":"chóng","pos":"adv.","meaning":"อีกครั้ง, ใหม่, ซ้ำ","hsk2":"HSK4"},{"id":87,"hanzi":"重新","pinyin":"chóngxīn","pos":"adv.","meaning":"ใหม่, อีกครั้ง, เริ่มใหม่","hsk2":"HSK4"},{"id":88,"hanzi":"出差","pinyin":"chūchāi","pos":"v.","meaning":"ไปทำงานต่างถิ่น, เดินทางไปติดต่อธุรกิจ","hsk2":"HSK4"},{"id":89,"hanzi":"出口","pinyin":"chūkǒu","pos":"n.","meaning":"ทางออก, ส่งออก","hsk2":"HSK5"},{"id":90,"hanzi":"出现","pinyin":"chūxiàn","pos":"v.","meaning":"ปรากฏ, โผล่ขึ้น","hsk2":"HSK4"},{"id":91,"hanzi":"出行","pinyin":"chūxíng","pos":"v.","meaning":"เดินทาง, ออกเดินทาง","hsk2":null},{"id":92,"hanzi":"出租","pinyin":"chūzū","pos":"v.","meaning":"ให้เช่า","hsk2":null},{"id":93,"hanzi":"厨房","pinyin":"chúfáng","pos":"n.","meaning":"ห้องครัว","hsk2":"HSK4"},{"id":94,"hanzi":"厨师","pinyin":"chúshī","pos":"n.","meaning":"เชฟ, พ่อครัว","hsk2":null},{"id":95,"hanzi":"窗","pinyin":"chuāng","pos":"n.","meaning":"หน้าต่าง","hsk2":null},{"id":96,"hanzi":"窗户","pinyin":"chuānghu","pos":"n.","meaning":"หน้าต่าง","hsk2":"HSK4"},{"id":97,"hanzi":"吹","pinyin":"chuī","pos":"v.","meaning":"เป่า, โม้","hsk2":"HSK5"},{"id":98,"hanzi":"词语","pinyin":"cíyǔ","pos":"n.","meaning":"คำศัพท์, วลี","hsk2":"HSK4"},{"id":99,"hanzi":"此","pinyin":"cǐ","pos":"pron.","meaning":"นี้, เหล่านี้","hsk2":null},{"id":100,"hanzi":"此次","pinyin":"cǐ cì","pos":"","meaning":"ครั้งนี้","hsk2":null},{"id":101,"hanzi":"此外","pinyin":"cǐwài","pos":"conj.","meaning":"นอกจากนี้, ยิ่งไปกว่านั้น","hsk2":"HSK5"},{"id":102,"hanzi":"从此","pinyin":"cóngcǐ","pos":"adv.","meaning":"ตั้งแต่นั้นมา, นับจากนี้ไป","hsk2":"HSK5"},{"id":103,"hanzi":"从来","pinyin":"cónglái","pos":"adv.","meaning":"ตลอดมา, (ใช้กับปฏิเสธ) ไม่เคยเลย","hsk2":"HSK4"},{"id":104,"hanzi":"从中","pinyin":"cóngzhōng","pos":"adv.","meaning":"จากในนั้น, จากตรงนั้น, จากสิ่งนั้น","hsk2":null},{"id":105,"hanzi":"粗","pinyin":"cū","pos":"adj.","meaning":"หนา (เส้นผ่านศูนย์กลาง), หยาบ","hsk2":null},{"id":106,"hanzi":"粗心","pinyin":"cūxīn","pos":"adj.","meaning":"ไม่รอบคอบ, สะเพร่า","hsk2":"HSK4"},{"id":107,"hanzi":"村","pinyin":"cūn","pos":"n.","meaning":"หมู่บ้าน","hsk2":null},{"id":108,"hanzi":"存","pinyin":"cún","pos":"v.","meaning":"เก็บ, ฝาก, สะสม","hsk2":"HSK4"},{"id":109,"hanzi":"错过","pinyin":"cuòguò","pos":"v.","meaning":"พลาด, ตกหล่น (โอกาส/รถไฟ)","hsk2":null},{"id":110,"hanzi":"错误","pinyin":"cuòwù","pos":"adj., n.","meaning":"ผิด, ความผิดพลาด","hsk2":"HSK4"},{"id":111,"hanzi":"答应","pinyin":"dāying","pos":"v.","meaning":"ตอบตกลง, รับปาก, ขานรับ","hsk2":"HSK5"},{"id":112,"hanzi":"答","pinyin":"dá","pos":"v.","meaning":"ตอบ, ตอบกลับ","hsk2":null},{"id":113,"hanzi":"答案","pinyin":"dá’àn","pos":"n.","meaning":"คำตอบ, เฉลย","hsk2":"HSK4"},{"id":114,"hanzi":"达到","pinyin":"dádào","pos":"v.","meaning":"บรรลุ, ถึง (เป้าหมาย)","hsk2":"HSK5"},{"id":115,"hanzi":"打招呼","pinyin":"dǎ zhāohu","pos":"","meaning":"ทักทาย, บอกล่วงหน้า","hsk2":"HSK4"},{"id":116,"hanzi":"打败","pinyin":"dǎbài","pos":"v.","meaning":"เอาชนะ, ตีแพ้","hsk2":null},{"id":117,"hanzi":"打工","pinyin":"dǎgōng","pos":"v.","meaning":"ทำงานพาร์ตไทม์, ทำงานรับจ้าง","hsk2":"HSK5"},{"id":118,"hanzi":"打扰","pinyin":"dǎrǎo","pos":"v.","meaning":"รบกวน, ก่อกวน","hsk2":"HSK4"},{"id":119,"hanzi":"打印","pinyin":"dǎyìn","pos":"v.","meaning":"พิมพ์ (ออกเครื่องพิมพ์), ปริ้นท์","hsk2":"HSK4"},{"id":120,"hanzi":"打印机","pinyin":"dǎyìnjī","pos":"n.","meaning":"เครื่องพิมพ์","hsk2":null},{"id":121,"hanzi":"打折","pinyin":"dǎzhé","pos":"v.","meaning":"ลดราคา","hsk2":"HSK4"},{"id":122,"hanzi":"打针","pinyin":"dǎzhēn","pos":"v.","meaning":"ฉีดยา","hsk2":"HSK4"},{"id":123,"hanzi":"大巴","pinyin":"dàbā","pos":"n.","meaning":"รถบัสใหญ่","hsk2":null},{"id":124,"hanzi":"大大","pinyin":"dàdà","pos":"adv.","meaning":"มาก, อย่างมาก","hsk2":null},{"id":125,"hanzi":"大夫","pinyin":"dàifu","pos":"n.","meaning":"หมอ, แพทย์","hsk2":"HSK4"},{"id":126,"hanzi":"大量","pinyin":"dàliàng","pos":"adj.","meaning":"จำนวนมาก, เป็นจำนวนมาก","hsk2":null},{"id":127,"hanzi":"大赛","pinyin":"dàsài","pos":"n.","meaning":"การแข่งขันรายการใหญ่","hsk2":null},{"id":128,"hanzi":"大厅","pinyin":"dàtīng","pos":"n.","meaning":"ห้องโถง, ล็อบบี้","hsk2":null},{"id":129,"hanzi":"大约","pinyin":"dàyuē","pos":"adv.","meaning":"ประมาณ, โดยประมาณ, น่าจะ","hsk2":"HSK4"},{"id":130,"hanzi":"大自然","pinyin":"dàzìrán","pos":"n.","meaning":"ธรรมชาติ","hsk2":null},{"id":131,"hanzi":"待","pinyin":"dāi","pos":"v.","meaning":"อยู่, พัก, อยู่ต่อ","hsk2":null},{"id":132,"hanzi":"戴","pinyin":"dài","pos":"v.","meaning":"สวม (แว่น/หมวก/เครื่องประดับ)","hsk2":"HSK4"},{"id":133,"hanzi":"袋子","pinyin":"dàizi","pos":"n.","meaning":"ถุง, ถุงใส่ของ","hsk2":null},{"id":134,"hanzi":"单位","pinyin":"dānwèi","pos":"n.","meaning":"หน่วยงาน, ที่ทำงาน, หน่วย (การวัด)","hsk2":"HSK5"},{"id":135,"hanzi":"当","pinyin":"dāng","pos":"v., prep.","meaning":"ทำหน้าที่เป็น, เป็น, เมื่อ (ตอนที่)","hsk2":"HSK4"},{"id":136,"hanzi":"当时","pinyin":"dāngshí","pos":"n.","meaning":"ตอนนั้น, ในเวลานั้น","hsk2":"HSK4"},{"id":137,"hanzi":"刀","pinyin":"dāo","pos":"n.","meaning":"มีด, ใบมีด","hsk2":"HSK4"},{"id":138,"hanzi":"导游","pinyin":"dǎoyóu","pos":"v., n.","meaning":"นำเที่ยว, ไกด์","hsk2":"HSK4"},{"id":139,"hanzi":"倒","pinyin":"dào","pos":"v.","meaning":"เท, กลับด้าน, คว่ำ","hsk2":"HSK4"},{"id":140,"hanzi":"道","pinyin":"dào","pos":"n., m.w.","meaning":"ถนน, วิธี, (ลักษณนามของคำถาม/อาหาร)","hsk2":null},{"id":141,"hanzi":"到底","pinyin":"dàodǐ","pos":"adv.","meaning":"ในที่สุด, สรุปแล้ว, กันแน่","hsk2":"HSK4"},{"id":142,"hanzi":"到来","pinyin":"dàolái","pos":"v.","meaning":"มาถึง, มาเยือน","hsk2":null},{"id":143,"hanzi":"道路","pinyin":"dàolù","pos":"n.","meaning":"ถนน, เส้นทาง","hsk2":null},{"id":144,"hanzi":"道歉","pinyin":"dàoqiàn","pos":"v.","meaning":"ขอโทษ, กล่าวคำขอโทษ","hsk2":"HSK4"},{"id":145,"hanzi":"得意","pinyin":"déyì","pos":"adj.","meaning":"ภูมิใจในตัวเอง, ลำพอง, ได้ใจ","hsk2":"HSK4"},{"id":146,"hanzi":"登机","pinyin":"dēngjī","pos":"v.","meaning":"ขึ้นเครื่องบิน","hsk2":null},{"id":147,"hanzi":"等","pinyin":"děng","pos":"part.","meaning":"ฯลฯ, และอื่น ๆ","hsk2":"HSK2"},{"id":148,"hanzi":"等到","pinyin":"děngdào","pos":"prep.","meaning":"รอจน, เมื่อถึงตอนที่","hsk2":null},{"id":149,"hanzi":"低","pinyin":"dī","pos":"adj., v.","meaning":"ต่ำ, ลดต่ำลง","hsk2":"HSK4"},{"id":150,"hanzi":"低价","pinyin":"dījià","pos":"n.","meaning":"ราคาต่ำ","hsk2":null},{"id":151,"hanzi":"低温","pinyin":"dīwēn","pos":"n.","meaning":"อุณหภูมิต่ำ","hsk2":null},{"id":152,"hanzi":"低于","pinyin":"dīyú","pos":"v.","meaning":"ต่ำกว่า","hsk2":null},{"id":153,"hanzi":"底","pinyin":"dǐ","pos":"n.","meaning":"ก้น, ฐาน, ปลาย (เดือน/ปี)","hsk2":"HSK4"},{"id":154,"hanzi":"底下","pinyin":"dǐxia","pos":"n.","meaning":"ข้างใต้, ด้านล่าง","hsk2":null},{"id":155,"hanzi":"地球","pinyin":"dìqiú","pos":"n.","meaning":"โลก, ลูกโลก","hsk2":"HSK4"},{"id":156,"hanzi":"地址","pinyin":"dìzhǐ","pos":"n.","meaning":"ที่อยู่","hsk2":"HSK4"},{"id":157,"hanzi":"点名","pinyin":"diǎnmíng","pos":"v.","meaning":"เรียกชื่อ, ขานชื่อ","hsk2":null},{"id":158,"hanzi":"点头","pinyin":"diǎntóu","pos":"v.","meaning":"พยักหน้า, เห็นด้วย","hsk2":null},{"id":159,"hanzi":"电动车","pinyin":"diàndòngchē","pos":"n.","meaning":"มอเตอร์ไซค์ไฟฟ้า, จักรยานไฟฟ้า, ยานพาหนะไฟฟ้า","hsk2":null},{"id":160,"hanzi":"电视剧","pinyin":"diànshìjù","pos":"n.","meaning":"ละครโทรทัศน์, ซีรีส์ทีวี","hsk2":null},{"id":161,"hanzi":"掉","pinyin":"diào","pos":"v.","meaning":"ตก, หล่น, หาย","hsk2":"HSK4"},{"id":162,"hanzi":"调查","pinyin":"diàochá","pos":"v.","meaning":"สืบสวน, สำรวจ","hsk2":"HSK4"},{"id":163,"hanzi":"订","pinyin":"dìng","pos":"v.","meaning":"จอง, สั่ง, สมัครรับ","hsk2":null},{"id":164,"hanzi":"定","pinyin":"dìng","pos":"v.","meaning":"ตัดสินใจ, กำหนด, ตกลง","hsk2":null},{"id":165,"hanzi":"东部","pinyin":"dōngbù","pos":"n.","meaning":"ภาคตะวันออก, ตอนตะวันออก","hsk2":null},{"id":166,"hanzi":"动车","pinyin":"dòngchē","pos":"n.","meaning":"รถไฟความเร็วสูง (ชนิดหนึ่ง)","hsk2":null},{"id":167,"hanzi":"动作","pinyin":"dòngzuò","pos":"n.","meaning":"การเคลื่อนไหว, ท่าทาง, การกระทำ","hsk2":"HSK4"},{"id":168,"hanzi":"读者","pinyin":"dúzhě","pos":"n.","meaning":"ผู้อ่าน","hsk2":null},{"id":169,"hanzi":"堵车","pinyin":"dǔchē","pos":"v.","meaning":"รถติด","hsk2":"HSK4"},{"id":170,"hanzi":"度假","pinyin":"dùjià","pos":"v.","meaning":"ไปพักร้อน, ไปเที่ยวพักผ่อน","hsk2":null},{"id":171,"hanzi":"肚子","pinyin":"dùzi","pos":"n.","meaning":"ท้อง, พุง","hsk2":"HSK4"},{"id":172,"hanzi":"短信","pinyin":"duǎnxìn","pos":"n.","meaning":"ข้อความสั้น, SMS","hsk2":"HSK4"},{"id":173,"hanzi":"队","pinyin":"duì","pos":"n.","meaning":"ทีม, แถว (คน)","hsk2":null},{"id":174,"hanzi":"对方","pinyin":"duìfāng","pos":"n.","meaning":"อีกฝ่าย, ฝ่ายตรงข้าม, อีกฝ่ายหนึ่ง","hsk2":"HSK5"},{"id":175,"hanzi":"对面","pinyin":"duìmiàn","pos":"n.","meaning":"ฝั่งตรงข้าม, ตรงข้าม","hsk2":"HSK4"},{"id":176,"hanzi":"对于","pinyin":"duìyú","pos":"prep.","meaning":"สำหรับ, เกี่ยวกับ, ต่อ","hsk2":"HSK4"},{"id":177,"hanzi":"队员","pinyin":"duìyuán","pos":"n.","meaning":"สมาชิกทีม","hsk2":null},{"id":178,"hanzi":"队长","pinyin":"duìzhǎng","pos":"n.","meaning":"กัปตันทีม, หัวหน้าทีม","hsk2":null},{"id":179,"hanzi":"顿","pinyin":"dùn","pos":"m.w.","meaning":"มื้อ, ครั้ง (ลักษณนามของมื้ออาหาร/การดุด่า/การตี)","hsk2":"HSK5"},{"id":180,"hanzi":"多么","pinyin":"duōme","pos":"adv.","meaning":"ช่างเป็น...เสียจริง (ใช้ในประโยคอุทาน)","hsk2":"HSK3"},{"id":181,"hanzi":"多数","pinyin":"duōshù","pos":"n.","meaning":"ส่วนใหญ่, คนส่วนใหญ่","hsk2":null},{"id":182,"hanzi":"多样","pinyin":"duōyàng","pos":"adj.","meaning":"หลากหลาย, แตกต่างกัน","hsk2":null},{"id":183,"hanzi":"而","pinyin":"ér","pos":"conj.","meaning":"และ, แต่, ทว่า","hsk2":"HSK4"},{"id":184,"hanzi":"儿童","pinyin":"értóng","pos":"n.","meaning":"เด็ก, เด็ก ๆ","hsk2":"HSK4"},{"id":185,"hanzi":"发出","pinyin":"fāchū","pos":"v.","meaning":"ส่งออก, ปล่อยออก, ออก (ประกาศ)","hsk2":null},{"id":186,"hanzi":"发送","pinyin":"fāsòng","pos":"v.","meaning":"ส่ง, ส่งผ่าน","hsk2":null},{"id":187,"hanzi":"法","pinyin":"fǎ","pos":"n.","meaning":"กฎหมาย, วิธีการ, แนวทาง","hsk2":null},{"id":188,"hanzi":"法律","pinyin":"fǎlǜ","pos":"n.","meaning":"กฎหมาย","hsk2":"HSK4"},{"id":189,"hanzi":"翻译","pinyin":"fānyì","pos":"v., n.","meaning":"แปล (เอกสาร), แปลสด, ล่าม/นักแปล","hsk2":"HSK4"},{"id":190,"hanzi":"烦","pinyin":"fán","pos":"adj., v.","meaning":"รำคาญ, เบื่อหน่าย, รบกวน","hsk2":null},{"id":191,"hanzi":"烦恼","pinyin":"fánnǎo","pos":"adj.","meaning":"กังวล, ทุกข์ใจ, ความกังวล","hsk2":"HSK4"},{"id":192,"hanzi":"反对","pinyin":"fǎnduì","pos":"v.","meaning":"คัดค้าน, ไม่เห็นด้วย","hsk2":"HSK4"},{"id":193,"hanzi":"方面","pinyin":"fāngmiàn","pos":"n.","meaning":"ด้าน, แง่มุม","hsk2":"HSK4"},{"id":194,"hanzi":"方式","pinyin":"fāngshì","pos":"n.","meaning":"วิธี, รูปแบบ, แบบ","hsk2":"HSK4"},{"id":195,"hanzi":"房东","pinyin":"fángdōng","pos":"n.","meaning":"เจ้าของบ้านเช่า, เจ้าของห้องเช่า","hsk2":"HSK4"},{"id":196,"hanzi":"房租","pinyin":"fángzū","pos":"n.","meaning":"ค่าเช่า","hsk2":null},{"id":197,"hanzi":"放弃","pinyin":"fàngqì","pos":"v.","meaning":"ล้มเลิก, ละทิ้ง","hsk2":"HSK4"},{"id":198,"hanzi":"放松","pinyin":"fàngsōng","pos":"v.","meaning":"ผ่อนคลาย, ทำให้หลวม","hsk2":"HSK4"},{"id":199,"hanzi":"费","pinyin":"fèi","pos":"n., v.","meaning":"ค่าธรรมเนียม, ค่าใช้จ่าย, สิ้นเปลือง","hsk2":null},{"id":200,"hanzi":"费用","pinyin":"fèiyong","pos":"n.","meaning":"ค่าใช้จ่าย, ค่าธรรมเนียม","hsk2":null},{"id":201,"hanzi":"分数","pinyin":"fēnshù","pos":"n.","meaning":"คะแนน, เกรด, เศษส่วน","hsk2":null},{"id":202,"hanzi":"分为","pinyin":"fēnwéi","pos":"v.","meaning":"แบ่งเป็น, แบ่งออกเป็น","hsk2":null},{"id":203,"hanzi":"份","pinyin":"fèn","pos":"m.w.","meaning":"ส่วน, ชุด, ฉบับ (ลักษณนามของส่วนแบ่ง/สำเนา/งาน/ของขวัญ)","hsk2":"HSK4"},{"id":204,"hanzi":"丰富","pinyin":"fēngfù","pos":"adj.","meaning":"อุดมสมบูรณ์, หลากหลาย, มากมาย","hsk2":"HSK4"},{"id":205,"hanzi":"风景","pinyin":"fēngjǐng","pos":"n.","meaning":"ทิวทัศน์, วิว","hsk2":"HSK5"},{"id":206,"hanzi":"否则","pinyin":"fǒuzé","pos":"conj.","meaning":"มิฉะนั้น, ไม่เช่นนั้น","hsk2":"HSK4"},{"id":207,"hanzi":"幅","pinyin":"fú","pos":"m.w.","meaning":"ผืน, ภาพ (ลักษณนามของภาพวาด/ผ้า)","hsk2":"HSK5"},{"id":208,"hanzi":"符合","pinyin":"fúhé","pos":"v.","meaning":"ตรงตาม (มาตรฐาน), สอดคล้อง, เข้ากัน","hsk2":"HSK4"},{"id":209,"hanzi":"付","pinyin":"fù","pos":"v.","meaning":"จ่าย, ส่งให้","hsk2":null},{"id":210,"hanzi":"父母","pinyin":"fùmǔ","pos":"n.","meaning":"พ่อแม่, บิดามารดา","hsk2":null},{"id":211,"hanzi":"父女","pinyin":"fùnǚ","pos":"n.","meaning":"พ่อกับลูกสาว","hsk2":null},{"id":212,"hanzi":"父亲","pinyin":"fùqīn","pos":"n.","meaning":"บิดา, พ่อ","hsk2":"HSK4"},{"id":213,"hanzi":"复印","pinyin":"fùyìn","pos":"v.","meaning":"ถ่ายเอกสาร, ถ่ายสำเนา","hsk2":"HSK4"},{"id":214,"hanzi":"复杂","pinyin":"fùzá","pos":"adj.","meaning":"ซับซ้อน, ยุ่งยาก","hsk2":"HSK4"},{"id":215,"hanzi":"负责","pinyin":"fùzé","pos":"v., adj.","meaning":"รับผิดชอบ, ดูแล, ซื่อสัตย์/รับผิดชอบ","hsk2":"HSK4"},{"id":216,"hanzi":"负责人","pinyin":"fùzérén","pos":"n.","meaning":"ผู้รับผิดชอบ","hsk2":null},{"id":217,"hanzi":"父子","pinyin":"fùzǐ","pos":"n.","meaning":"พ่อกับลูกชาย","hsk2":null},{"id":218,"hanzi":"改","pinyin":"gǎi","pos":"v.","meaning":"เปลี่ยน, แก้ไข, ปรับ","hsk2":null},{"id":219,"hanzi":"改变","pinyin":"gǎibiàn","pos":"v.","meaning":"เปลี่ยนแปลง, ปรับเปลี่ยน","hsk2":"HSK4"},{"id":220,"hanzi":"干","pinyin":"gān","pos":"adj.","meaning":"แห้ง, ของแห้ง","hsk2":"HSK4"},{"id":221,"hanzi":"干杯","pinyin":"gānbēi","pos":"v.","meaning":"ชนแก้ว, ดื่มอวยพร","hsk2":"HSK4"},{"id":222,"hanzi":"赶","pinyin":"gǎn","pos":"v.","meaning":"รีบ, ไล่ให้ทัน (รถ/รถไฟ), ไล่ไป","hsk2":"HSK4"},{"id":223,"hanzi":"敢","pinyin":"gǎn","pos":"v.","meaning":"กล้า","hsk2":"HSK4"},{"id":224,"hanzi":"感","pinyin":"gǎn","pos":"suffix","meaning":"(คำต่อท้าย) ความรู้สึก, สำนึก","hsk2":null},{"id":225,"hanzi":"感动","pinyin":"gǎndòng","pos":"adj., v.","meaning":"ซาบซึ้ง, ประทับใจ, ทำให้ซาบซึ้ง","hsk2":"HSK4"},{"id":226,"hanzi":"赶紧","pinyin":"gǎnjǐn","pos":"adv.","meaning":"รีบ, ทันที, เร่งรีบ","hsk2":"HSK5"},{"id":227,"hanzi":"感觉","pinyin":"gǎnjué","pos":"n., v.","meaning":"ความรู้สึก, สัมผัส, รู้สึก","hsk2":"HSK4"},{"id":228,"hanzi":"赶快","pinyin":"gǎnkuài","pos":"adv.","meaning":"รีบ, ทันที, เร็วเข้า","hsk2":"HSK5"},{"id":229,"hanzi":"感情","pinyin":"gǎnqíng","pos":"n.","meaning":"ความรู้สึก, อารมณ์, ความผูกพัน","hsk2":"HSK4"},{"id":230,"hanzi":"感人","pinyin":"gǎnrén","pos":"adj.","meaning":"ซาบซึ้ง, ประทับใจ","hsk2":null},{"id":231,"hanzi":"赶上","pinyin":"gǎnshàng","pos":"v.","meaning":"ตามทัน, ทันเวลา, บังเอิญเจอ","hsk2":null},{"id":232,"hanzi":"感受","pinyin":"gǎnshòu","pos":"v., n.","meaning":"รู้สึก, สัมผัส, ความรู้สึก","hsk2":"HSK5"},{"id":233,"hanzi":"感谢","pinyin":"gǎnxiè","pos":"v.","meaning":"ขอบคุณ, ซาบซึ้งใจ","hsk2":"HSK4"},{"id":234,"hanzi":"干活儿","pinyin":"gànhuór","pos":"v.","meaning":"ทำงาน, ทำหน้าที่","hsk2":"HSK5"},{"id":235,"hanzi":"钢琴","pinyin":"gāngqín","pos":"n.","meaning":"เปียโน","hsk2":null},{"id":236,"hanzi":"高价","pinyin":"gāojià","pos":"n.","meaning":"ราคาสูง","hsk2":null},{"id":237,"hanzi":"高考","pinyin":"gāokǎo","pos":"n.","meaning":"สอบเข้ามหาวิทยาลัย (เกาเข่า)","hsk2":null},{"id":238,"hanzi":"高速","pinyin":"gāosù","pos":"adj.","meaning":"ความเร็วสูง, อย่างรวดเร็ว, ทางด่วน","hsk2":null},{"id":239,"hanzi":"高温","pinyin":"gāowēn","pos":"n.","meaning":"อุณหภูมิสูง","hsk2":null},{"id":240,"hanzi":"高于","pinyin":"gāoyú","pos":"v.","meaning":"สูงกว่า, เกิน","hsk2":null},{"id":241,"hanzi":"胳膊","pinyin":"gēbo","pos":"n.","meaning":"แขน, ท่อนแขน","hsk2":"HSK4"},{"id":242,"hanzi":"歌声","pinyin":"gēshēng","pos":"n.","meaning":"เสียงร้องเพลง, เสียงเพลง","hsk2":null},{"id":243,"hanzi":"歌手","pinyin":"gēshǒu","pos":"n.","meaning":"นักร้อง","hsk2":null},{"id":244,"hanzi":"各","pinyin":"gè","pos":"pron., adv.","meaning":"แต่ละ, ทุก, ต่าง ๆ","hsk2":"HSK4"},{"id":245,"hanzi":"各地","pinyin":"gèdì","pos":"n.","meaning":"ที่ต่าง ๆ, ทุกแห่ง","hsk2":null},{"id":246,"hanzi":"各个","pinyin":"gègè","pos":"pron., adv.","meaning":"แต่ละ, ทุก, ทีละอย่าง","hsk2":null},{"id":247,"hanzi":"各位","pinyin":"gèwèi","pos":"pron.","meaning":"ทุกท่าน, ทุกคน, สุภาพบุรุษสุภาพสตรี","hsk2":null},{"id":248,"hanzi":"各种","pinyin":"gèzhǒng","pos":"pron.","meaning":"ทุกชนิด, หลากหลายชนิด","hsk2":null},{"id":249,"hanzi":"更加","pinyin":"gèngjiā","pos":"adv.","meaning":"ยิ่งขึ้น, มากขึ้นไปอีก","hsk2":null},{"id":250,"hanzi":"工厂","pinyin":"gōngchǎng","pos":"n.","meaning":"โรงงาน","hsk2":"HSK5"},{"id":251,"hanzi":"功夫","pinyin":"gōngfu","pos":"n.","meaning":"กังฟู, ฝีมือ/ทักษะ, เวลาและแรงที่ใช้","hsk2":"HSK4"},{"id":252,"hanzi":"公共","pinyin":"gōnggòng","pos":"adj.","meaning":"สาธารณะ, ส่วนรวม","hsk2":null},{"id":253,"hanzi":"功课","pinyin":"gōngkè","pos":"n.","meaning":"การบ้าน, บทเรียน","hsk2":null},{"id":254,"hanzi":"公里","pinyin":"gōnglǐ","pos":"m.w.","meaning":"กิโลเมตร","hsk2":"HSK4"},{"id":255,"hanzi":"公路","pinyin":"gōnglù","pos":"n.","meaning":"ทางหลวง, ถนนสายหลัก","hsk2":null},{"id":256,"hanzi":"工人","pinyin":"gōngrén","pos":"n.","meaning":"คนงาน, กรรมกร","hsk2":"HSK5"},{"id":257,"hanzi":"工资","pinyin":"gōngzī","pos":"n.","meaning":"เงินเดือน, ค่าจ้าง","hsk2":"HSK4"},{"id":258,"hanzi":"共","pinyin":"gòng","pos":"adv.","meaning":"รวม, ทั้งหมด, ด้วยกัน","hsk2":null},{"id":259,"hanzi":"共同","pinyin":"gòngtóng","pos":"adj.","meaning":"ร่วมกัน, เหมือนกัน, ส่วนรวม","hsk2":"HSK4"},{"id":260,"hanzi":"够","pinyin":"gòu","pos":"v., adv.","meaning":"พอ, ถึง, ค่อนข้าง","hsk2":"HSK4"},{"id":261,"hanzi":"购买","pinyin":"gòumǎi","pos":"v.","meaning":"ซื้อ, จัดซื้อ","hsk2":null},{"id":262,"hanzi":"购物","pinyin":"gòuwù","pos":"v.","meaning":"ช้อปปิ้ง, ซื้อของ","hsk2":"HSK4"},{"id":263,"hanzi":"估计","pinyin":"gūjì","pos":"v.","meaning":"ประมาณ, คาดว่า, เดา","hsk2":"HSK4"},{"id":264,"hanzi":"姑娘","pinyin":"gūniang","pos":"n.","meaning":"สาวน้อย, หญิงสาว","hsk2":"HSK5"},{"id":265,"hanzi":"鼓励","pinyin":"gǔlì","pos":"v.","meaning":"ให้กำลังใจ, ส่งเสริม","hsk2":"HSK4"},{"id":266,"hanzi":"顾客","pinyin":"gùkè","pos":"n.","meaning":"ลูกค้า","hsk2":"HSK4"},{"id":267,"hanzi":"故意","pinyin":"gùyì","pos":"adv.","meaning":"ตั้งใจ, จงใจ","hsk2":"HSK4"},{"id":268,"hanzi":"挂","pinyin":"guà","pos":"v.","meaning":"แขวน, วาง (สายโทรศัพท์)","hsk2":"HSK4"},{"id":269,"hanzi":"关键","pinyin":"guānjiàn","pos":"n., adj.","meaning":"สำคัญ, จุดสำคัญ, หัวใจ","hsk2":"HSK4"},{"id":270,"hanzi":"观看","pinyin":"guānkàn","pos":"v.","meaning":"ดู, ชม","hsk2":null},{"id":271,"hanzi":"观众","pinyin":"guānzhòng","pos":"n.","meaning":"ผู้ชม, คนดู","hsk2":"HSK4"},{"id":272,"hanzi":"管","pinyin":"guǎn","pos":"v.","meaning":"ควบคุมดูแล, เกี่ยวข้อง, ดูแล","hsk2":null},{"id":273,"hanzi":"管理","pinyin":"guǎnlǐ","pos":"v.","meaning":"บริหาร, จัดการ, ดูแล","hsk2":"HSK4"},{"id":274,"hanzi":"光","pinyin":"guāng","pos":"n., adj., v., adv.","meaning":"แสงสว่าง, หมดเกลี้ยง, เพียง","hsk2":"HSK4"},{"id":275,"hanzi":"广播","pinyin":"guǎngbō","pos":"v., n.","meaning":"กระจายเสียง, วิทยุ, ประกาศ","hsk2":"HSK4"},{"id":276,"hanzi":"广告","pinyin":"guǎnggào","pos":"n.","meaning":"โฆษณา","hsk2":"HSK4"},{"id":277,"hanzi":"逛","pinyin":"guàng","pos":"v.","meaning":"เดินเล่น, เดินดูของ, เที่ยวเตร่","hsk2":"HSK4"},{"id":278,"hanzi":"规定","pinyin":"guīdìng","pos":"v., n.","meaning":"กำหนด, กฎ, ระเบียบ","hsk2":"HSK4"},{"id":279,"hanzi":"国籍","pinyin":"guójí","pos":"n.","meaning":"สัญชาติ","hsk2":"HSK4"},{"id":280,"hanzi":"国际","pinyin":"guójì","pos":"adj., n.","meaning":"นานาชาติ, ระหว่างประเทศ","hsk2":"HSK4"},{"id":281,"hanzi":"果汁","pinyin":"guǒzhī","pos":"n.","meaning":"น้ำผลไม้","hsk2":"HSK4"},{"id":282,"hanzi":"过程","pinyin":"guòchéng","pos":"n.","meaning":"กระบวนการ, ขั้นตอน","hsk2":"HSK4"},{"id":283,"hanzi":"海洋","pinyin":"hǎiyáng","pos":"n.","meaning":"มหาสมุทร, ทะเล","hsk2":"HSK4"},{"id":284,"hanzi":"害羞","pinyin":"hàixiū","pos":"adj.","meaning":"ขี้อาย, เขินอาย","hsk2":"HSK4"},{"id":285,"hanzi":"寒假","pinyin":"hánjià","pos":"n.","meaning":"ปิดเทอมหน้าหนาว","hsk2":"HSK4"},{"id":286,"hanzi":"寒冷","pinyin":"hánlěng","pos":"adj.","meaning":"หนาวเย็น","hsk2":null},{"id":287,"hanzi":"喊","pinyin":"hǎn","pos":"v.","meaning":"ตะโกน, เรียก, ร้อง","hsk2":"HSK5"},{"id":288,"hanzi":"汗","pinyin":"hàn","pos":"n.","meaning":"เหงื่อ","hsk2":"HSK4"},{"id":289,"hanzi":"航班","pinyin":"hángbān","pos":"n.","meaning":"เที่ยวบิน","hsk2":"HSK4"},{"id":290,"hanzi":"好处","pinyin":"hǎochù","pos":"n.","meaning":"ข้อดี, ประโยชน์","hsk2":"HSK4"},{"id":291,"hanzi":"好好","pinyin":"hǎohǎo","pos":"adj., adv.","meaning":"ให้ดี ๆ, อย่างเต็มที่, ปกติดี","hsk2":null},{"id":292,"hanzi":"好笑","pinyin":"hǎoxiào","pos":"adj.","meaning":"ตลก, น่าขัน","hsk2":null},{"id":293,"hanzi":"合格","pinyin":"hégé","pos":"adj.","meaning":"ผ่านเกณฑ์, ได้มาตรฐาน","hsk2":"HSK4"},{"id":294,"hanzi":"盒子","pinyin":"hézi","pos":"n.","meaning":"กล่อง, ตลับ","hsk2":"HSK4"},{"id":295,"hanzi":"红包","pinyin":"hóngbāo","pos":"n.","meaning":"อั่งเปา, ซองเงินแดง","hsk2":null},{"id":296,"hanzi":"厚","pinyin":"hòu","pos":"adj.","meaning":"หนา, ลึกซึ้ง (ความรู้สึก), ใจกว้าง","hsk2":"HSK4"},{"id":297,"hanzi":"后悔","pinyin":"hòuhuǐ","pos":"v.","meaning":"เสียใจภายหลัง, เสียดาย","hsk2":"HSK4"},{"id":298,"hanzi":"忽然","pinyin":"hūrán","pos":"adv.","meaning":"ทันใด, อยู่ ๆ ก็","hsk2":"HSK5"},{"id":299,"hanzi":"互联网","pinyin":"hùliánwǎng","pos":"n.","meaning":"อินเทอร์เน็ต","hsk2":"HSK4"},{"id":300,"hanzi":"护士","pinyin":"hùshi","pos":"n.","meaning":"พยาบาล","hsk2":"HSK4"},{"id":301,"hanzi":"互相","pinyin":"hùxiāng","pos":"adv.","meaning":"ซึ่งกันและกัน, ต่างฝ่ายต่าง","hsk2":"HSK4"},{"id":302,"hanzi":"话剧","pinyin":"huàjù","pos":"n.","meaning":"ละครเวที","hsk2":null},{"id":303,"hanzi":"怀疑","pinyin":"huáiyí","pos":"v.","meaning":"สงสัย, ไม่แน่ใจ","hsk2":"HSK4"},{"id":304,"hanzi":"坏处","pinyin":"huàichù","pos":"n.","meaning":"ข้อเสีย, โทษ, อันตราย","hsk2":null},{"id":305,"hanzi":"环保","pinyin":"huánbǎo","pos":"n., adj.","meaning":"อนุรักษ์สิ่งแวดล้อม, รักษ์โลก","hsk2":null},{"id":306,"hanzi":"换乘","pinyin":"huànchéng","pos":"v.","meaning":"เปลี่ยนสาย (รถไฟ/รถเมล์)","hsk2":null},{"id":307,"hanzi":"回复","pinyin":"huífù","pos":"v.","meaning":"ตอบกลับ, ตอบ","hsk2":null},{"id":308,"hanzi":"回信","pinyin":"huíxìn","pos":"v., n.","meaning":"ตอบจดหมาย, จดหมายตอบ","hsk2":null},{"id":309,"hanzi":"回忆","pinyin":"huíyì","pos":"v.","meaning":"ระลึกถึง, ย้อนนึกถึง, ความทรงจำ","hsk2":"HSK4"},{"id":310,"hanzi":"会员","pinyin":"huìyuán","pos":"n.","meaning":"สมาชิก","hsk2":null},{"id":311,"hanzi":"活","pinyin":"huó","pos":"v., adj., n.","meaning":"มีชีวิต, เป็น, งาน","hsk2":null},{"id":312,"hanzi":"活动","pinyin":"huódòng","pos":"v., n.","meaning":"เคลื่อนไหว, กิจกรรม, งานอีเวนต์","hsk2":"HSK4"},{"id":313,"hanzi":"活泼","pinyin":"huópō","pos":"adj.","meaning":"ร่าเริง, มีชีวิตชีวา","hsk2":"HSK4"},{"id":314,"hanzi":"火","pinyin":"huǒ","pos":"n., adj.","meaning":"ไฟ, ดัง/ฮิตมาก","hsk2":"HSK4"},{"id":315,"hanzi":"货","pinyin":"huò","pos":"n.","meaning":"สินค้า, ของ","hsk2":null},{"id":316,"hanzi":"获得","pinyin":"huòdé","pos":"v.","meaning":"ได้รับ, ได้มา, ชนะ","hsk2":"HSK4"},{"id":317,"hanzi":"获奖","pinyin":"huòjiǎng","pos":"v.","meaning":"ได้รางวัล","hsk2":null},{"id":318,"hanzi":"获取","pinyin":"huòqǔ","pos":"v.","meaning":"ได้มา, ได้รับ, ดึงข้อมูล","hsk2":null},{"id":319,"hanzi":"基本","pinyin":"jīběn","pos":"adj., adv.","meaning":"พื้นฐาน, เบื้องต้น, โดยพื้นฐาน","hsk2":"HSK5"},{"id":320,"hanzi":"基本上","pinyin":"jīběnshàng","pos":"adv.","meaning":"โดยพื้นฐาน, โดยรวม, ส่วนใหญ่","hsk2":null},{"id":321,"hanzi":"基础","pinyin":"jīchǔ","pos":"n.","meaning":"พื้นฐาน, รากฐาน","hsk2":"HSK4"},{"id":322,"hanzi":"激动","pinyin":"jīdòng","pos":"adj., v.","meaning":"ตื่นเต้น, อารมณ์พลุ่งพล่าน, ทำให้ตื่นเต้น","hsk2":"HSK4"},{"id":323,"hanzi":"积极","pinyin":"jījí","pos":"adj.","meaning":"กระตือรือร้น, เชิงบวก, ขยัน","hsk2":"HSK4"},{"id":324,"hanzi":"积累","pinyin":"jīlěi","pos":"v.","meaning":"สะสม, ทับถม","hsk2":"HSK4"},{"id":325,"hanzi":"及时","pinyin":"jíshí","pos":"adj., adv.","meaning":"ทันเวลา, ทันท่วงที","hsk2":"HSK4"},{"id":326,"hanzi":"即使","pinyin":"jíshǐ","pos":"conj.","meaning":"ถึงแม้ว่า, แม้ว่า","hsk2":"HSK4"},{"id":327,"hanzi":"既","pinyin":"jì","pos":"adv., conj.","meaning":"ทั้ง...และ..., ในเมื่อ, แล้ว","hsk2":null},{"id":328,"hanzi":"寄","pinyin":"jì","pos":"v.","meaning":"ส่ง (ไปรษณีย์), ฝากส่ง","hsk2":"HSK4"},{"id":329,"hanzi":"计划","pinyin":"jìhuà","pos":"n., v.","meaning":"แผน, วางแผน","hsk2":"HSK4"},{"id":330,"hanzi":"既然","pinyin":"jìrán","pos":"conj.","meaning":"ในเมื่อ, เนื่องจาก","hsk2":"HSK4"},{"id":331,"hanzi":"技术","pinyin":"jìshù","pos":"n.","meaning":"เทคโนโลยี, เทคนิค, ทักษะ","hsk2":"HSK4"},{"id":332,"hanzi":"继续","pinyin":"jìxù","pos":"v.","meaning":"ต่อไป, ทำต่อ","hsk2":"HSK4"},{"id":333,"hanzi":"记者","pinyin":"jìzhě","pos":"n.","meaning":"นักข่าว, ผู้สื่อข่าว","hsk2":"HSK4"},{"id":334,"hanzi":"加班","pinyin":"jiābān","pos":"v.","meaning":"ทำงานล่วงเวลา, โอที","hsk2":"HSK4"},{"id":335,"hanzi":"家具","pinyin":"jiājù","pos":"n.","meaning":"เฟอร์นิเจอร์","hsk2":"HSK4"},{"id":336,"hanzi":"加快","pinyin":"jiākuài","pos":"v.","meaning":"เร่ง, เร่งความเร็ว","hsk2":null},{"id":337,"hanzi":"加强","pinyin":"jiāqiáng","pos":"v.","meaning":"เสริมสร้าง, ทำให้แข็งแกร่ง, ยกระดับ","hsk2":null},{"id":338,"hanzi":"加入","pinyin":"jiārù","pos":"v.","meaning":"เข้าร่วม, เพิ่มเข้า","hsk2":null},{"id":339,"hanzi":"加上","pinyin":"jiāshàng","pos":"conj.","meaning":"บวกกับ, นอกจากนั้น, ยิ่งกว่านั้น","hsk2":null},{"id":340,"hanzi":"家庭","pinyin":"jiātíng","pos":"n.","meaning":"ครอบครัว","hsk2":"HSK5"},{"id":341,"hanzi":"家乡","pinyin":"jiāxiāng","pos":"n.","meaning":"บ้านเกิด, ถิ่นกำเนิด","hsk2":"HSK5"},{"id":342,"hanzi":"加油","pinyin":"jiāyóu","pos":"v.","meaning":"เชียร์, สู้ ๆ, เติมน้ำมัน","hsk2":null},{"id":343,"hanzi":"加油站","pinyin":"jiāyóuzhàn","pos":"n.","meaning":"ปั๊มน้ำมัน","hsk2":"HSK4"},{"id":344,"hanzi":"家长","pinyin":"jiāzhǎng","pos":"n.","meaning":"ผู้ปกครอง, หัวหน้าครอบครัว","hsk2":null},{"id":345,"hanzi":"假","pinyin":"jiǎ","pos":"adj.","meaning":"ปลอม, เทียม, ไม่จริง","hsk2":"HSK4"},{"id":346,"hanzi":"价格","pinyin":"jiàgé","pos":"n.","meaning":"ราคา","hsk2":"HSK4"},{"id":347,"hanzi":"价钱","pinyin":"jiàqián","pos":"n.","meaning":"ราคา","hsk2":null},{"id":348,"hanzi":"假日","pinyin":"jiàrì","pos":"n.","meaning":"วันหยุด","hsk2":null},{"id":349,"hanzi":"减","pinyin":"jiǎn","pos":"v.","meaning":"ลด, ลบ, ลดลง","hsk2":null},{"id":350,"hanzi":"减轻","pinyin":"jiǎnqīng","pos":"v.","meaning":"ทุเลา, บรรเทา, ผ่อนเบา","hsk2":null},{"id":351,"hanzi":"减少","pinyin":"jiǎnshǎo","pos":"v.","meaning":"ลดลง, ลด, ตัดทอน","hsk2":"HSK4"},{"id":352,"hanzi":"健身","pinyin":"jiànshēn","pos":"v.","meaning":"ออกกำลังกาย, ฟิตเนส, รักษาสุขภาพร่างกาย","hsk2":"HSK5"},{"id":353,"hanzi":"健身房","pinyin":"jiànshēnfáng","pos":"n.","meaning":"ฟิตเนส, ยิม","hsk2":null},{"id":354,"hanzi":"建议","pinyin":"jiànyì","pos":"v., n.","meaning":"เสนอแนะ, ข้อเสนอแนะ","hsk2":"HSK4"},{"id":355,"hanzi":"江","pinyin":"jiāng","pos":"n.","meaning":"แม่น้ำ","hsk2":null},{"id":356,"hanzi":"将","pinyin":"jiāng","pos":"prep., adv.","meaning":"จะ, กำลังจะ, (คำบุพบทแบบทางการ)","hsk2":null},{"id":357,"hanzi":"将来","pinyin":"jiānglái","pos":"n.","meaning":"อนาคต, ภายภาคหน้า","hsk2":"HSK4"},{"id":358,"hanzi":"将要","pinyin":"jiāngyào","pos":"adv.","meaning":"จะ, กำลังจะ, ใกล้จะ","hsk2":null},{"id":359,"hanzi":"奖","pinyin":"jiǎng","pos":"n.","meaning":"รางวัล, ให้รางวัล","hsk2":null},{"id":360,"hanzi":"奖金","pinyin":"jiǎngjīn","pos":"n.","meaning":"โบนัส, เงินรางวัล","hsk2":"HSK4"},{"id":361,"hanzi":"奖学金","pinyin":"jiǎngxuéjīn","pos":"n.","meaning":"ทุนการศึกษา","hsk2":null},{"id":362,"hanzi":"降","pinyin":"jiàng","pos":"v.","meaning":"ลดลง, ตก, ทำให้ต่ำลง","hsk2":null},{"id":363,"hanzi":"降低","pinyin":"jiàngdī","pos":"v.","meaning":"ลดลง, ลดต่ำ","hsk2":"HSK4"},{"id":364,"hanzi":"降价","pinyin":"jiàngjià","pos":"v.","meaning":"ลดราคา, ราคาลดลง","hsk2":null},{"id":365,"hanzi":"降落","pinyin":"jiàngluò","pos":"v.","meaning":"ลงจอด, ลงมา","hsk2":"HSK4"},{"id":366,"hanzi":"降温","pinyin":"jiàngwēn","pos":"v.","meaning":"อุณหภูมิลดลง, ทำให้เย็น","hsk2":null},{"id":367,"hanzi":"交","pinyin":"jiāo","pos":"v.","meaning":"ส่ง, ยื่น, จ่าย, คบ (เพื่อน)","hsk2":"HSK4"},{"id":368,"hanzi":"骄傲","pinyin":"jiāo’ào","pos":"adj., n.","meaning":"หยิ่ง, หยิ่งผยอง, ความภาคภูมิใจ","hsk2":"HSK4"},{"id":369,"hanzi":"交警","pinyin":"jiāojǐng","pos":"n.","meaning":"ตำรวจจราจร","hsk2":null},{"id":370,"hanzi":"交流","pinyin":"jiāoliú","pos":"v.","meaning":"แลกเปลี่ยน, สื่อสาร, ปฏิสัมพันธ์","hsk2":"HSK4"},{"id":371,"hanzi":"郊区","pinyin":"jiāoqū","pos":"n.","meaning":"ชานเมือง, ชานกรุง","hsk2":"HSK4"},{"id":372,"hanzi":"交通","pinyin":"jiāotōng","pos":"n.","meaning":"การจราจร, การคมนาคม","hsk2":"HSK4"},{"id":373,"hanzi":"教练","pinyin":"jiàoliàn","pos":"n.","meaning":"โค้ช, ผู้ฝึกสอน","hsk2":"HSK5"},{"id":374,"hanzi":"教师","pinyin":"jiàoshī","pos":"n.","meaning":"ครู","hsk2":null},{"id":375,"hanzi":"教授","pinyin":"jiàoshòu","pos":"n.","meaning":"ศาสตราจารย์","hsk2":"HSK4"},{"id":376,"hanzi":"教学","pinyin":"jiàoxué","pos":"n.","meaning":"การสอน, การเรียนการสอน","hsk2":null},{"id":377,"hanzi":"教育","pinyin":"jiàoyù","pos":"n., v.","meaning":"การศึกษา, ให้การศึกษา, สั่งสอน","hsk2":"HSK4"},{"id":378,"hanzi":"叫作","pinyin":"jiàozuò","pos":"v.","meaning":"เรียกว่า, ชื่อว่า","hsk2":null},{"id":379,"hanzi":"街道","pinyin":"jiēdào","pos":"n.","meaning":"ถนน, ย่านถนน","hsk2":"HSK3"},{"id":380,"hanzi":"接受","pinyin":"jiēshòu","pos":"v.","meaning":"ยอมรับ, รับ","hsk2":"HSK4"},{"id":381,"hanzi":"接着","pinyin":"jiēzhe","pos":"v., adv.","meaning":"ต่อมา, แล้วก็, ต่อไป","hsk2":"HSK4"},{"id":382,"hanzi":"结果","pinyin":"jiéguǒ","pos":"n., conj.","meaning":"ผลลัพธ์, ผลที่ตามมา, ผลก็คือ","hsk2":"HSK4"},{"id":383,"hanzi":"节假日","pinyin":"jiéjiàrì","pos":"n.","meaning":"วันหยุดและเทศกาล","hsk2":null},{"id":384,"hanzi":"节约","pinyin":"jiéyuē","pos":"v.","meaning":"ประหยัด, ออมไว้","hsk2":"HSK4"},{"id":385,"hanzi":"结账","pinyin":"jiézhàng","pos":"v.","meaning":"จ่ายเงิน, เช็กบิล","hsk2":"HSK5"},{"id":386,"hanzi":"解释","pinyin":"jiěshì","pos":"v.","meaning":"อธิบาย, ตีความ, คำอธิบาย","hsk2":"HSK4"},{"id":387,"hanzi":"今后","pinyin":"jīnhòu","pos":"n.","meaning":"ต่อไปนี้, จากนี้ไป","hsk2":null},{"id":388,"hanzi":"仅","pinyin":"jǐn","pos":"adv.","meaning":"เพียง, แค่","hsk2":null},{"id":389,"hanzi":"尽管","pinyin":"jǐnguǎn","pos":"adv., conj.","meaning":"แม้ว่า, ไม่ต้องเกรงใจ, เชิญตามสบาย","hsk2":"HSK4"},{"id":390,"hanzi":"仅仅","pinyin":"jǐnjǐn","pos":"adv.","meaning":"เพียง, แค่","hsk2":null},{"id":391,"hanzi":"紧张","pinyin":"jǐnzhāng","pos":"adj.","meaning":"ตื่นเต้น, เครียด, ตึงตัว (เวลา/สินค้า)","hsk2":"HSK4"},{"id":392,"hanzi":"进入","pinyin":"jìnrù","pos":"v.","meaning":"เข้า, เข้าสู่","hsk2":null},{"id":393,"hanzi":"进行","pinyin":"jìnxíng","pos":"v.","meaning":"ดำเนินการ, ทำ, กำลังดำเนินอยู่","hsk2":"HSK4"},{"id":394,"hanzi":"禁止","pinyin":"jìnzhǐ","pos":"v.","meaning":"ห้าม, ต้องห้าม","hsk2":"HSK4"},{"id":395,"hanzi":"精彩","pinyin":"jīngcǎi","pos":"adj.","meaning":"น่าตื่นตาตื่นใจ, ยอดเยี่ยม, สนุก","hsk2":"HSK4"},{"id":396,"hanzi":"经济","pinyin":"jīngjì","pos":"n.","meaning":"เศรษฐกิจ, ทางเศรษฐกิจ, ประหยัด","hsk2":"HSK4"},{"id":397,"hanzi":"京剧","pinyin":"jīngjù","pos":"n.","meaning":"งิ้วปักกิ่ง","hsk2":"HSK4"},{"id":398,"hanzi":"经历","pinyin":"jīnglì","pos":"v., n.","meaning":"ผ่านประสบการณ์, ประสบ, ประสบการณ์","hsk2":"HSK4"},{"id":399,"hanzi":"经验","pinyin":"jīngyàn","pos":"n.","meaning":"ประสบการณ์, ความชำนาญ","hsk2":"HSK4"},{"id":400,"hanzi":"警察","pinyin":"jǐngchá","pos":"n.","meaning":"ตำรวจ","hsk2":"HSK4"},{"id":401,"hanzi":"景点","pinyin":"jǐngdiǎn","pos":"n.","meaning":"สถานที่ท่องเที่ยว, จุดชมวิว","hsk2":null},{"id":402,"hanzi":"景区","pinyin":"jǐngqū","pos":"n.","meaning":"เขตท่องเที่ยว","hsk2":null},{"id":403,"hanzi":"景色","pinyin":"jǐngsè","pos":"n.","meaning":"ทิวทัศน์, วิว","hsk2":"HSK4"},{"id":404,"hanzi":"竟然","pinyin":"jìngrán","pos":"adv.","meaning":"ไม่คาดคิดว่า, กลับ...เสียได้","hsk2":"HSK4"},{"id":405,"hanzi":"竞争","pinyin":"jìngzhēng","pos":"v.","meaning":"แข่งขัน, การแข่งขัน","hsk2":"HSK4"},{"id":406,"hanzi":"镜子","pinyin":"jìngzi","pos":"n.","meaning":"กระจกเงา","hsk2":"HSK4"},{"id":407,"hanzi":"究竟","pinyin":"jiūjìng","pos":"adv.","meaning":"กันแน่, ในที่สุดแล้ว, สรุปแล้ว","hsk2":"HSK4"},{"id":408,"hanzi":"就是","pinyin":"jiùshì","pos":"part., adv., conj.","meaning":"ก็คือ, เพียง, ต่อให้","hsk2":null},{"id":409,"hanzi":"举","pinyin":"jǔ","pos":"v.","meaning":"ยก, ชูขึ้น, ยก (ตัวอย่าง)","hsk2":"HSK4"},{"id":410,"hanzi":"举办","pinyin":"jǔbàn","pos":"v.","meaning":"จัด (งาน), จัดงาน","hsk2":"HSK4"},{"id":411,"hanzi":"举例","pinyin":"jǔlì","pos":"v.","meaning":"ยกตัวอย่าง","hsk2":null},{"id":412,"hanzi":"举行","pinyin":"jǔxíng","pos":"v.","meaning":"จัด (งาน), ดำเนิน (พิธี)","hsk2":"HSK4"},{"id":413,"hanzi":"聚","pinyin":"jù","pos":"v.","meaning":"รวมตัว, มาพบกัน","hsk2":null},{"id":414,"hanzi":"聚餐","pinyin":"jùcān","pos":"v.","meaning":"กินข้าวด้วยกัน, ทานอาหารเป็นหมู่คณะ","hsk2":null},{"id":415,"hanzi":"聚会","pinyin":"jùhuì","pos":"v., n.","meaning":"รวมตัว, งานเลี้ยง, การรวมกลุ่ม","hsk2":"HSK4"},{"id":416,"hanzi":"拒绝","pinyin":"jùjué","pos":"v.","meaning":"ปฏิเสธ, ไม่ยอมรับ","hsk2":"HSK4"},{"id":417,"hanzi":"距离","pinyin":"jùlí","pos":"v., n.","meaning":"ห่างจาก, ระยะทาง","hsk2":"HSK4"},{"id":418,"hanzi":"剧院","pinyin":"jùyuàn","pos":"n.","meaning":"โรงละคร","hsk2":null},{"id":419,"hanzi":"开玩笑","pinyin":"kāi wánxiào","pos":"","meaning":"ล้อเล่น, พูดเล่น, หยอก","hsk2":"HSK4"},{"id":420,"hanzi":"看法","pinyin":"kànfǎ","pos":"n.","meaning":"ความเห็น, ทัศนะ","hsk2":"HSK4"},{"id":421,"hanzi":"烤","pinyin":"kǎo","pos":"v.","meaning":"ปิ้ง, อบ, ย่าง","hsk2":null},{"id":422,"hanzi":"考虑","pinyin":"kǎolǜ","pos":"v.","meaning":"พิจารณา, ใคร่ครวญ","hsk2":"HSK4"},{"id":423,"hanzi":"考生","pinyin":"kǎoshēng","pos":"n.","meaning":"ผู้เข้าสอบ, ผู้สมัครสอบ","hsk2":null},{"id":424,"hanzi":"棵","pinyin":"kē","pos":"m.w.","meaning":"ต้น (ลักษณนามของต้นไม้)","hsk2":"HSK4"},{"id":425,"hanzi":"科技","pinyin":"kējì","pos":"n.","meaning":"วิทยาศาสตร์และเทคโนโลยี","hsk2":null},{"id":426,"hanzi":"科学","pinyin":"kēxué","pos":"n., adj.","meaning":"วิทยาศาสตร์, อย่างเป็นวิทยาศาสตร์","hsk2":"HSK4"},{"id":427,"hanzi":"咳","pinyin":"ké","pos":"v.","meaning":"ไอ","hsk2":null},{"id":428,"hanzi":"咳嗽","pinyin":"késou","pos":"v.","meaning":"ไอ, อาการไอ","hsk2":"HSK4"},{"id":429,"hanzi":"可惜","pinyin":"kěxī","pos":"adj.","meaning":"น่าเสียดาย, เสียดาย","hsk2":"HSK4"},{"id":430,"hanzi":"克","pinyin":"kè","pos":"m.w.","meaning":"กรัม","hsk2":"HSK5"},{"id":431,"hanzi":"课程","pinyin":"kèchéng","pos":"n.","meaning":"วิชา, หลักสูตร","hsk2":"HSK5"},{"id":432,"hanzi":"客气","pinyin":"kèqi","pos":"adj., v.","meaning":"สุภาพ, เกรงใจ, ทำตัวเกรงใจ","hsk2":null},{"id":433,"hanzi":"课堂","pinyin":"kètáng","pos":"n.","meaning":"ห้องเรียน, ในชั้นเรียน","hsk2":null},{"id":434,"hanzi":"客厅","pinyin":"kètīng","pos":"n.","meaning":"ห้องนั่งเล่น","hsk2":"HSK4"},{"id":435,"hanzi":"肯定","pinyin":"kěndìng","pos":"v., adj., adv.","meaning":"ยืนยัน, แน่นอน, แน่ใจ","hsk2":"HSK4"},{"id":436,"hanzi":"空","pinyin":"kōng","pos":"adj.","meaning":"ว่าง, กลวง, เปล่า (ไร้ผล)","hsk2":"HSK4"},{"id":437,"hanzi":"空气","pinyin":"kōngqì","pos":"n.","meaning":"อากาศ, บรรยากาศ","hsk2":"HSK4"},{"id":438,"hanzi":"恐怕","pinyin":"kǒngpà","pos":"v., adv.","meaning":"เกรงว่า, ฉันกลัวว่า, อาจจะ","hsk2":"HSK4"},{"id":439,"hanzi":"空","pinyin":"kòng","pos":"v., adj., n.","meaning":"เว้นว่าง, ว่าง, เวลาว่าง","hsk2":"HSK4"},{"id":440,"hanzi":"口语","pinyin":"kǒuyǔ","pos":"n.","meaning":"ภาษาพูด","hsk2":null},{"id":441,"hanzi":"苦","pinyin":"kǔ","pos":"adj.","meaning":"ขม, ลำบาก, ทุกข์","hsk2":"HSK4"},{"id":442,"hanzi":"快餐","pinyin":"kuàicān","pos":"n.","meaning":"ฟาสต์ฟู้ด, อาหารจานด่วน","hsk2":null},{"id":443,"hanzi":"快递","pinyin":"kuàidì","pos":"n.","meaning":"จัดส่งด่วน, พัสดุ, เคอเรียร์","hsk2":null},{"id":444,"hanzi":"快速","pinyin":"kuàisù","pos":"adj.","meaning":"เร็ว, รวดเร็ว","hsk2":null},{"id":445,"hanzi":"困","pinyin":"kùn","pos":"adj.","meaning":"ง่วง, เหนื่อย","hsk2":"HSK4"},{"id":446,"hanzi":"困难","pinyin":"kùnnan","pos":"adj., n.","meaning":"ยาก, ความยากลำบาก","hsk2":"HSK4"},{"id":447,"hanzi":"拉","pinyin":"lā","pos":"v.","meaning":"ดึง, ลาก, สี (ไวโอลิน)","hsk2":"HSK4"},{"id":448,"hanzi":"垃圾","pinyin":"lājī","pos":"n.","meaning":"ขยะ","hsk2":null},{"id":449,"hanzi":"辣","pinyin":"là","pos":"adj.","meaning":"เผ็ด","hsk2":"HSK4"},{"id":450,"hanzi":"来不及","pinyin":"láibují","pos":"v.","meaning":"ไม่ทัน, สายเกินไป","hsk2":"HSK4"},{"id":451,"hanzi":"来得及","pinyin":"láidejí","pos":"v.","meaning":"ทัน, ยังมีเวลา","hsk2":"HSK4"},{"id":452,"hanzi":"懒","pinyin":"lǎn","pos":"adj.","meaning":"ขี้เกียจ","hsk2":"HSK4"},{"id":453,"hanzi":"浪费","pinyin":"làngfèi","pos":"v.","meaning":"สิ้นเปลือง, ฟุ่มเฟือย","hsk2":"HSK4"},{"id":454,"hanzi":"浪漫","pinyin":"làngmàn","pos":"adj.","meaning":"โรแมนติก","hsk2":"HSK4"},{"id":455,"hanzi":"老虎","pinyin":"lǎohǔ","pos":"n.","meaning":"เสือ","hsk2":"HSK4"},{"id":456,"hanzi":"老家","pinyin":"lǎojiā","pos":"n.","meaning":"บ้านเดิม, บ้านเกิด","hsk2":null},{"id":457,"hanzi":"老年","pinyin":"lǎonián","pos":"n.","meaning":"วัยชรา, ผู้สูงอายุ","hsk2":null},{"id":458,"hanzi":"老是","pinyin":"lǎoshì","pos":"adv.","meaning":"เอาแต่, ตลอดเวลา","hsk2":null},{"id":459,"hanzi":"冷静","pinyin":"lěngjìng","pos":"adj.","meaning":"ใจเย็น, สงบ","hsk2":"HSK4"},{"id":460,"hanzi":"理发","pinyin":"lǐfà","pos":"v.","meaning":"ตัดผม, เล็มผม","hsk2":"HSK4"},{"id":461,"hanzi":"理解","pinyin":"lǐjiě","pos":"v.","meaning":"เข้าใจ, ทำความเข้าใจ","hsk2":"HSK4"},{"id":462,"hanzi":"礼貌","pinyin":"lǐmào","pos":"n., adj.","meaning":"มารยาท, สุภาพ","hsk2":"HSK4"},{"id":463,"hanzi":"理想","pinyin":"lǐxiǎng","pos":"n., adj.","meaning":"อุดมคติ, ความฝัน, ในอุดมคติ","hsk2":"HSK4"},{"id":464,"hanzi":"厉害","pinyin":"lìhai","pos":"adj.","meaning":"เก่งมาก, รุนแรง, ร้ายแรง","hsk2":"HSK4"},{"id":465,"hanzi":"力气","pinyin":"lìqi","pos":"n.","meaning":"แรง, กำลัง","hsk2":"HSK4"},{"id":466,"hanzi":"例如","pinyin":"lìrú","pos":"v.","meaning":"ตัวอย่างเช่น, เช่น","hsk2":"HSK4"},{"id":467,"hanzi":"例子","pinyin":"lìzi","pos":"n.","meaning":"ตัวอย่าง","hsk2":null},{"id":468,"hanzi":"俩","pinyin":"liǎ","pos":"num.+m.w.","meaning":"สองคน, ทั้งสอง","hsk2":"HSK4"},{"id":469,"hanzi":"连","pinyin":"lián","pos":"prep.","meaning":"แม้แต่, รวมถึง, เชื่อมต่อ","hsk2":"HSK4"},{"id":470,"hanzi":"联系","pinyin":"liánxì","pos":"v.","meaning":"ติดต่อ, เชื่อมโยง","hsk2":"HSK4"},{"id":471,"hanzi":"凉","pinyin":"liáng","pos":"adj.","meaning":"เย็น, หนาวเย็น","hsk2":null},{"id":472,"hanzi":"量","pinyin":"liáng","pos":"v.","meaning":"วัด, ตวง","hsk2":null},{"id":473,"hanzi":"两","pinyin":"liǎng","pos":"m.w.","meaning":"เหลียง (หน่วยน้ำหนัก 50 กรัม)","hsk2":"HSK2"},{"id":474,"hanzi":"亮","pinyin":"liàng","pos":"adj., v.","meaning":"สว่าง, ส่องสว่าง, เปิดไฟ","hsk2":"HSK5"},{"id":475,"hanzi":"列","pinyin":"liè","pos":"v., m.w.","meaning":"เรียงรายการ, (ลักษณนามของรถไฟ/แถว)","hsk2":null},{"id":476,"hanzi":"零下","pinyin":"líng xià","pos":"","meaning":"ต่ำกว่าศูนย์, ติดลบ","hsk2":null},{"id":477,"hanzi":"零花钱","pinyin":"línghuāqián","pos":"n.","meaning":"เงินค่าขนม","hsk2":null},{"id":478,"hanzi":"零钱","pinyin":"língqián","pos":"n.","meaning":"เงินทอน, เศษสตางค์","hsk2":"HSK4"},{"id":479,"hanzi":"零食","pinyin":"língshí","pos":"n.","meaning":"ขนม, ของกินเล่น","hsk2":"HSK5"},{"id":480,"hanzi":"另","pinyin":"lìng","pos":"pron.","meaning":"อื่น, อีก, แยกต่างหาก","hsk2":null},{"id":481,"hanzi":"另外","pinyin":"lìngwài","pos":"pron., adv., conj.","meaning":"อื่น, นอกจากนี้, อีกทั้ง","hsk2":"HSK4"},{"id":482,"hanzi":"留","pinyin":"liú","pos":"v.","meaning":"อยู่, เก็บไว้, ทิ้งไว้","hsk2":"HSK4"},{"id":483,"hanzi":"流","pinyin":"liú","pos":"v.","meaning":"ไหล, หลั่ง (น้ำตา/เหงื่อ)","hsk2":null},{"id":484,"hanzi":"流利","pinyin":"liúlì","pos":"adj.","meaning":"คล่อง, ลื่นไหล","hsk2":"HSK4"},{"id":485,"hanzi":"留下","pinyin":"liúxia","pos":"v.","meaning":"ทิ้งไว้, เหลือไว้, อยู่ต่อ","hsk2":null},{"id":486,"hanzi":"流行","pinyin":"liúxíng","pos":"v.","meaning":"นิยม, แฟชั่น, ระบาด","hsk2":"HSK4"},{"id":487,"hanzi":"路过","pinyin":"lùguò","pos":"v.","meaning":"ผ่านไป, ผ่านทาง","hsk2":null},{"id":488,"hanzi":"旅馆","pinyin":"lǚguǎn","pos":"n.","meaning":"โรงแรม, เกสต์เฮาส์","hsk2":null},{"id":489,"hanzi":"旅客","pinyin":"lǚkè","pos":"n.","meaning":"นักเดินทาง, ผู้โดยสาร","hsk2":null},{"id":490,"hanzi":"旅行","pinyin":"lǚxíng","pos":"v.","meaning":"ท่องเที่ยว, การเดินทาง","hsk2":"HSK4"},{"id":491,"hanzi":"律师","pinyin":"lǜshī","pos":"n.","meaning":"ทนายความ","hsk2":"HSK4"},{"id":492,"hanzi":"乱","pinyin":"luàn","pos":"adj., adv.","meaning":"รก, ยุ่งเหยิง, มั่ว","hsk2":"HSK4"},{"id":493,"hanzi":"落","pinyin":"luò","pos":"v.","meaning":"ตก, หล่น, ตก (พระอาทิตย์)","hsk2":null},{"id":494,"hanzi":"麻烦","pinyin":"máfan","pos":"adj., v., n.","meaning":"ยุ่งยาก, รบกวน, เรื่องยุ่ง","hsk2":"HSK4"},{"id":495,"hanzi":"馒头","pinyin":"mántou","pos":"n.","meaning":"ซาลาเปาไม่มีไส้ (หมั่นโถว)","hsk2":"HSK5"},{"id":496,"hanzi":"满","pinyin":"mǎn","pos":"adj., v.","meaning":"เต็ม, ทำให้เต็ม, ครบ (อายุ/กำหนด)","hsk2":"HSK4"},{"id":497,"hanzi":"毛巾","pinyin":"máojīn","pos":"n.","meaning":"ผ้าขนหนู","hsk2":"HSK4"},{"id":498,"hanzi":"毛衣","pinyin":"máoyī","pos":"n.","meaning":"เสื้อสเวตเตอร์","hsk2":null},{"id":499,"hanzi":"帽子","pinyin":"màozi","pos":"n.","meaning":"หมวก","hsk2":"HSK3"},{"id":500,"hanzi":"美","pinyin":"měi","pos":"adj.","meaning":"สวย, งดงาม, ดี","hsk2":null},{"id":501,"hanzi":"美好","pinyin":"měihǎo","pos":"adj.","meaning":"ที่ดีงาม, วิเศษ, สุขสันต์","hsk2":null},{"id":502,"hanzi":"美景","pinyin":"měijǐng","pos":"n.","meaning":"ทิวทัศน์สวยงาม, วิวสวย","hsk2":null},{"id":503,"hanzi":"美丽","pinyin":"měilì","pos":"adj.","meaning":"สวย, งดงาม","hsk2":"HSK4"},{"id":504,"hanzi":"美食","pinyin":"měishí","pos":"n.","meaning":"อาหารอร่อย, อาหารชั้นเลิศ","hsk2":null},{"id":505,"hanzi":"梦","pinyin":"mèng","pos":"n., v.","meaning":"ความฝัน, ฝัน","hsk2":"HSK4"},{"id":506,"hanzi":"梦想","pinyin":"mèngxiǎng","pos":"v., n.","meaning":"ใฝ่ฝัน, ความฝัน","hsk2":"HSK5"},{"id":507,"hanzi":"密码","pinyin":"mìmǎ","pos":"n.","meaning":"รหัสผ่าน, พินโค้ด, รหัสลับ","hsk2":"HSK4"},{"id":508,"hanzi":"免费","pinyin":"miǎnfèi","pos":"v.","meaning":"ฟรี, ไม่เสียค่าใช้จ่าย","hsk2":"HSK4"},{"id":509,"hanzi":"面对","pinyin":"miànduì","pos":"v.","meaning":"เผชิญหน้า, เผชิญกับ","hsk2":"HSK5"},{"id":510,"hanzi":"面试","pinyin":"miànshì","pos":"v.","meaning":"สัมภาษณ์ (งาน), สอบสัมภาษณ์","hsk2":null},{"id":511,"hanzi":"秒","pinyin":"miǎo","pos":"m.w.","meaning":"วินาที","hsk2":"HSK4"},{"id":512,"hanzi":"民族","pinyin":"mínzú","pos":"n.","meaning":"ชนชาติ, กลุ่มชาติพันธุ์, เชื้อชาติ","hsk2":"HSK4"},{"id":513,"hanzi":"末","pinyin":"mò","pos":"n.","meaning":"ท้าย, ปลาย, สิ้นสุด","hsk2":null},{"id":514,"hanzi":"母女","pinyin":"mǔnǚ","pos":"n.","meaning":"แม่กับลูกสาว","hsk2":null},{"id":515,"hanzi":"母亲","pinyin":"mǔqīn","pos":"n.","meaning":"มารดา, แม่","hsk2":"HSK4"},{"id":516,"hanzi":"母子","pinyin":"mǔzǐ","pos":"n.","meaning":"แม่กับลูกชาย, แม่ลูก","hsk2":null},{"id":517,"hanzi":"目标","pinyin":"mùbiāo","pos":"n.","meaning":"เป้าหมาย, เป้า","hsk2":"HSK5"},{"id":518,"hanzi":"目的","pinyin":"mùdì","pos":"n.","meaning":"จุดประสงค์, เป้าหมาย","hsk2":"HSK4"},{"id":519,"hanzi":"目的地","pinyin":"mùdìdì","pos":"n.","meaning":"จุดหมายปลายทาง","hsk2":null},{"id":520,"hanzi":"目前","pinyin":"mùqián","pos":"n.","meaning":"ปัจจุบัน, ขณะนี้, ตอนนี้","hsk2":"HSK5"},{"id":521,"hanzi":"耐心","pinyin":"nàixīn","pos":"adj., n.","meaning":"อดทน, ใจเย็น, ความอดทน","hsk2":"HSK4"},{"id":522,"hanzi":"南部","pinyin":"nánbù","pos":"n.","meaning":"ภาคใต้, ตอนใต้","hsk2":null},{"id":523,"hanzi":"难道","pinyin":"nándào","pos":"adv.","meaning":"หรือว่า, หรือจะ (คำถามเชิงเหน็บ/ตั้งคำถามย้อน)","hsk2":"HSK4"},{"id":524,"hanzi":"男士","pinyin":"nánshì","pos":"n.","meaning":"สุภาพบุรุษ, ท่านชาย, คุณผู้ชาย","hsk2":null},{"id":525,"hanzi":"难受","pinyin":"nánshòu","pos":"adj.","meaning":"ไม่สบาย, อึดอัด, ทุกข์ใจ","hsk2":"HSK4"},{"id":526,"hanzi":"难忘","pinyin":"nánwàng","pos":"v.","meaning":"ลืมไม่ลง, น่าจดจำ","hsk2":null},{"id":527,"hanzi":"男性","pinyin":"nánxìng","pos":"n.","meaning":"ผู้ชาย, เพศชาย","hsk2":null},{"id":528,"hanzi":"内","pinyin":"nèi","pos":"n.","meaning":"ภายใน, ใน, ข้างใน","hsk2":"HSK4"},{"id":529,"hanzi":"内容","pinyin":"nèiróng","pos":"n.","meaning":"เนื้อหา, เนื้อใน","hsk2":"HSK4"},{"id":530,"hanzi":"内心","pinyin":"nèixīn","pos":"n.","meaning":"ในใจ, ส่วนลึกของจิตใจ","hsk2":null},{"id":531,"hanzi":"能否","pinyin":"néng fǒu","pos":"","meaning":"สามารถ...หรือไม่, ได้หรือไม่","hsk2":null},{"id":532,"hanzi":"能够","pinyin":"nénggòu","pos":"v.","meaning":"สามารถ, ทำได้","hsk2":null},{"id":533,"hanzi":"能力","pinyin":"nénglì","pos":"n.","meaning":"ความสามารถ, ศักยภาพ","hsk2":"HSK4"},{"id":534,"hanzi":"嗯","pinyin":"ǹg","pos":"interj.","meaning":"อืม, อือ (รับคำ)","hsk2":"HSK5"},{"id":535,"hanzi":"年底","pinyin":"niándǐ","pos":"n.","meaning":"ปลายปี, สิ้นปี","hsk2":null},{"id":536,"hanzi":"年龄","pinyin":"niánlíng","pos":"n.","meaning":"อายุ","hsk2":"HSK4"},{"id":537,"hanzi":"农村","pinyin":"nóngcūn","pos":"n.","meaning":"ชนบท, หมู่บ้านต่างจังหวัด","hsk2":"HSK5"},{"id":538,"hanzi":"弄","pinyin":"nòng","pos":"v.","meaning":"ทำ, จัดการ, ทำให้ (ภาษาพูด)","hsk2":"HSK4"},{"id":539,"hanzi":"女性","pinyin":"nǚxìng","pos":"n.","meaning":"ผู้หญิง, เพศหญิง","hsk2":null},{"id":540,"hanzi":"暖和","pinyin":"nuǎnhuo","pos":"adj., v.","meaning":"อบอุ่น, ทำให้อุ่น","hsk2":"HSK4"},{"id":541,"hanzi":"偶尔","pinyin":"ǒu’ěr","pos":"adv., adj.","meaning":"นาน ๆ ครั้ง, เป็นครั้งคราว, บางครั้ง","hsk2":"HSK4"},{"id":542,"hanzi":"拍","pinyin":"pāi","pos":"v., n.","meaning":"ถ่าย (ภาพ), ตบ, ไม้ (แร็กเกต)","hsk2":"HSK5"},{"id":543,"hanzi":"排","pinyin":"pái","pos":"v., n., m.w.","meaning":"เข้าแถว, แถว, (ลักษณนามของแถว)","hsk2":null},{"id":544,"hanzi":"牌","pinyin":"pái","pos":"n.","meaning":"ป้าย, ยี่ห้อ, ไพ่","hsk2":null},{"id":545,"hanzi":"排队","pinyin":"páiduì","pos":"v.","meaning":"ต่อแถว, เข้าคิว","hsk2":"HSK4"},{"id":546,"hanzi":"排球","pinyin":"páiqiú","pos":"n.","meaning":"วอลเลย์บอล","hsk2":null},{"id":547,"hanzi":"牌子","pinyin":"páizi","pos":"n.","meaning":"ยี่ห้อ, ป้าย","hsk2":null},{"id":548,"hanzi":"判断","pinyin":"pànduàn","pos":"v.","meaning":"ตัดสิน, วินิจฉัย, การตัดสิน","hsk2":"HSK4"},{"id":549,"hanzi":"陪","pinyin":"péi","pos":"v.","meaning":"เป็นเพื่อน, ไปเป็นเพื่อน, อยู่เป็นเพื่อน","hsk2":"HSK4"},{"id":550,"hanzi":"批评","pinyin":"pīpíng","pos":"v.","meaning":"วิจารณ์, ตำหนิ, การวิจารณ์","hsk2":"HSK4"},{"id":551,"hanzi":"皮肤","pinyin":"pífū","pos":"n.","meaning":"ผิวหนัง, ผิว","hsk2":"HSK4"},{"id":552,"hanzi":"脾气","pinyin":"píqi","pos":"n.","meaning":"อารมณ์, นิสัย, อารมณ์ร้อน","hsk2":"HSK4"},{"id":553,"hanzi":"皮鞋","pinyin":"píxié","pos":"n.","meaning":"รองเท้าหนัง","hsk2":"HSK3"},{"id":554,"hanzi":"篇","pinyin":"piān","pos":"n., m.w.","meaning":"(ลักษณนามของบทความ), ชิ้นงานเขียน","hsk2":"HSK4"},{"id":555,"hanzi":"片","pinyin":"piàn","pos":"n., m.w.","meaning":"(ลักษณนามของสิ่งแบน ๆ/พื้นที่), แผ่น, ชิ้นบาง ๆ","hsk2":"HSK5"},{"id":556,"hanzi":"乒乓球","pinyin":"pīngpāngqiú","pos":"n.","meaning":"ปิงปอง, เทเบิลเทนนิส","hsk2":"HSK4"},{"id":557,"hanzi":"平常","pinyin":"píngcháng","pos":"adj., n.","meaning":"ธรรมดา, ทั่วไป, ปกติ","hsk2":"HSK5"},{"id":558,"hanzi":"破","pinyin":"pò","pos":"v., adj.","meaning":"แตก, เสียหาย, ขาด, เก่ายุ่ย","hsk2":"HSK4"},{"id":559,"hanzi":"葡萄","pinyin":"pútao","pos":"n.","meaning":"องุ่น","hsk2":"HSK4"},{"id":560,"hanzi":"葡萄酒","pinyin":"pútaojiǔ","pos":"n.","meaning":"ไวน์","hsk2":null},{"id":561,"hanzi":"普遍","pinyin":"pǔbiàn","pos":"adj.","meaning":"แพร่หลาย, ทั่วไป, ทั่วถึง","hsk2":"HSK4"},{"id":562,"hanzi":"普通","pinyin":"pǔtōng","pos":"adj.","meaning":"ธรรมดา, ทั่วไป, สามัญ","hsk2":null},{"id":563,"hanzi":"普通话","pinyin":"pǔtōnghuà","pos":"n.","meaning":"ภาษาจีนกลาง","hsk2":"HSK4"},{"id":564,"hanzi":"期","pinyin":"qī","pos":"m.w.","meaning":"(ลักษณนามของฉบับ/รุ่น/ช่วง)","hsk2":null},{"id":565,"hanzi":"期末","pinyin":"qīmò","pos":"n.","meaning":"ปลายภาค, สอบปลายภาค","hsk2":null},{"id":566,"hanzi":"期中","pinyin":"qīzhōng","pos":"n.","meaning":"กลางภาค","hsk2":null},{"id":567,"hanzi":"其次","pinyin":"qícì","pos":"pron.","meaning":"ถัดมา, อย่างที่สอง, รองลงมา","hsk2":"HSK4"},{"id":568,"hanzi":"其中","pinyin":"qízhōng","pos":"n.","meaning":"ในนั้น, ในจำนวนนั้น, ในบรรดา","hsk2":"HSK4"},{"id":569,"hanzi":"起到","pinyin":"qǐdào","pos":"v.","meaning":"ทำหน้าที่, มีผล (ต่อ), มีบทบาท","hsk2":null},{"id":570,"hanzi":"气","pinyin":"qì","pos":"n., v.","meaning":"อากาศ, ลมหายใจ, โกรธ","hsk2":null},{"id":571,"hanzi":"气候","pinyin":"qìhòu","pos":"n.","meaning":"ภูมิอากาศ","hsk2":"HSK4"},{"id":572,"hanzi":"汽水","pinyin":"qìshuǐ","pos":"n.","meaning":"น้ำอัดลม, โซดา","hsk2":null},{"id":573,"hanzi":"气温","pinyin":"qìwēn","pos":"n.","meaning":"อุณหภูมิอากาศ, อุณหภูมิ","hsk2":null},{"id":574,"hanzi":"千克","pinyin":"qiānkè","pos":"m.w.","meaning":"กิโลกรัม","hsk2":null},{"id":575,"hanzi":"千万","pinyin":"qiānwàn","pos":"adv.","meaning":"ต้อง...ให้ได้, อย่า...เด็ดขาด, ขอให้","hsk2":"HSK4"},{"id":576,"hanzi":"签证","pinyin":"qiānzhèng","pos":"v., n.","meaning":"วีซ่า, ออกวีซ่า","hsk2":"HSK4"},{"id":577,"hanzi":"前方","pinyin":"qiánfāng","pos":"n.","meaning":"ข้างหน้า, ด้านหน้า","hsk2":null},{"id":578,"hanzi":"前后","pinyin":"qiánhòu","pos":"n.","meaning":"ประมาณ (ช่วงเวลา), หน้าหลัง, ทั้งหมด","hsk2":null},{"id":579,"hanzi":"强","pinyin":"qiáng","pos":"adj.","meaning":"แข็งแกร่ง, เข้มแข็ง, ดีกว่า","hsk2":null},{"id":580,"hanzi":"敲","pinyin":"qiāo","pos":"v.","meaning":"เคาะ, ตี, ตีกลอง","hsk2":"HSK4"},{"id":581,"hanzi":"桥","pinyin":"qiáo","pos":"n.","meaning":"สะพาน","hsk2":"HSK4"},{"id":582,"hanzi":"巧","pinyin":"qiǎo","pos":"adj.","meaning":"บังเอิญ, ช่างฝีมือ, ฉลาด","hsk2":null},{"id":583,"hanzi":"巧克力","pinyin":"qiǎokèlì","pos":"n.","meaning":"ช็อกโกแลต","hsk2":"HSK4"},{"id":584,"hanzi":"亲戚","pinyin":"qīnqi","pos":"n.","meaning":"ญาติ, ญาติพี่น้อง","hsk2":"HSK4"},{"id":585,"hanzi":"琴","pinyin":"qín","pos":"n.","meaning":"เครื่องดนตรี, เปียโน, พิณ","hsk2":null},{"id":586,"hanzi":"轻","pinyin":"qīng","pos":"adj.","meaning":"เบา, เบามือ, อ่อนโยน","hsk2":"HSK4"},{"id":587,"hanzi":"青年","pinyin":"qīngnián","pos":"n.","meaning":"คนหนุ่มสาว, เยาวชน","hsk2":null},{"id":588,"hanzi":"轻松","pinyin":"qīngsōng","pos":"adj.","meaning":"ผ่อนคลาย, สบาย, ง่าย","hsk2":"HSK4"},{"id":589,"hanzi":"情况","pinyin":"qíngkuàng","pos":"n.","meaning":"สถานการณ์, สภาพ, กรณี","hsk2":"HSK4"},{"id":590,"hanzi":"庆祝","pinyin":"qìngzhù","pos":"v.","meaning":"ฉลอง, เฉลิมฉลอง","hsk2":"HSK5"},{"id":591,"hanzi":"球队","pinyin":"qiúduì","pos":"n.","meaning":"ทีมกีฬา (กีฬาประเภทลูกบอล)","hsk2":null},{"id":592,"hanzi":"球迷","pinyin":"qiúmí","pos":"n.","meaning":"แฟนกีฬา, แฟนบอล","hsk2":"HSK5"},{"id":593,"hanzi":"区","pinyin":"qū","pos":"n.","meaning":"เขต, พื้นที่, ภูมิภาค","hsk2":null},{"id":594,"hanzi":"区别","pinyin":"qūbié","pos":"v., n.","meaning":"แยกแยะ, ความแตกต่าง","hsk2":"HSK4"},{"id":595,"hanzi":"取","pinyin":"qǔ","pos":"v.","meaning":"รับ, เอา, ถอน (เงิน)","hsk2":"HSK4"},{"id":596,"hanzi":"取得","pinyin":"qǔdé","pos":"v.","meaning":"ได้รับ, บรรลุ, ได้มา","hsk2":null},{"id":597,"hanzi":"取消","pinyin":"qǔxiāo","pos":"v.","meaning":"ยกเลิก","hsk2":"HSK5"},{"id":598,"hanzi":"全","pinyin":"quán","pos":"adj., adv.","meaning":"ทั้งหมด, ทั้ง, อย่างสมบูรณ์","hsk2":null},{"id":599,"hanzi":"全部","pinyin":"quánbù","pos":"n.","meaning":"ทั้งหมด, ทั้งหมดทุกอย่าง","hsk2":"HSK4"},{"id":600,"hanzi":"全都","pinyin":"quándōu","pos":"adv.","meaning":"ทั้งหมด, หมดทุกอย่าง, ทุกคนล้วน","hsk2":null},{"id":601,"hanzi":"全球","pinyin":"quánqiú","pos":"n.","meaning":"ทั่วโลก, ระดับโลก","hsk2":null},{"id":602,"hanzi":"全身","pinyin":"quánshēn","pos":"n.","meaning":"ทั้งตัว, ทั่วร่างกาย","hsk2":null},{"id":603,"hanzi":"缺","pinyin":"quē","pos":"v.","meaning":"ขาด, ขาดแคลน, ไม่ครบ","hsk2":null},{"id":604,"hanzi":"缺点","pinyin":"quēdiǎn","pos":"n.","meaning":"ข้อบกพร่อง, จุดอ่อน, ข้อเสีย","hsk2":"HSK4"},{"id":605,"hanzi":"缺少","pinyin":"quēshǎo","pos":"v.","meaning":"ขาด, ขาดแคลน, ขาดไป","hsk2":"HSK4"},{"id":606,"hanzi":"却","pinyin":"què","pos":"adv.","meaning":"แต่, แต่ว่า, กลับ","hsk2":"HSK4"},{"id":607,"hanzi":"确实","pinyin":"quèshí","pos":"adv.","meaning":"จริง ๆ, แน่นอน, ที่แท้","hsk2":"HSK4"},{"id":608,"hanzi":"然而","pinyin":"rán’ér","pos":"conj.","meaning":"แต่ทว่า, อย่างไรก็ตาม","hsk2":"HSK4"},{"id":609,"hanzi":"热闹","pinyin":"rènao","pos":"adj., v., n.","meaning":"คึกคัก, ครึกครื้น, ความสนุกสนาน","hsk2":"HSK4"},{"id":610,"hanzi":"人生","pinyin":"rénshēng","pos":"n.","meaning":"ชีวิต, ชีวิตมนุษย์","hsk2":"HSK5"},{"id":611,"hanzi":"人数","pinyin":"rénshù","pos":"n.","meaning":"จำนวนคน","hsk2":null},{"id":612,"hanzi":"人员","pinyin":"rényuán","pos":"n.","meaning":"บุคลากร, เจ้าหน้าที่","hsk2":"HSK5"},{"id":613,"hanzi":"任何","pinyin":"rènhé","pos":"pron.","meaning":"ใด ๆ, ทุก ๆ","hsk2":"HSK4"},{"id":614,"hanzi":"任务","pinyin":"rènwu","pos":"n.","meaning":"งาน, ภารกิจ, หน้าที่ที่ได้รับมอบหมาย","hsk2":"HSK4"},{"id":615,"hanzi":"扔","pinyin":"rēng","pos":"v.","meaning":"ขว้าง, โยน, ทิ้ง","hsk2":"HSK4"},{"id":616,"hanzi":"仍","pinyin":"réng","pos":"adv.","meaning":"ยัง, ยังคง","hsk2":null},{"id":617,"hanzi":"仍然","pinyin":"réngrán","pos":"adv.","meaning":"ยังคง, ตามเดิม","hsk2":"HSK4"},{"id":618,"hanzi":"日常","pinyin":"rìcháng","pos":"adj.","meaning":"ประจำวัน, ในชีวิตประจำวัน","hsk2":"HSK5"},{"id":619,"hanzi":"日记","pinyin":"rìjì","pos":"n.","meaning":"ไดอารี่, บันทึกประจำวัน","hsk2":"HSK4"},{"id":620,"hanzi":"日期","pinyin":"rìqī","pos":"n.","meaning":"วันที่","hsk2":"HSK5"},{"id":621,"hanzi":"日子","pinyin":"rìzi","pos":"n.","meaning":"วัน, วันที่, ชีวิตความเป็นอยู่","hsk2":"HSK5"},{"id":622,"hanzi":"入","pinyin":"rù","pos":"v.","meaning":"เข้า, เข้าร่วม","hsk2":null},{"id":623,"hanzi":"入口","pinyin":"rùkǒu","pos":"n.","meaning":"ทางเข้า","hsk2":"HSK4"},{"id":624,"hanzi":"入学","pinyin":"rùxué","pos":"v.","meaning":"เข้าเรียน, เริ่มเรียน","hsk2":null},{"id":625,"hanzi":"入住","pinyin":"rùzhù","pos":"v.","meaning":"เช็กอิน (โรงแรม), เข้าพัก","hsk2":null},{"id":626,"hanzi":"散步","pinyin":"sànbù","pos":"v.","meaning":"เดินเล่น, ออกกำลังด้วยการเดิน","hsk2":"HSK4"},{"id":627,"hanzi":"扫码","pinyin":"sǎomǎ","pos":"v.","meaning":"สแกนคิวอาร์โค้ด","hsk2":null},{"id":628,"hanzi":"森林","pinyin":"sēnlín","pos":"n.","meaning":"ป่าไม้, ป่า","hsk2":"HSK4"},{"id":629,"hanzi":"商量","pinyin":"shāngliang","pos":"v.","meaning":"ปรึกษา, หารือ, ตกลงกัน","hsk2":"HSK4"},{"id":630,"hanzi":"商品","pinyin":"shāngpǐn","pos":"n.","meaning":"สินค้า, ผลิตภัณฑ์","hsk2":"HSK5"},{"id":631,"hanzi":"伤心","pinyin":"shāngxīn","pos":"adj.","meaning":"เสียใจ, อกหัก","hsk2":"HSK4"},{"id":632,"hanzi":"上门","pinyin":"shàngmén","pos":"v.","meaning":"มาถึงบ้าน, มาหาถึงที่, บริการถึงบ้าน","hsk2":null},{"id":633,"hanzi":"稍","pinyin":"shāo","pos":"adv.","meaning":"เล็กน้อย, นิดหน่อย","hsk2":null},{"id":634,"hanzi":"稍微","pinyin":"shāowēi","pos":"adv.","meaning":"เล็กน้อย, นิดหน่อย, ค่อนข้าง","hsk2":"HSK4"},{"id":635,"hanzi":"少见","pinyin":"shǎojiàn","pos":"adj.","meaning":"หาดูยาก, พบเห็นน้อย","hsk2":null},{"id":636,"hanzi":"少量","pinyin":"shǎoliàng","pos":"adj.","meaning":"จำนวนน้อย, นิดหน่อย, บางส่วนเล็กน้อย","hsk2":null},{"id":637,"hanzi":"少数","pinyin":"shǎoshù","pos":"n.","meaning":"ส่วนน้อย, ชนกลุ่มน้อย, จำนวนไม่มาก","hsk2":null},{"id":638,"hanzi":"少年","pinyin":"shàonián","pos":"n.","meaning":"วัยรุ่น, เยาวชน","hsk2":null},{"id":639,"hanzi":"社会","pinyin":"shèhuì","pos":"n.","meaning":"สังคม","hsk2":"HSK4"},{"id":640,"hanzi":"摄氏度","pinyin":"shèshìdù","pos":"m.w.","meaning":"องศาเซลเซียส","hsk2":"HSK6"},{"id":641,"hanzi":"身","pinyin":"shēn","pos":"n., m.w.","meaning":"ร่างกาย, ตัว, (ลักษณนามของชุดเสื้อผ้า)","hsk2":null},{"id":642,"hanzi":"深","pinyin":"shēn","pos":"adj.","meaning":"ลึก, เข้ม (สี), ลึกซึ้ง","hsk2":"HSK4"},{"id":643,"hanzi":"身份证","pinyin":"shēnfènzhèng","pos":"n.","meaning":"บัตรประชาชน","hsk2":null},{"id":644,"hanzi":"申请","pinyin":"shēnqǐng","pos":"v.","meaning":"สมัคร, ยื่นขอ, ใบสมัคร","hsk2":"HSK4"},{"id":645,"hanzi":"甚至","pinyin":"shènzhì","pos":"conj.","meaning":"แม้กระทั่ง, ถึงขั้น","hsk2":"HSK4"},{"id":646,"hanzi":"生","pinyin":"shēng","pos":"v.","meaning":"คลอด, เกิด, เติบโต","hsk2":null},{"id":647,"hanzi":"生","pinyin":"shēng","pos":"adj.","meaning":"ดิบ, ไม่สุก, ไม่คุ้นเคย","hsk2":null},{"id":648,"hanzi":"生命","pinyin":"shēngmìng","pos":"n.","meaning":"ชีวิต","hsk2":"HSK4"},{"id":649,"hanzi":"生意","pinyin":"shēngyi","pos":"n.","meaning":"ธุรกิจ, การค้า","hsk2":"HSK4"},{"id":650,"hanzi":"省","pinyin":"shěng","pos":"n.","meaning":"มณฑล, จังหวัด","hsk2":"HSK4"},{"id":651,"hanzi":"剩","pinyin":"shèng","pos":"v.","meaning":"เหลือ, เหลืออยู่","hsk2":"HSK4"},{"id":652,"hanzi":"失败","pinyin":"shībài","pos":"v., adj.","meaning":"ล้มเหลว, พ่ายแพ้, ล้มเหลว (ไม่สำเร็จ)","hsk2":"HSK4"},{"id":653,"hanzi":"师傅","pinyin":"shīfu","pos":"n.","meaning":"ช่าง, ลุง/พี่ (คำเรียกช่างหรือคนขับ), อาจารย์","hsk2":"HSK4"},{"id":654,"hanzi":"失去","pinyin":"shīqù","pos":"v.","meaning":"สูญเสีย, เสียไป","hsk2":"HSK5"},{"id":655,"hanzi":"师生","pinyin":"shīshēng","pos":"n.","meaning":"ครูกับนักเรียน","hsk2":null},{"id":656,"hanzi":"失望","pinyin":"shīwàng","pos":"v., adj.","meaning":"ผิดหวัง, หมดหวัง","hsk2":"HSK4"},{"id":657,"hanzi":"十分","pinyin":"shífēn","pos":"adv.","meaning":"มาก, อย่างยิ่ง","hsk2":"HSK4"},{"id":658,"hanzi":"实际","pinyin":"shíjì","pos":"n., adj.","meaning":"ความเป็นจริง, จริง, ที่ใช้ได้จริง","hsk2":"HSK4"},{"id":659,"hanzi":"时间表","pinyin":"shíjiānbiǎo","pos":"n.","meaning":"ตารางเวลา, กำหนดการ","hsk2":null},{"id":660,"hanzi":"实际上","pinyin":"shíjìshàng","pos":"adv.","meaning":"ที่จริงแล้ว, จริง ๆ แล้ว, ในความเป็นจริง","hsk2":null},{"id":661,"hanzi":"食品","pinyin":"shípǐn","pos":"n.","meaning":"อาหาร, ผลิตภัณฑ์อาหาร","hsk2":null},{"id":662,"hanzi":"食堂","pinyin":"shítáng","pos":"n.","meaning":"โรงอาหาร, โรงอาหารกลาง","hsk2":null},{"id":663,"hanzi":"食物","pinyin":"shíwù","pos":"n.","meaning":"อาหาร, ของกิน","hsk2":"HSK5"},{"id":664,"hanzi":"实在","pinyin":"shízài","pos":"adj., adv.","meaning":"จริง ๆ, จริงใจ, ซื่อตรง","hsk2":"HSK4"},{"id":665,"hanzi":"十字路口","pinyin":"shízì lùkǒu","pos":"","meaning":"สี่แยก, ทางแยก","hsk2":null},{"id":666,"hanzi":"使","pinyin":"shǐ","pos":"v.","meaning":"ทำให้, ใช้, ใช้ให้","hsk2":"HSK4"},{"id":667,"hanzi":"使馆","pinyin":"shǐguǎn","pos":"n.","meaning":"สถานทูต","hsk2":null},{"id":668,"hanzi":"使用","pinyin":"shǐyòng","pos":"v.","meaning":"ใช้, นำมาใช้","hsk2":"HSK4"},{"id":669,"hanzi":"市场","pinyin":"shìchǎng","pos":"n.","meaning":"ตลาด","hsk2":"HSK5"},{"id":670,"hanzi":"是否","pinyin":"shìfǒu","pos":"adv.","meaning":"หรือไม่, ว่า...หรือไม่","hsk2":"HSK4"},{"id":671,"hanzi":"适合","pinyin":"shìhé","pos":"v.","meaning":"เหมาะ, เหมาะสม, พอดี","hsk2":"HSK4"},{"id":672,"hanzi":"世纪","pinyin":"shìjì","pos":"n.","meaning":"ศตวรรษ","hsk2":"HSK4"},{"id":673,"hanzi":"视频","pinyin":"shìpín","pos":"n.","meaning":"วิดีโอ, วิดีโอคอล","hsk2":"HSK6"},{"id":674,"hanzi":"市区","pinyin":"shìqū","pos":"n.","meaning":"ในเมือง, เขตเมือง, ตัวเมือง","hsk2":null},{"id":675,"hanzi":"试题","pinyin":"shìtí","pos":"n.","meaning":"ข้อสอบ, โจทย์สอบ","hsk2":null},{"id":676,"hanzi":"适应","pinyin":"shìyìng","pos":"v.","meaning":"ปรับตัว, ชินกับ, ปรับให้เข้ากับ","hsk2":"HSK4"},{"id":677,"hanzi":"收费","pinyin":"shōufèi","pos":"v.","meaning":"เก็บค่าบริการ, คิดเงิน","hsk2":null},{"id":678,"hanzi":"收入","pinyin":"shōurù","pos":"v., n.","meaning":"รายได้, รับเข้า, รับไว้","hsk2":"HSK4"},{"id":679,"hanzi":"收拾","pinyin":"shōushi","pos":"v.","meaning":"เก็บกวาด, จัดของ, จัดการ","hsk2":"HSK4"},{"id":680,"hanzi":"收听","pinyin":"shōutīng","pos":"v.","meaning":"ฟัง (วิทยุ), รับฟัง","hsk2":null},{"id":681,"hanzi":"首","pinyin":"shǒu","pos":"m.w.","meaning":"(ลักษณนามของเพลง/บทกวี), บท","hsk2":"HSK5"},{"id":682,"hanzi":"首都","pinyin":"shǒudū","pos":"n.","meaning":"เมืองหลวง","hsk2":"HSK4"},{"id":683,"hanzi":"首先","pinyin":"shǒuxiān","pos":"adv., pron.","meaning":"ก่อนอื่น, อย่างแรก, ประการแรก","hsk2":"HSK4"},{"id":684,"hanzi":"受不了","pinyin":"shòubuliǎo","pos":"v.","meaning":"ทนไม่ไหว, รับไม่ได้","hsk2":"HSK4"},{"id":685,"hanzi":"售票员","pinyin":"shòupiàoyuán","pos":"n.","meaning":"พนักงานขายตั๋ว, กระเป๋ารถเมล์","hsk2":null},{"id":686,"hanzi":"受伤","pinyin":"shòushāng","pos":"v.","meaning":"บาดเจ็บ, ได้รับบาดเจ็บ","hsk2":"HSK5"},{"id":687,"hanzi":"输","pinyin":"shū","pos":"v.","meaning":"แพ้, ขนส่ง","hsk2":"HSK4"},{"id":688,"hanzi":"熟","pinyin":"shú/shóu","pos":"adj.","meaning":"สุก, สุกงอม, คุ้นเคย","hsk2":null},{"id":689,"hanzi":"熟悉","pinyin":"shúxi","pos":"v.","meaning":"คุ้นเคย, รู้จักดี, ทำความรู้จัก","hsk2":"HSK4"},{"id":690,"hanzi":"暑假","pinyin":"shǔjià","pos":"n.","meaning":"ปิดเทอมฤดูร้อน","hsk2":null},{"id":691,"hanzi":"数","pinyin":"shù","pos":"n., num.","meaning":"ตัวเลข, จำนวน, หลาย","hsk2":"HSK5"},{"id":692,"hanzi":"数量","pinyin":"shùliàng","pos":"n.","meaning":"ปริมาณ, จำนวน","hsk2":"HSK4"},{"id":693,"hanzi":"树林","pinyin":"shùlín","pos":"n.","meaning":"ป่าละเมาะ, ดงไม้","hsk2":null},{"id":694,"hanzi":"数字","pinyin":"shùzì","pos":"n.","meaning":"ตัวเลข, ตัวเลขดิจิทัล, ตัวเลขยอด","hsk2":"HSK4"},{"id":695,"hanzi":"帅","pinyin":"shuài","pos":"adj.","meaning":"หล่อ, เท่","hsk2":"HSK4"},{"id":696,"hanzi":"顺便","pinyin":"shùnbiàn","pos":"adv.","meaning":"ถือโอกาส, ผ่านทาง, ไปพร้อมกัน, ถือโอกาสทำด้วย","hsk2":"HSK4"},{"id":697,"hanzi":"顺利","pinyin":"shùnlì","pos":"adj.","meaning":"ราบรื่น, เรียบร้อย, สำเร็จดี","hsk2":"HSK4"},{"id":698,"hanzi":"顺序","pinyin":"shùnxù","pos":"n.","meaning":"ลำดับ, ลำดับก่อนหลัง","hsk2":"HSK4"},{"id":699,"hanzi":"说法","pinyin":"shuōfǎ","pos":"n.","meaning":"คำเรียก, ทัศนะ, คำอธิบาย","hsk2":null},{"id":700,"hanzi":"说明","pinyin":"shuōmíng","pos":"v., n.","meaning":"อธิบาย, แสดงให้เห็น, คำอธิบาย","hsk2":"HSK4"},{"id":701,"hanzi":"说明书","pinyin":"shuōmíngshū","pos":"n.","meaning":"คู่มือ, คำแนะนำการใช้","hsk2":null},{"id":702,"hanzi":"硕士","pinyin":"shuòshì","pos":"n.","meaning":"ปริญญาโท, ผู้จบปริญญาโท","hsk2":"HSK4"},{"id":703,"hanzi":"死","pinyin":"sǐ","pos":"v., adj.","meaning":"ตาย, ตาย (ไม่เคลื่อนไหว), สุด ๆ","hsk2":"HSK4"},{"id":704,"hanzi":"速度","pinyin":"sùdù","pos":"n.","meaning":"ความเร็ว, อัตรา, จังหวะ","hsk2":"HSK4"},{"id":705,"hanzi":"塑料","pinyin":"sùliào","pos":"n.","meaning":"พลาสติก","hsk2":null},{"id":706,"hanzi":"酸","pinyin":"suān","pos":"adj.","meaning":"เปรี้ยว, ปวดเมื่อย (กล้ามเนื้อ)","hsk2":"HSK4"},{"id":707,"hanzi":"酸奶","pinyin":"suānnǎi","pos":"n.","meaning":"โยเกิร์ต","hsk2":null},{"id":708,"hanzi":"算","pinyin":"suàn","pos":"v., adv.","meaning":"คำนวณ, นับว่า, ในที่สุด","hsk2":null},{"id":709,"hanzi":"随便","pinyin":"suíbiàn","pos":"v., adj., conj.","meaning":"ตามสบาย, ตามใจ, ไม่ว่า...ก็ตาม","hsk2":"HSK4"},{"id":710,"hanzi":"随着","pinyin":"suízhe","pos":"prep.","meaning":"ตามมา, พร้อมกับ, ตามด้วย","hsk2":"HSK4"},{"id":711,"hanzi":"孙女","pinyin":"sūnnǚ","pos":"n.","meaning":"หลานสาว (ลูกของลูกชาย)","hsk2":null},{"id":712,"hanzi":"孙子","pinyin":"sūnzi","pos":"n.","meaning":"หลานชาย (ลูกของลูกชาย)","hsk2":"HSK4"},{"id":713,"hanzi":"所有","pinyin":"suǒyǒu","pos":"adj.","meaning":"ทั้งหมด, ทุก ๆ","hsk2":"HSK4"},{"id":714,"hanzi":"台","pinyin":"tái","pos":"m.w.","meaning":"(ลักษณนามของเครื่องจักร), เวที, แท่น","hsk2":"HSK4"},{"id":715,"hanzi":"抬","pinyin":"tái","pos":"v.","meaning":"ยก, ยกขึ้น, ช่วยกันหาม","hsk2":"HSK4"},{"id":716,"hanzi":"抬头","pinyin":"táitóu","pos":"v.","meaning":"เงยหน้า, แหงนหน้า","hsk2":null},{"id":717,"hanzi":"态度","pinyin":"tàidù","pos":"n.","meaning":"ท่าที, ทัศนคติ, กิริยา","hsk2":"HSK4"},{"id":718,"hanzi":"弹","pinyin":"tán","pos":"v.","meaning":"เล่น (เปียโน/กีตาร์), ดีด, ดีดนิ้ว","hsk2":null},{"id":719,"hanzi":"谈","pinyin":"tán","pos":"v.","meaning":"พูดคุย, สนทนา, ปรึกษา","hsk2":"HSK4"},{"id":720,"hanzi":"汤","pinyin":"tāng","pos":"n.","meaning":"ซุป, น้ำแกง","hsk2":"HSK4"},{"id":721,"hanzi":"躺","pinyin":"tǎng","pos":"v.","meaning":"นอน, เอนตัว","hsk2":"HSK4"},{"id":722,"hanzi":"趟","pinyin":"tàng","pos":"m.w.","meaning":"(ลักษณนามของเที่ยว/รอบ)","hsk2":"HSK4"},{"id":723,"hanzi":"讨论","pinyin":"tǎolùn","pos":"v.","meaning":"อภิปราย, หารือ, ถกกัน","hsk2":"HSK4"},{"id":724,"hanzi":"讨厌","pinyin":"tǎoyàn","pos":"adj., v.","meaning":"น่ารำคาญ, เกลียด, ไม่ชอบ","hsk2":"HSK4"},{"id":725,"hanzi":"特点","pinyin":"tèdiǎn","pos":"n.","meaning":"ลักษณะเด่น, จุดเด่น, คุณสมบัติ","hsk2":"HSK4"},{"id":726,"hanzi":"提","pinyin":"tí","pos":"v.","meaning":"หิ้ว, กล่าวถึง, ยก (ขึ้น)","hsk2":"HSK4"},{"id":727,"hanzi":"提出","pinyin":"tíchū","pos":"v.","meaning":"เสนอ, ยกขึ้นมา, เสนอ (ความเห็น)","hsk2":null},{"id":728,"hanzi":"提到","pinyin":"tídào","pos":"v.","meaning":"กล่าวถึง, พูดถึง, อ้างถึง","hsk2":null},{"id":729,"hanzi":"提供","pinyin":"tígōng","pos":"v.","meaning":"จัดหา, ให้, เสนอให้","hsk2":"HSK4"},{"id":730,"hanzi":"提前","pinyin":"tíqián","pos":"v.","meaning":"ล่วงหน้า, เลื่อนขึ้น, เร็วขึ้น","hsk2":"HSK4"},{"id":731,"hanzi":"提醒","pinyin":"tíxǐng","pos":"v.","meaning":"เตือน, เตือนความจำ","hsk2":"HSK4"},{"id":732,"hanzi":"体检","pinyin":"tǐjiǎn","pos":"v.","meaning":"ตรวจสุขภาพ","hsk2":null},{"id":733,"hanzi":"体温","pinyin":"tǐwēn","pos":"n.","meaning":"อุณหภูมิร่างกาย","hsk2":null},{"id":734,"hanzi":"体重","pinyin":"tǐzhòng","pos":"n.","meaning":"น้ำหนักตัว","hsk2":null},{"id":735,"hanzi":"填写","pinyin":"tiánxiě","pos":"v.","meaning":"กรอก (แบบฟอร์ม), เขียนกรอก","hsk2":null},{"id":736,"hanzi":"条件","pinyin":"tiáojiàn","pos":"n.","meaning":"เงื่อนไข, คุณสมบัติ, สภาพ","hsk2":"HSK4"},{"id":737,"hanzi":"听力","pinyin":"tīnglì","pos":"n.","meaning":"การฟัง, ทักษะการฟัง, การได้ยิน","hsk2":null},{"id":738,"hanzi":"听众","pinyin":"tīngzhòng","pos":"n.","meaning":"ผู้ฟัง, ผู้ชมผู้ฟัง","hsk2":null},{"id":739,"hanzi":"停","pinyin":"tíng","pos":"v.","meaning":"หยุด, จอด, พัก","hsk2":"HSK4"},{"id":740,"hanzi":"停车","pinyin":"tíngchē","pos":"v.","meaning":"จอดรถ, หยุดรถ","hsk2":null},{"id":741,"hanzi":"停车场","pinyin":"tíngchēchǎng","pos":"n.","meaning":"ที่จอดรถ, ลานจอดรถ","hsk2":null},{"id":742,"hanzi":"停止","pinyin":"tíngzhǐ","pos":"v.","meaning":"หยุด, ยุติ, เลิก","hsk2":null},{"id":743,"hanzi":"通","pinyin":"tōng","pos":"v., adj.","meaning":"ทะลุ, เชื่อม, เปิดโล่ง (ไม่ติดขัด)","hsk2":null},{"id":744,"hanzi":"通过","pinyin":"tōngguò","pos":"v., prep.","meaning":"ผ่าน, โดย, ผ่านทาง","hsk2":"HSK4"},{"id":745,"hanzi":"通知","pinyin":"tōngzhī","pos":"v., n.","meaning":"แจ้ง, ประกาศ, ใบแจ้ง","hsk2":"HSK4"},{"id":746,"hanzi":"童年","pinyin":"tóngnián","pos":"n.","meaning":"วัยเด็ก, ช่วงวัยเด็ก","hsk2":null},{"id":747,"hanzi":"同时","pinyin":"tóngshí","pos":"n., conj.","meaning":"ในเวลาเดียวกัน, ขณะเดียวกัน, อีกทั้ง","hsk2":"HSK4"},{"id":748,"hanzi":"同样","pinyin":"tóngyàng","pos":"adj.","meaning":"เหมือนกัน, อย่างเดียวกัน, เช่นเดียวกัน","hsk2":null},{"id":749,"hanzi":"桶","pinyin":"tǒng","pos":"n.","meaning":"ถัง, ถังไม้","hsk2":null},{"id":750,"hanzi":"痛","pinyin":"tòng","pos":"adj.","meaning":"เจ็บ, ปวด, เจ็บปวด","hsk2":null},{"id":751,"hanzi":"头痛","pinyin":"tóutòng","pos":"adj.","meaning":"ปวดหัว, ปวดหัวกับ (ยุ่งยาก)","hsk2":null},{"id":752,"hanzi":"图","pinyin":"tú","pos":"n.","meaning":"รูปภาพ, แผนที่, แผนภูมิ","hsk2":null},{"id":753,"hanzi":"图片","pinyin":"túpiàn","pos":"n.","meaning":"รูปภาพ, ภาพถ่าย","hsk2":null},{"id":754,"hanzi":"土","pinyin":"tǔ","pos":"n.","meaning":"ดิน, ฝุ่น, บ้านนอก","hsk2":null},{"id":755,"hanzi":"推","pinyin":"tuī","pos":"v.","meaning":"ผลัก, เลื่อน, แนะนำ","hsk2":"HSK4"},{"id":756,"hanzi":"推迟","pinyin":"tuīchí","pos":"v.","meaning":"เลื่อน, เลื่อนออกไป, ผัดผ่อน","hsk2":"HSK4"},{"id":757,"hanzi":"推出","pinyin":"tuīchū","pos":"v.","meaning":"เปิดตัว, ออกวางตลาด, เสนอ","hsk2":null},{"id":758,"hanzi":"脱","pinyin":"tuō","pos":"v.","meaning":"ถอด (เสื้อผ้า), หลุด","hsk2":"HSK4"},{"id":759,"hanzi":"袜子","pinyin":"wàzi","pos":"n.","meaning":"ถุงเท้า","hsk2":"HSK4"},{"id":760,"hanzi":"外出","pinyin":"wàichū","pos":"v.","meaning":"ออกไปข้างนอก, ไปต่างถิ่น","hsk2":null},{"id":761,"hanzi":"外套","pinyin":"wàitào","pos":"n.","meaning":"เสื้อคลุม, เสื้อโค้ท","hsk2":null},{"id":762,"hanzi":"完全","pinyin":"wánquán","pos":"adj., adv.","meaning":"สมบูรณ์, ทั้งหมด, โดยสิ้นเชิง","hsk2":"HSK4"},{"id":763,"hanzi":"晚安","pinyin":"wǎn’ān","pos":"v.","meaning":"ราตรีสวัสดิ์","hsk2":null},{"id":764,"hanzi":"晚餐","pinyin":"wǎncān","pos":"n.","meaning":"อาหารเย็น, มื้อเย็น","hsk2":null},{"id":765,"hanzi":"网购","pinyin":"wǎnggòu","pos":"v.","meaning":"ช้อปปิ้งออนไลน์, ซื้อของออนไลน์","hsk2":null},{"id":766,"hanzi":"往往","pinyin":"wǎngwǎng","pos":"adv.","meaning":"มักจะ, บ่อย ๆ, ส่วนใหญ่แล้ว","hsk2":"HSK4"},{"id":767,"hanzi":"网页","pinyin":"wǎngyè","pos":"n.","meaning":"เว็บเพจ, หน้าเว็บ","hsk2":null},{"id":768,"hanzi":"网友","pinyin":"wǎngyǒu","pos":"n.","meaning":"เพื่อนออนไลน์, ชาวเน็ต","hsk2":null},{"id":769,"hanzi":"网址","pinyin":"wǎngzhǐ","pos":"n.","meaning":"ที่อยู่เว็บไซต์, URL","hsk2":null},{"id":770,"hanzi":"危险","pinyin":"wēixiǎn","pos":"adj., n.","meaning":"อันตราย, ภัย","hsk2":"HSK4"},{"id":771,"hanzi":"为","pinyin":"wéi","pos":"v.","meaning":"เป็น, ทำหน้าที่เป็น, กลายเป็น","hsk2":"HSK3"},{"id":772,"hanzi":"味","pinyin":"wèi","pos":"n.","meaning":"รส, กลิ่น","hsk2":null},{"id":773,"hanzi":"味道","pinyin":"wèidào","pos":"n.","meaning":"รสชาติ, กลิ่น","hsk2":"HSK4"},{"id":774,"hanzi":"卫生","pinyin":"wèishēng","pos":"adj., n.","meaning":"สะอาด, สุขอนามัย, สุขาภิบาล","hsk2":null},{"id":775,"hanzi":"温度","pinyin":"wēndù","pos":"n.","meaning":"อุณหภูมิ","hsk2":"HSK4"},{"id":776,"hanzi":"闻","pinyin":"wén","pos":"v.","meaning":"ดม, ได้กลิ่น","hsk2":"HSK5"},{"id":777,"hanzi":"文件","pinyin":"wénjiàn","pos":"n.","meaning":"เอกสาร, ไฟล์","hsk2":"HSK5"},{"id":778,"hanzi":"文章","pinyin":"wénzhāng","pos":"n.","meaning":"บทความ, เรียงความ","hsk2":"HSK4"},{"id":779,"hanzi":"文字","pinyin":"wénzì","pos":"n.","meaning":"ตัวอักษร, ข้อความ","hsk2":"HSK5"},{"id":780,"hanzi":"污染","pinyin":"wūrǎn","pos":"v.","meaning":"มลพิษ, ปนเปื้อน, ทำให้เป็นมลพิษ","hsk2":"HSK4"},{"id":781,"hanzi":"无","pinyin":"wú","pos":"v.","meaning":"ไม่มี, ปราศจาก","hsk2":"HSK4"},{"id":782,"hanzi":"无法","pinyin":"wúfǎ","pos":"v.","meaning":"ไม่สามารถ, ไม่อาจ","hsk2":null},{"id":783,"hanzi":"无聊","pinyin":"wúliáo","pos":"adj.","meaning":"น่าเบื่อ, เบื่อ, ไร้สาระ","hsk2":"HSK4"},{"id":784,"hanzi":"无论","pinyin":"wúlùn","pos":"conj.","meaning":"ไม่ว่า...ก็ตาม, ไม่ว่าจะ","hsk2":"HSK4"},{"id":785,"hanzi":"午餐","pinyin":"wǔcān","pos":"n.","meaning":"อาหารกลางวัน","hsk2":null},{"id":786,"hanzi":"误会","pinyin":"wùhuì","pos":"v., n.","meaning":"เข้าใจผิด, ความเข้าใจผิด","hsk2":"HSK4"},{"id":787,"hanzi":"吸","pinyin":"xī","pos":"v.","meaning":"สูดเข้า, ดูด, ดูดซับ","hsk2":null},{"id":788,"hanzi":"西部","pinyin":"xībù","pos":"n.","meaning":"ภาคตะวันตก, ตะวันตก","hsk2":null},{"id":789,"hanzi":"西红柿","pinyin":"xīhóngshì","pos":"n.","meaning":"มะเขือเทศ","hsk2":"HSK4"},{"id":790,"hanzi":"吸引","pinyin":"xīyǐn","pos":"v.","meaning":"ดึงดูด, สะดุดตา, เรียกร้องความสนใจ","hsk2":"HSK4"},{"id":791,"hanzi":"细","pinyin":"xì","pos":"adj.","meaning":"บาง, ละเอียด, ประณีต","hsk2":null},{"id":792,"hanzi":"细心","pinyin":"xìxīn","pos":"adj.","meaning":"ละเอียดรอบคอบ, ใส่ใจ, ช่างสังเกต","hsk2":null},{"id":793,"hanzi":"下降","pinyin":"xiàjiàng","pos":"v.","meaning":"ลดลง, ลดต่ำลง, ตกลง","hsk2":null},{"id":794,"hanzi":"鲜","pinyin":"xiān","pos":"adj.","meaning":"สด, อร่อย (สดใหม่), สดใส (สี)","hsk2":null},{"id":795,"hanzi":"鲜花","pinyin":"xiānhuā","pos":"n.","meaning":"ดอกไม้สด, ดอกไม้","hsk2":null},{"id":796,"hanzi":"咸","pinyin":"xián","pos":"adj.","meaning":"เค็ม","hsk2":"HSK4"},{"id":797,"hanzi":"现金","pinyin":"xiànjīn","pos":"n.","meaning":"เงินสด","hsk2":"HSK4"},{"id":798,"hanzi":"羡慕","pinyin":"xiànmù","pos":"v.","meaning":"อิจฉา, ชื่นชม, ปลื้ม","hsk2":"HSK4"},{"id":799,"hanzi":"线上","pinyin":"xiànshàng","pos":"n.","meaning":"ออนไลน์","hsk2":null},{"id":800,"hanzi":"线下","pinyin":"xiànxià","pos":"n.","meaning":"ออฟไลน์, แบบพบหน้า","hsk2":null},{"id":801,"hanzi":"现有","pinyin":"xiànyǒu","pos":"v., adj.","meaning":"ที่มีอยู่ในปัจจุบัน, มีอยู่แล้ว","hsk2":null},{"id":802,"hanzi":"香","pinyin":"xiāng","pos":"adj.","meaning":"หอม, อร่อย","hsk2":"HSK4"},{"id":803,"hanzi":"相比","pinyin":"xiāngbǐ","pos":"v.","meaning":"เมื่อเทียบกับ, เปรียบเทียบ","hsk2":null},{"id":804,"hanzi":"相反","pinyin":"xiāngfǎn","pos":"adj., conj.","meaning":"ตรงกันข้าม, กลับกัน, ตรงข้าม","hsk2":"HSK4"},{"id":805,"hanzi":"相互","pinyin":"xiānghù","pos":"adv.","meaning":"ซึ่งกันและกัน, กันและกัน","hsk2":null},{"id":806,"hanzi":"相同","pinyin":"xiāngtóng","pos":"adj.","meaning":"เหมือนกัน, เท่ากัน","hsk2":"HSK4"},{"id":807,"hanzi":"详细","pinyin":"xiángxì","pos":"adj.","meaning":"ละเอียด, อย่างละเอียด","hsk2":"HSK4"},{"id":808,"hanzi":"响","pinyin":"xiǎng","pos":"v., adj.","meaning":"ดัง, มีเสียง, ส่งเสียง","hsk2":"HSK4"},{"id":809,"hanzi":"想法","pinyin":"xiǎngfǎ","pos":"n.","meaning":"ความคิด, ความเห็น, วิธีคิด","hsk2":null},{"id":810,"hanzi":"项","pinyin":"xiàng","pos":"m.w.","meaning":"(ลักษณนามของรายการ/งาน/โครงการ)","hsk2":"HSK5"},{"id":811,"hanzi":"消息","pinyin":"xiāoxi","pos":"n.","meaning":"ข่าว, ข้อมูลข่าวสาร, ข้อความ","hsk2":"HSK4"},{"id":812,"hanzi":"小吃","pinyin":"xiǎochī","pos":"n.","meaning":"ของกินเล่น, อาหารริมทาง","hsk2":"HSK4"},{"id":813,"hanzi":"小伙子","pinyin":"xiǎohuǒzi","pos":"n.","meaning":"หนุ่มน้อย, ชายหนุ่ม, น้อง","hsk2":"HSK4"},{"id":814,"hanzi":"小说","pinyin":"xiǎoshuō","pos":"n.","meaning":"นิยาย, เรื่องแต่ง","hsk2":"HSK4"},{"id":815,"hanzi":"小组","pinyin":"xiǎozǔ","pos":"n.","meaning":"กลุ่ม, ทีมย่อย","hsk2":null},{"id":816,"hanzi":"效果","pinyin":"xiàoguǒ","pos":"n.","meaning":"ผล, ผลลัพธ์, ประสิทธิผล","hsk2":"HSK4"},{"id":817,"hanzi":"笑话","pinyin":"xiàohua","pos":"n., v.","meaning":"มุกตลก, เรื่องตลก, หัวเราะเยาะ","hsk2":"HSK4"},{"id":818,"hanzi":"血","pinyin":"xiě","pos":"n.","meaning":"เลือด","hsk2":"HSK5"},{"id":819,"hanzi":"心","pinyin":"xīn","pos":"n.","meaning":"หัวใจ, ใจ","hsk2":null},{"id":820,"hanzi":"辛苦","pinyin":"xīnkǔ","pos":"adj., v.","meaning":"เหนื่อย, ลำบาก, ขอบคุณที่เหนื่อย","hsk2":"HSK4"},{"id":821,"hanzi":"心情","pinyin":"xīnqíng","pos":"n.","meaning":"อารมณ์, สภาพจิตใจ","hsk2":"HSK4"},{"id":822,"hanzi":"信号","pinyin":"xìnhào","pos":"n.","meaning":"สัญญาณ","hsk2":"HSK5"},{"id":823,"hanzi":"信息","pinyin":"xìnxī","pos":"n.","meaning":"ข้อมูล, ข่าวสาร, ข้อความ","hsk2":"HSK4"},{"id":824,"hanzi":"信心","pinyin":"xìnxīn","pos":"n.","meaning":"ความมั่นใจ, ความเชื่อมั่น","hsk2":"HSK4"},{"id":825,"hanzi":"兴奋","pinyin":"xīngfèn","pos":"adj., v.","meaning":"ตื่นเต้น, ดีใจจนลิงโลด, ปลุกเร้า","hsk2":"HSK4"},{"id":826,"hanzi":"星星","pinyin":"xīngxing","pos":"n.","meaning":"ดาว","hsk2":null},{"id":827,"hanzi":"醒","pinyin":"xǐng","pos":"v.","meaning":"ตื่น, ไม่หลับ, สร่างเมา","hsk2":"HSK4"},{"id":828,"hanzi":"性","pinyin":"xìng","pos":"suffix","meaning":"(คำต่อท้าย: ความ-, -ภาพ), ธรรมชาติ, ลักษณะ","hsk2":null},{"id":829,"hanzi":"性别","pinyin":"xìngbié","pos":"n.","meaning":"เพศ","hsk2":"HSK4"},{"id":830,"hanzi":"幸福","pinyin":"xìngfú","pos":"n., adj.","meaning":"ความสุข, มีความสุข","hsk2":"HSK4"},{"id":831,"hanzi":"性格","pinyin":"xìnggé","pos":"n.","meaning":"นิสัย, บุคลิก","hsk2":"HSK4"},{"id":832,"hanzi":"兄弟","pinyin":"xiōngdì","pos":"n.","meaning":"พี่น้อง, พี่น้องชาย","hsk2":"HSK5"},{"id":833,"hanzi":"熊","pinyin":"xióng","pos":"n.","meaning":"หมี","hsk2":null},{"id":834,"hanzi":"修","pinyin":"xiū","pos":"v.","meaning":"ซ่อม, สร้าง, ปรับปรุง","hsk2":null},{"id":835,"hanzi":"修理","pinyin":"xiūlǐ","pos":"v.","meaning":"ซ่อมแซม, ซ่อม","hsk2":"HSK4"},{"id":836,"hanzi":"许多","pinyin":"xǔduō","pos":"num.","meaning":"มากมาย, เยอะแยะ, หลาย","hsk2":"HSK4"},{"id":837,"hanzi":"学费","pinyin":"xuéfèi","pos":"n.","meaning":"ค่าเล่าเรียน, ค่าเทอม","hsk2":null},{"id":838,"hanzi":"学院","pinyin":"xuéyuàn","pos":"n.","meaning":"วิทยาลัย, สถาบัน","hsk2":null},{"id":839,"hanzi":"压","pinyin":"yā","pos":"v.","meaning":"กด, ทับ, ข่ม","hsk2":null},{"id":840,"hanzi":"压力","pinyin":"yālì","pos":"n.","meaning":"ความกดดัน, ความเครียด","hsk2":"HSK4"},{"id":841,"hanzi":"牙膏","pinyin":"yágāo","pos":"n.","meaning":"ยาสีฟัน","hsk2":"HSK4"},{"id":842,"hanzi":"亚洲","pinyin":"Yàzhōu","pos":"n.","meaning":"เอเชีย","hsk2":"HSK4"},{"id":843,"hanzi":"烟","pinyin":"yān","pos":"n.","meaning":"ควัน, บุหรี่, ยาสูบ","hsk2":null},{"id":844,"hanzi":"盐","pinyin":"yán","pos":"n.","meaning":"เกลือ","hsk2":"HSK4"},{"id":845,"hanzi":"严格","pinyin":"yángé","pos":"adj., v.","meaning":"เข้มงวด, เคร่งครัด, ทำให้เข้มงวด","hsk2":"HSK4"},{"id":846,"hanzi":"研究","pinyin":"yánjiū","pos":"v.","meaning":"วิจัย, ศึกษา, พิจารณา","hsk2":"HSK4"},{"id":847,"hanzi":"研究生","pinyin":"yánjiūshēng","pos":"n.","meaning":"นักศึกษาบัณฑิต, นักศึกษาปริญญาโท/เอก","hsk2":null},{"id":848,"hanzi":"严重","pinyin":"yánzhòng","pos":"adj.","meaning":"รุนแรง, ร้ายแรง, สาหัส","hsk2":"HSK4"},{"id":849,"hanzi":"演","pinyin":"yǎn","pos":"v.","meaning":"แสดง, เล่น (บทบาท), เล่นละคร","hsk2":null},{"id":850,"hanzi":"演唱","pinyin":"yǎnchàng","pos":"v.","meaning":"ร้องเพลง (บนเวที), แสดงขับร้อง","hsk2":null},{"id":851,"hanzi":"演出","pinyin":"yǎnchū","pos":"v.","meaning":"แสดง, จัดแสดง, การแสดง","hsk2":"HSK4"},{"id":852,"hanzi":"眼镜","pinyin":"yǎnjìng","pos":"n.","meaning":"แว่นตา","hsk2":"HSK4"},{"id":853,"hanzi":"眼前","pinyin":"yǎnqián","pos":"n.","meaning":"ตรงหน้า, ปัจจุบัน","hsk2":null},{"id":854,"hanzi":"演员","pinyin":"yǎnyuán","pos":"n.","meaning":"นักแสดง","hsk2":"HSK4"},{"id":855,"hanzi":"阳光","pinyin":"yángguāng","pos":"n.","meaning":"แสงแดด, แสงอาทิตย์","hsk2":"HSK4"},{"id":856,"hanzi":"养成","pinyin":"yǎngchéng","pos":"v.","meaning":"สร้างนิสัย, ปลูกฝัง, บ่มเพาะ","hsk2":"HSK4"},{"id":857,"hanzi":"样子","pinyin":"yàngzi","pos":"n.","meaning":"ท่าทาง, รูปร่าง, ลักษณะ","hsk2":"HSK4"},{"id":858,"hanzi":"邀请","pinyin":"yāoqǐng","pos":"v.","meaning":"เชิญ, คำเชิญ","hsk2":"HSK4"},{"id":859,"hanzi":"要是","pinyin":"yàoshi","pos":"conj.","meaning":"ถ้า, หากว่า","hsk2":"HSK4"},{"id":860,"hanzi":"钥匙","pinyin":"yàoshi","pos":"n.","meaning":"กุญแจ","hsk2":"HSK4"},{"id":861,"hanzi":"也许","pinyin":"yěxǔ","pos":"adv.","meaning":"บางที, อาจจะ","hsk2":"HSK4"},{"id":862,"hanzi":"夜","pinyin":"yè","pos":"n., m.w.","meaning":"กลางคืน, (ลักษณนามของคืน)","hsk2":"HSK5"},{"id":863,"hanzi":"夜晚","pinyin":"yèwǎn","pos":"n.","meaning":"ยามค่ำคืน, กลางคืน","hsk2":null},{"id":864,"hanzi":"叶子","pinyin":"yèzi","pos":"n.","meaning":"ใบไม้","hsk2":"HSK4"},{"id":865,"hanzi":"一切","pinyin":"yíqiè","pos":"pron.","meaning":"ทุกสิ่ง, ทั้งหมด","hsk2":"HSK4"},{"id":866,"hanzi":"已","pinyin":"yǐ","pos":"adv.","meaning":"แล้ว, เรียบร้อยแล้ว","hsk2":null},{"id":867,"hanzi":"以内","pinyin":"yǐnèi","pos":"n.","meaning":"ภายใน, ไม่เกิน","hsk2":null},{"id":868,"hanzi":"意见","pinyin":"yìjiàn","pos":"n.","meaning":"ความเห็น, ข้อเสนอแนะ, ข้อร้องเรียน","hsk2":"HSK4"},{"id":869,"hanzi":"一生","pinyin":"yìshēng","pos":"n.","meaning":"ตลอดชีวิต, ชั่วชีวิต","hsk2":null},{"id":870,"hanzi":"艺术","pinyin":"yìshù","pos":"n.","meaning":"ศิลปะ","hsk2":"HSK4"},{"id":871,"hanzi":"因此","pinyin":"yīncǐ","pos":"conj.","meaning":"ดังนั้น, เพราะฉะนั้น, ด้วยเหตุนี้","hsk2":"HSK4"},{"id":872,"hanzi":"引起","pinyin":"yǐnqǐ","pos":"v.","meaning":"ก่อให้เกิด, ทำให้เกิด, กระตุ้น","hsk2":"HSK4"},{"id":873,"hanzi":"印象","pinyin":"yìnxiàng","pos":"n.","meaning":"ความประทับใจ, ภาพจำ","hsk2":"HSK4"},{"id":874,"hanzi":"赢","pinyin":"yíng","pos":"v.","meaning":"ชนะ, เอาชนะ","hsk2":"HSK4"},{"id":875,"hanzi":"赢得","pinyin":"yíngdé","pos":"v.","meaning":"ชนะมาได้, ได้รับ (ความนิยม/ชัยชนะ)","hsk2":null},{"id":876,"hanzi":"应聘","pinyin":"yìngpìn","pos":"v.","meaning":"สมัครงาน","hsk2":"HSK4"},{"id":877,"hanzi":"勇敢","pinyin":"yǒnggǎn","pos":"adj.","meaning":"กล้าหาญ, กล้า","hsk2":"HSK4"},{"id":878,"hanzi":"永远","pinyin":"yǒngyuǎn","pos":"adv., n.","meaning":"ตลอดไป, ตลอดกาล, เสมอ","hsk2":"HSK4"},{"id":879,"hanzi":"用来","pinyin":"yònglái","pos":"v.","meaning":"ใช้สำหรับ, เอาไว้ใช้","hsk2":null},{"id":880,"hanzi":"用于","pinyin":"yòngyú","pos":"v.","meaning":"ใช้กับ, นำไปใช้ใน","hsk2":null},{"id":881,"hanzi":"优点","pinyin":"yōudiǎn","pos":"n.","meaning":"ข้อดี, จุดเด่น, ข้อได้เปรียบ","hsk2":"HSK4"},{"id":882,"hanzi":"幽默","pinyin":"yōumò","pos":"adj.","meaning":"อารมณ์ขัน, ตลก, มีอารมณ์ขัน","hsk2":"HSK4"},{"id":883,"hanzi":"优秀","pinyin":"yōuxiù","pos":"adj.","meaning":"ยอดเยี่ยม, ดีเยี่ยม, เก่งมาก","hsk2":"HSK4"},{"id":884,"hanzi":"由","pinyin":"yóu","pos":"prep.","meaning":"โดย, จาก, เนื่องจาก","hsk2":"HSK4"},{"id":885,"hanzi":"油","pinyin":"yóu","pos":"n.","meaning":"น้ำมัน, ไขมัน, มัน","hsk2":null},{"id":886,"hanzi":"尤其","pinyin":"yóuqí","pos":"adv.","meaning":"โดยเฉพาะ, เป็นพิเศษ","hsk2":"HSK4"},{"id":887,"hanzi":"游玩","pinyin":"yóuwán","pos":"v.","meaning":"ท่องเที่ยว, เที่ยวเล่น, เล่นสนุก","hsk2":null},{"id":888,"hanzi":"由于","pinyin":"yóuyú","pos":"prep., conj.","meaning":"เนื่องจาก, เพราะ, ด้วยเหตุที่","hsk2":"HSK4"},{"id":889,"hanzi":"友好","pinyin":"yǒuhǎo","pos":"adj.","meaning":"เป็นมิตร, ฉันมิตร","hsk2":"HSK4"},{"id":890,"hanzi":"友情","pinyin":"yǒuqíng","pos":"n.","meaning":"มิตรภาพ, ความผูกพันฉันเพื่อน","hsk2":null},{"id":891,"hanzi":"有趣","pinyin":"yǒuqù","pos":"adj.","meaning":"น่าสนใจ, สนุก, ตลก","hsk2":"HSK4"},{"id":892,"hanzi":"有效","pinyin":"yǒuxiào","pos":"v.","meaning":"ได้ผล, มีผล, ใช้ได้","hsk2":null},{"id":893,"hanzi":"友谊","pinyin":"yǒuyì","pos":"n.","meaning":"มิตรภาพ, ไมตรี","hsk2":"HSK4"},{"id":894,"hanzi":"有着","pinyin":"yǒuzhe","pos":"v.","meaning":"มี, ครอบครอง","hsk2":null},{"id":895,"hanzi":"愉快","pinyin":"yúkuài","pos":"adj.","meaning":"มีความสุข, สบายใจ, ร่าเริง","hsk2":"HSK4"},{"id":896,"hanzi":"于是","pinyin":"yúshì","pos":"conj.","meaning":"ดังนั้น, แล้วก็, จากนั้น","hsk2":"HSK4"},{"id":897,"hanzi":"与","pinyin":"yǔ","pos":"prep., conj.","meaning":"กับ, และ","hsk2":"HSK4"},{"id":898,"hanzi":"语法","pinyin":"yǔfǎ","pos":"n.","meaning":"ไวยากรณ์","hsk2":"HSK4"},{"id":899,"hanzi":"预习","pinyin":"yùxí","pos":"v.","meaning":"อ่านล่วงหน้า, เตรียมตัวก่อนเรียน","hsk2":"HSK4"},{"id":900,"hanzi":"原来","pinyin":"yuánlái","pos":"n., adj., adv.","meaning":"เดิม, แต่เดิม, ที่แท้ก็","hsk2":"HSK4"},{"id":901,"hanzi":"原谅","pinyin":"yuánliàng","pos":"v.","meaning":"ให้อภัย, ยกโทษ","hsk2":"HSK4"},{"id":902,"hanzi":"原因","pinyin":"yuányīn","pos":"n.","meaning":"สาเหตุ, เหตุผล","hsk2":"HSK4"},{"id":903,"hanzi":"远离","pinyin":"yuǎnlí","pos":"v.","meaning":"อยู่ห่างจาก, หลีกหนี, ไกลจาก","hsk2":null},{"id":904,"hanzi":"院长","pinyin":"yuànzhǎng","pos":"n.","meaning":"คณบดี, ผู้อำนวยการ (โรงพยาบาล/สถาบัน)","hsk2":null},{"id":905,"hanzi":"院子","pinyin":"yuànzi","pos":"n.","meaning":"ลานบ้าน, บริเวณบ้าน, สนาม","hsk2":null},{"id":906,"hanzi":"约","pinyin":"yuē","pos":"v., adv.","meaning":"นัดหมาย, ชวน, ประมาณ","hsk2":null},{"id":907,"hanzi":"约会","pinyin":"yuēhuì","pos":"v., n.","meaning":"นัดพบ, เดต, การนัดหมาย","hsk2":"HSK4"},{"id":908,"hanzi":"月饼","pinyin":"yuèbing","pos":"n.","meaning":"ขนมไหว้พระจันทร์","hsk2":null},{"id":909,"hanzi":"阅读","pinyin":"yuèdú","pos":"v.","meaning":"อ่าน, การอ่าน","hsk2":"HSK4"},{"id":910,"hanzi":"月份","pinyin":"yuèfèn","pos":"n.","meaning":"เดือน (ช่วงเดือน)","hsk2":null},{"id":911,"hanzi":"云","pinyin":"yún","pos":"n.","meaning":"เมฆ","hsk2":"HSK4"},{"id":912,"hanzi":"允许","pinyin":"yǔnxǔ","pos":"v.","meaning":"อนุญาต, ยินยอม","hsk2":"HSK4"},{"id":913,"hanzi":"杂志","pinyin":"zázhì","pos":"n.","meaning":"นิตยสาร","hsk2":"HSK4"},{"id":914,"hanzi":"再次","pinyin":"zàicì","pos":"adv.","meaning":"อีกครั้ง, ซ้ำอีกที","hsk2":null},{"id":915,"hanzi":"再说","pinyin":"zàishuō","pos":"v., conj.","meaning":"ไว้ค่อยว่ากัน, อีกอย่าง, นอกจากนี้","hsk2":null},{"id":916,"hanzi":"暂时","pinyin":"zànshí","pos":"adj.","meaning":"ชั่วคราว, ชั่วขณะ","hsk2":"HSK4"},{"id":917,"hanzi":"暂停","pinyin":"zàntíng","pos":"v.","meaning":"พักไว้ก่อน, หยุดชั่วคราว","hsk2":null},{"id":918,"hanzi":"早餐","pinyin":"zǎocān","pos":"n.","meaning":"อาหารเช้า","hsk2":null},{"id":919,"hanzi":"早晨","pinyin":"zǎochen","pos":"n.","meaning":"ตอนเช้า, เช้าตรู่","hsk2":null},{"id":920,"hanzi":"责任","pinyin":"zérèn","pos":"n.","meaning":"ความรับผิดชอบ, หน้าที่, ความผิด","hsk2":"HSK4"},{"id":921,"hanzi":"增加","pinyin":"zēngjiā","pos":"v.","meaning":"เพิ่ม, เพิ่มขึ้น","hsk2":"HSK4"},{"id":922,"hanzi":"增长","pinyin":"zēngzhǎng","pos":"v.","meaning":"เติบโต, เพิ่มขึ้น, ขยายตัว","hsk2":null},{"id":923,"hanzi":"招聘","pinyin":"zhāopìn","pos":"v.","meaning":"รับสมัครงาน, จ้างงาน","hsk2":"HSK4"},{"id":924,"hanzi":"着","pinyin":"zháo","pos":"v.","meaning":"ติด (ไฟ/หวัด), (หลังคำกริยา) สำเร็จ, ได้ผล","hsk2":"HSK2"},{"id":925,"hanzi":"着火","pinyin":"zháohuǒ","pos":"v.","meaning":"ไฟไหม้, ติดไฟ","hsk2":"HSK5"},{"id":926,"hanzi":"者","pinyin":"zhě","pos":"part.","meaning":"ผู้ที่..., คน...","hsk2":null},{"id":927,"hanzi":"真正","pinyin":"zhēnzhèng","pos":"adj., adv.","meaning":"จริงแท้, แท้จริง, อย่างแท้จริง","hsk2":"HSK4"},{"id":928,"hanzi":"整","pinyin":"zhěng","pos":"adj.","meaning":"ทั้งหมด, เต็ม, ตรง (เวลา)","hsk2":null},{"id":929,"hanzi":"整个","pinyin":"zhěnggè","pos":"adj.","meaning":"ทั้งหมด, ทั้งผืน, ทั้งก้อน","hsk2":"HSK5"},{"id":930,"hanzi":"整理","pinyin":"zhěnglǐ","pos":"v.","meaning":"จัดระเบียบ, เก็บเรียบร้อย, เรียบเรียง","hsk2":"HSK4"},{"id":931,"hanzi":"证","pinyin":"zhèng","pos":"n.","meaning":"ใบรับรอง, บัตร, ใบอนุญาต","hsk2":null},{"id":932,"hanzi":"正常","pinyin":"zhèngcháng","pos":"adj.","meaning":"ปกติ, เป็นปกติ","hsk2":"HSK4"},{"id":933,"hanzi":"正好","pinyin":"zhènghǎo","pos":"adj., adv.","meaning":"พอดี, เหมาะเจาะ, บังเอิญพอดี","hsk2":"HSK4"},{"id":934,"hanzi":"证件","pinyin":"zhèngjiàn","pos":"n.","meaning":"เอกสารยืนยันตัวตน, บัตร, ใบรับรอง","hsk2":"HSK5"},{"id":935,"hanzi":"证明","pinyin":"zhèngmíng","pos":"v., n.","meaning":"พิสูจน์, หลักฐาน, ใบรับรอง","hsk2":"HSK4"},{"id":936,"hanzi":"正确","pinyin":"zhèngquè","pos":"adj.","meaning":"ถูกต้อง","hsk2":"HSK4"},{"id":937,"hanzi":"正式","pinyin":"zhèngshì","pos":"adj.","meaning":"เป็นทางการ, อย่างเป็นทางการ","hsk2":"HSK4"},{"id":938,"hanzi":"之","pinyin":"zhī","pos":"part.","meaning":"(คำชี้ความเป็นเจ้าของแบบวรรณกรรม: ของ)","hsk2":"HSK4"},{"id":939,"hanzi":"支持","pinyin":"zhīchí","pos":"v.","meaning":"สนับสนุน, ให้การสนับสนุน","hsk2":"HSK4"},{"id":940,"hanzi":"支付","pinyin":"zhīfù","pos":"v.","meaning":"จ่าย, ชำระเงิน","hsk2":null},{"id":941,"hanzi":"之后","pinyin":"zhīhòu","pos":"n.","meaning":"หลังจากนั้น, ภายหลัง","hsk2":null},{"id":942,"hanzi":"之间","pinyin":"zhījiān","pos":"n.","meaning":"ระหว่าง, ท่ามกลาง","hsk2":null},{"id":943,"hanzi":"之前","pinyin":"zhīqián","pos":"n.","meaning":"ก่อน, ก่อนหน้า","hsk2":null},{"id":944,"hanzi":"知识","pinyin":"zhīshi","pos":"n.","meaning":"ความรู้","hsk2":"HSK4"},{"id":945,"hanzi":"之中","pinyin":"zhīzhōng","pos":"n.","meaning":"ท่ามกลาง, ในระหว่าง","hsk2":null},{"id":946,"hanzi":"值","pinyin":"zhí","pos":"v., adj.","meaning":"มีค่า, คุ้มค่า","hsk2":null},{"id":947,"hanzi":"值得","pinyin":"zhídé","pos":"v.","meaning":"คุ้มค่า, สมควร","hsk2":"HSK4"},{"id":948,"hanzi":"直接","pinyin":"zhíjiē","pos":"adj.","meaning":"โดยตรง, ตรง ๆ, ทันที","hsk2":"HSK4"},{"id":949,"hanzi":"植物","pinyin":"zhíwù","pos":"n.","meaning":"พืช","hsk2":"HSK4"},{"id":950,"hanzi":"职业","pinyin":"zhíyè","pos":"n.","meaning":"อาชีพ","hsk2":"HSK4"},{"id":951,"hanzi":"指","pinyin":"zhǐ","pos":"v.","meaning":"ชี้, ระบุ, หมายถึง","hsk2":"HSK4"},{"id":952,"hanzi":"指出","pinyin":"zhǐchū","pos":"v.","meaning":"ชี้ให้เห็น, ระบุ","hsk2":null},{"id":953,"hanzi":"只好","pinyin":"zhǐhǎo","pos":"adv.","meaning":"จำเป็นต้อง, ได้แต่, ไม่มีทางเลือก","hsk2":"HSK4"},{"id":954,"hanzi":"纸巾","pinyin":"zhǐjīn","pos":"n.","meaning":"กระดาษทิชชู่, กระดาษเช็ดปาก","hsk2":null},{"id":955,"hanzi":"质量","pinyin":"zhìliàng","pos":"n.","meaning":"คุณภาพ, มวล (ฟิสิกส์)","hsk2":"HSK4"},{"id":956,"hanzi":"至少","pinyin":"zhìshǎo","pos":"adv.","meaning":"อย่างน้อย","hsk2":"HSK4"},{"id":957,"hanzi":"中餐","pinyin":"zhōngcān","pos":"n.","meaning":"อาหารจีน, อาหารกลางวัน","hsk2":null},{"id":958,"hanzi":"中年","pinyin":"zhōngnián","pos":"n.","meaning":"วัยกลางคน, วัยกลางคน (คน)","hsk2":null},{"id":959,"hanzi":"种","pinyin":"zhòng","pos":"v.","meaning":"ปลูก, เพาะปลูก","hsk2":"HSK3"},{"id":960,"hanzi":"重","pinyin":"zhòng","pos":"n., adj.","meaning":"หนัก, น้ำหนัก, สำคัญ/รุนแรง","hsk2":"HSK4"},{"id":961,"hanzi":"重点","pinyin":"zhòngdiǎn","pos":"n., adv.","meaning":"ประเด็นสำคัญ, จุดเน้น, เน้นเป็นพิเศษ","hsk2":"HSK4"},{"id":962,"hanzi":"重视","pinyin":"zhòngshì","pos":"v.","meaning":"ให้ความสำคัญ, ให้ความสนใจ","hsk2":"HSK4"},{"id":963,"hanzi":"周围","pinyin":"zhōuwéi","pos":"n.","meaning":"รอบ ๆ, บริเวณรอบข้าง, โดยรอบ","hsk2":"HSK4"},{"id":964,"hanzi":"主意","pinyin":"zhǔyi","pos":"n.","meaning":"ความคิด, แผน, การตัดสินใจ","hsk2":"HSK4"},{"id":965,"hanzi":"祝","pinyin":"zhù","pos":"v.","meaning":"อวยพร, ขอให้","hsk2":null},{"id":966,"hanzi":"祝贺","pinyin":"zhùhè","pos":"v.","meaning":"แสดงความยินดี, ขอแสดงความยินดี","hsk2":"HSK4"},{"id":967,"hanzi":"著名","pinyin":"zhùmíng","pos":"adj.","meaning":"มีชื่อเสียง, โด่งดัง","hsk2":"HSK4"},{"id":968,"hanzi":"专门","pinyin":"zhuānmén","pos":"adv., adj.","meaning":"โดยเฉพาะ, เป็นพิเศษ, เฉพาะทาง","hsk2":"HSK4"},{"id":969,"hanzi":"专业","pinyin":"zhuānyè","pos":"n., adj.","meaning":"สาขาวิชา, วิชาเอก, เชี่ยวชาญ","hsk2":"HSK4"},{"id":970,"hanzi":"转","pinyin":"zhuǎn","pos":"v.","meaning":"หมุน, เปลี่ยน, โอน","hsk2":"HSK4"},{"id":971,"hanzi":"转发","pinyin":"zhuǎnfā","pos":"v.","meaning":"แชร์ต่อ, ส่งต่อ, รีโพสต์","hsk2":null},{"id":972,"hanzi":"转机","pinyin":"zhuǎnjī","pos":"v.","meaning":"เปลี่ยนเครื่อง, ต่อเครื่องบิน","hsk2":null},{"id":973,"hanzi":"赚","pinyin":"zhuàn","pos":"v.","meaning":"หาเงิน, ได้กำไร","hsk2":"HSK4"},{"id":974,"hanzi":"装","pinyin":"zhuāng","pos":"v.","meaning":"ใส่ (ของ), ติดตั้ง, แกล้งทำ","hsk2":"HSK5"},{"id":975,"hanzi":"准","pinyin":"zhǔn","pos":"adj.","meaning":"แม่นยำ, ตรง, แน่นอน","hsk2":null},{"id":976,"hanzi":"准确","pinyin":"zhǔnquè","pos":"adj.","meaning":"แม่นยำ, ถูกต้อง, แน่ชัด","hsk2":"HSK4"},{"id":977,"hanzi":"准时","pinyin":"zhǔnshí","pos":"adj.","meaning":"ตรงเวลา","hsk2":"HSK4"},{"id":978,"hanzi":"资料","pinyin":"zīliào","pos":"n.","meaning":"ข้อมูล, เอกสารอ้างอิง, วัสดุข้อมูล","hsk2":"HSK5"},{"id":979,"hanzi":"仔细","pinyin":"zǐxì","pos":"adj.","meaning":"ละเอียดรอบคอบ, ตั้งใจ, ถี่ถ้วน","hsk2":"HSK4"},{"id":980,"hanzi":"自","pinyin":"zì","pos":"prep.","meaning":"จาก, ตั้งแต่","hsk2":null},{"id":981,"hanzi":"自然","pinyin":"zìrán","pos":"n., adj., adv.","meaning":"ธรรมชาติ, เป็นธรรมชาติ, โดยธรรมชาติ","hsk2":"HSK4"},{"id":982,"hanzi":"自习","pinyin":"zìxí","pos":"v.","meaning":"ศึกษาด้วยตนเอง, อ่านหนังสือเอง (นอกชั่วโมงเรียน)","hsk2":null},{"id":983,"hanzi":"自信","pinyin":"zìxìn","pos":"v., n., adj.","meaning":"เชื่อมั่นในตนเอง, ความมั่นใจ, มั่นใจ","hsk2":"HSK4"},{"id":984,"hanzi":"自学","pinyin":"zìxué","pos":"v.","meaning":"เรียนด้วยตนเอง, ศึกษาเอง","hsk2":null},{"id":985,"hanzi":"总结","pinyin":"zǒngjié","pos":"v., n.","meaning":"สรุป, บทสรุป","hsk2":"HSK4"},{"id":986,"hanzi":"租","pinyin":"zū","pos":"v.","meaning":"เช่า, ให้เช่า","hsk2":"HSK4"},{"id":987,"hanzi":"组","pinyin":"zǔ","pos":"n.","meaning":"กลุ่ม, ทีม, จัดตั้ง","hsk2":"HSK5"},{"id":988,"hanzi":"最终","pinyin":"zuìzhōng","pos":"n.","meaning":"ท้ายที่สุด, สุดท้าย, ในที่สุด","hsk2":null},{"id":989,"hanzi":"尊重","pinyin":"zūnzhòng","pos":"v., adj.","meaning":"เคารพ, ให้เกียรติ, สุภาพ","hsk2":"HSK4"},{"id":990,"hanzi":"左右","pinyin":"zuǒyòu","pos":"n.","meaning":"ประมาณ, ซ้ายขวา","hsk2":"HSK4"},{"id":991,"hanzi":"座","pinyin":"zuò","pos":"n., m.w.","meaning":"ที่นั่ง, (ลักษณนามของอาคาร/ภูเขา)","hsk2":"HSK4"},{"id":992,"hanzi":"做法","pinyin":"zuòfǎ","pos":"n.","meaning":"วิธีทำ, วิธีการ, แนวทางปฏิบัติ","hsk2":null},{"id":993,"hanzi":"作家","pinyin":"zuòjiā","pos":"n.","meaning":"นักเขียน","hsk2":"HSK4"},{"id":994,"hanzi":"做梦","pinyin":"zuòmèng","pos":"v.","meaning":"ฝัน, ฝันกลางวัน","hsk2":null},{"id":995,"hanzi":"作品","pinyin":"zuòpǐn","pos":"n.","meaning":"ผลงาน, งานศิลปะ/งานเขียน","hsk2":"HSK5"},{"id":996,"hanzi":"作为","pinyin":"zuòwéi","pos":"v., prep.","meaning":"ในฐานะ, ทำหน้าที่เป็น, ถือว่า","hsk2":"HSK5"},{"id":997,"hanzi":"座位","pinyin":"zuòwèi","pos":"n.","meaning":"ที่นั่ง","hsk2":"HSK4"},{"id":998,"hanzi":"作文","pinyin":"zuòwén","pos":"v., n.","meaning":"เรียงความ, เขียนเรียงความ","hsk2":"HSK5"},{"id":999,"hanzi":"作用","pinyin":"zuòyòng","pos":"n.","meaning":"ผล, หน้าที่, บทบาท","hsk2":"HSK4"},{"id":1000,"hanzi":"作者","pinyin":"zuòzhě","pos":"n.","meaning":"ผู้เขียน, นักเขียน","hsk2":"HSK4"}];
+
+    const STORAGE_KEY = 'hsk4_vocab_quiz_v1';
+    const THEME_KEY = 'hsk4_theme';
+    const TOTAL_SETS = 20;
+    const WORDS_PER_SET = 50;
+    const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
+
+    const VOCAB_BY_ID = new Map();
+    for (const item of VOCAB_DATA) {
+      VOCAB_BY_ID.set(item.id, item);
+    }
+
+    const appEl = document.getElementById('app');
+    const announcerEl = document.getElementById('live-announcer');
+    const resetDialog = document.getElementById('reset-dialog');
+    const colorSchemeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+
+    function hanziLen(entry) {
+      return Array.from(String(entry && entry.hanzi ? entry.hanzi : '').trim()).length;
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = tmp;
+      }
+      return copy;
+    }
+
+    function generateOptions(targetEntry, allVocab) {
+      const targetHanzi = String(targetEntry.hanzi).trim();
+      const targetLen = hanziLen(targetEntry);
+      const usedHanzi = new Set([targetHanzi]);
+      const distractors = [];
+
+      const collectFromDelta = (delta) => {
+        const uniquePool = new Map();
+        for (const v of allVocab) {
+          const h = String(v.hanzi).trim();
+          if (usedHanzi.has(h)) continue;
+          if (Math.abs(hanziLen(v) - targetLen) !== delta) continue;
+          if (!uniquePool.has(h)) {
+            uniquePool.set(h, v);
+          }
+        }
+        const candidates = shuffleArray(Array.from(uniquePool.values()));
+        for (const item of candidates) {
+          if (distractors.length >= 3) break;
+          const h = String(item.hanzi).trim();
+          if (!usedHanzi.has(h)) {
+            usedHanzi.add(h);
+            distractors.push(item);
+          }
+        }
+      };
+
+      collectFromDelta(0);
+      for (let delta = 1; distractors.length < 3 && delta <= 10; delta++) {
+        collectFromDelta(delta);
+      }
+
+      const combined = shuffleArray([targetEntry, ...distractors]);
+      const correctIndex = combined.findIndex((item) => item.id === targetEntry.id);
+      return {
+        vocabId: targetEntry.id,
+        optionIds: combined.map((item) => item.id),
+        correctIndex,
+        selectedIndex: null
+      };
+    }
+
+    function createDefaultData() {
+      return {
+        version: 1,
+        shuffle: false,
+        sets: {},
+        inProgress: null
+      };
+    }
+
+    function isValidQuestionRecord(q) {
+      if (!q || typeof q !== 'object') return false;
+      if (!VOCAB_BY_ID.has(q.vocabId)) return false;
+      if (!Array.isArray(q.optionIds) || q.optionIds.length !== 4) return false;
+      const seenHanzi = new Set();
+      for (const oid of q.optionIds) {
+        const entry = VOCAB_BY_ID.get(oid);
+        if (!entry) return false;
+        seenHanzi.add(String(entry.hanzi).trim());
+      }
+      if (seenHanzi.size !== 4) return false;
+      if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 3) return false;
+      if (q.optionIds[q.correctIndex] !== q.vocabId) return false;
+      if (q.selectedIndex !== null && (!Number.isInteger(q.selectedIndex) || q.selectedIndex < 0 || q.selectedIndex > 3)) {
+        return false;
+      }
+      return true;
+    }
+
+    function validateStoredData(raw) {
+      const clean = createDefaultData();
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+        return clean;
+      }
+      clean.shuffle = Boolean(raw.shuffle);
+
+      if (raw.sets && typeof raw.sets === 'object' && !Array.isArray(raw.sets)) {
+        for (let s = 1; s <= TOTAL_SETS; s++) {
+          const key = String(s);
+          const rec = raw.sets[key];
+          if (!rec || typeof rec !== 'object') continue;
+          if (
+            Number.isInteger(rec.bestScore) && rec.bestScore >= 0 && rec.bestScore <= WORDS_PER_SET &&
+            Number.isInteger(rec.latestScore) && rec.latestScore >= 0 && rec.latestScore <= WORDS_PER_SET &&
+            Number.isInteger(rec.attempts) && rec.attempts >= 0
+          ) {
+            clean.sets[key] = {
+              bestScore: rec.bestScore,
+              latestScore: rec.latestScore,
+              attempts: rec.attempts
+            };
+          }
+        }
+      }
+
+      const ip = raw.inProgress;
+      if (
+        ip &&
+        typeof ip === 'object' &&
+        ip.mode === 'set' &&
+        Number.isInteger(ip.setId) &&
+        ip.setId >= 1 &&
+        ip.setId <= TOTAL_SETS &&
+        Array.isArray(ip.questions) &&
+        ip.questions.length === WORDS_PER_SET &&
+        ip.questions.every(isValidQuestionRecord)
+      ) {
+        clean.inProgress = {
+          active: Boolean(ip.active),
+          mode: 'set',
+          setId: ip.setId,
+          shuffled: Boolean(ip.shuffled),
+          questions: ip.questions.map((q) => ({
+            vocabId: q.vocabId,
+            optionIds: q.optionIds.slice(),
+            correctIndex: q.correctIndex,
+            selectedIndex: q.selectedIndex
+          }))
+        };
+      }
+
+      return clean;
+    }
+
+    function loadQuizData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return createDefaultData();
+        return validateStoredData(JSON.parse(raw));
+      } catch (err) {
+        return createDefaultData();
+      }
+    }
+
+    function saveQuizData(data) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (err) {}
+    }
+
+    function clearAllQuizData() {
+      state.data = createDefaultData();
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (err) {}
+    }
+
+    function getResolvedTheme() {
+      const explicit = document.documentElement.dataset.theme;
+      if (explicit === 'light' || explicit === 'dark') {
+        return explicit;
+      }
+      return colorSchemeMedia.matches ? 'dark' : 'light';
+    }
+
+    function applyThemePreference(themeVal) {
+      const metaScheme = document.querySelector('meta[name="color-scheme"]');
+      if (themeVal === 'light' || themeVal === 'dark') {
+        if (metaScheme) metaScheme.content = themeVal;
+        document.documentElement.dataset.theme = themeVal;
+      } else {
+        if (metaScheme) metaScheme.content = 'light dark';
+        delete document.documentElement.dataset.theme;
+      }
+      syncThemeToggleButtons();
+    }
+
+    function toggleTheme() {
+      const next = getResolvedTheme() === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem(THEME_KEY, next);
+      } catch (err) {}
+      applyThemePreference(next);
+    }
+
+    function themeIconSvg(isDark) {
+      if (isDark) {
+        return '<svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+      }
+      return '<svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+    }
+
+    function syncThemeToggleButtons() {
+      const isDark = getResolvedTheme() === 'dark';
+      const buttons = document.querySelectorAll('[data-theme-toggle]');
+      for (const btn of buttons) {
+        btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        const compact = btn.dataset.compact === 'true';
+        btn.innerHTML = themeIconSvg(isDark) + (compact ? '' : '<span>' + (isDark ? 'โหมดสว่าง' : 'โหมดมืด') + '</span>');
+        btn.setAttribute('aria-label', isDark ? 'สลับเป็นโหมดสว่าง' : 'สลับเป็นโหมดมืด');
+      }
+    }
+
+    function announce(message) {
+      announcerEl.textContent = '';
+      window.setTimeout(() => {
+        announcerEl.textContent = message;
+      }, 20);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getSetEntries(setId) {
+      const startIdx = (setId - 1) * WORDS_PER_SET;
+      return VOCAB_DATA.slice(startIdx, startIdx + WORDS_PER_SET);
+    }
+
+    function countAnswered(questions) {
+      let count = 0;
+      for (const q of questions) {
+        if (q.selectedIndex !== null) count++;
+      }
+      return count;
+    }
+
+    const state = {
+      screen: 'home',
+      data: loadQuizData(),
+      quiz: null,
+      results: null,
+      reviewFilter: 'all',
+      isSubmitting: false
+    };
+
+    function startNewSet(setId) {
+      const rawEntries = getSetEntries(setId);
+      const shouldShuffle = Boolean(state.data.shuffle);
+      const ordered = shouldShuffle ? shuffleArray(rawEntries) : rawEntries.slice();
+      const questions = ordered.map((entry) => generateOptions(entry, VOCAB_DATA));
+
+      const session = {
+        active: true,
+        mode: 'set',
+        setId,
+        shuffled: shouldShuffle,
+        questions
+      };
+
+      state.data.inProgress = session;
+      saveQuizData(state.data);
+      state.quiz = session;
+      state.results = null;
+      state.isSubmitting = false;
+      state.screen = 'quiz';
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function resumeSet() {
+      const ip = state.data.inProgress;
+      if (!ip || ip.mode !== 'set') return;
+      ip.active = true;
+      saveQuizData(state.data);
+      state.quiz = ip;
+      state.results = null;
+      state.isSubmitting = false;
+      state.screen = 'quiz';
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function startRetryWrong(setId, wrongVocabIds) {
+      const entries = wrongVocabIds
+        .map((id) => VOCAB_BY_ID.get(id))
+        .filter(Boolean);
+      if (entries.length === 0) return;
+
+      const ordered = state.data.shuffle ? shuffleArray(entries) : entries.slice();
+      const questions = ordered.map((entry) => generateOptions(entry, VOCAB_DATA));
+
+      state.quiz = {
+        active: true,
+        mode: 'retry_wrong',
+        setId,
+        shuffled: Boolean(state.data.shuffle),
+        questions
+      };
+      state.results = null;
+      state.isSubmitting = false;
+      state.screen = 'quiz';
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function exitQuizToHome() {
+      if (state.quiz && state.quiz.mode === 'set' && state.data.inProgress) {
+        state.data.inProgress.active = false;
+        saveQuizData(state.data);
+      } else if (state.data.inProgress && state.data.inProgress.mode !== 'set') {
+        state.data.inProgress = null;
+        saveQuizData(state.data);
+      }
+      state.quiz = null;
+      state.screen = 'home';
+      renderHome();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function renderHome() {
+      state.screen = 'home';
+      const setsData = state.data.sets;
+      let completedSets = 0;
+      let totalAttempts = 0;
+      let bestSum = 0;
+
+      for (let s = 1; s <= TOTAL_SETS; s++) {
+        const rec = setsData[String(s)];
+        if (rec && rec.attempts > 0) {
+          completedSets++;
+          totalAttempts += rec.attempts;
+          bestSum += rec.bestScore;
+        }
+      }
+
+      const avgBestPct = completedSets > 0
+        ? Math.round((bestSum / (completedSets * WORDS_PER_SET)) * 100) + '%'
+        : '—';
+
+      const ip = state.data.inProgress;
+      const cardsHtml = [];
+      for (let s = 1; s <= TOTAL_SETS; s++) {
+        const startWord = (s - 1) * WORDS_PER_SET + 1;
+        const endWord = s * WORDS_PER_SET;
+        const rec = setsData[String(s)];
+        const hasProgress = Boolean(ip && ip.mode === 'set' && ip.setId === s);
+        const answeredInProgress = hasProgress ? countAnswered(ip.questions) : 0;
+
+        const bestText = rec && rec.attempts > 0 ? rec.bestScore + ' / 50' : 'ยังไม่มี';
+        const latestText = rec && rec.attempts > 0 ? rec.latestScore + ' / 50' : '—';
+        const attemptsText = rec ? rec.attempts + ' ครั้ง' : '0 ครั้ง';
+
+        cardsHtml.push(
+          '<article class="set-card ' + (hasProgress ? 'has-progress' : 'is-clickable') + '" data-set-card="' + s + '">' +
+            '<div class="set-card-top">' +
+              '<h3 class="set-name">ชุดที่ ' + s + '</h3>' +
+              '<span class="set-range">คำที่ ' + startWord + '–' + endWord + '</span>' +
+            '</div>' +
+            (hasProgress
+              ? '<div class="set-progress-badge">กำลังทำค้างไว้: ' + answeredInProgress + ' / 50</div>'
+              : '') +
+            '<div class="set-stats">' +
+              '<div class="set-stat-item"><span class="set-stat-k">ดีที่สุด</span><span class="set-stat-v">' + bestText + '</span></div>' +
+              '<div class="set-stat-item"><span class="set-stat-k">ล่าสุด</span><span class="set-stat-v">' + latestText + '</span></div>' +
+              '<div class="set-stat-item"><span class="set-stat-k">จำนวนครั้ง</span><span class="set-stat-v">' + attemptsText + '</span></div>' +
+            '</div>' +
+            '<div class="set-actions">' +
+              (hasProgress
+                ? '<button type="button" class="btn btn-primary" data-action="resume-set">ทำต่อ (' + answeredInProgress + '/50)</button>' +
+                  '<button type="button" class="btn btn-secondary" data-action="restart-set" data-set-id="' + s + '">เริ่มใหม่</button>'
+                : '<button type="button" class="btn btn-primary" data-action="start-set" data-set-id="' + s + '">เริ่มทำแบบฝึกหัด</button>') +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      const isDark = getResolvedTheme() === 'dark';
+
+      appEl.innerHTML =
+        '<header class="home-header">' +
+          '<div class="container home-header-inner">' +
+            '<div class="brand-group">' +
+              '<span class="brand-badge">HSK 4</span>' +
+              '<div>' +
+                '<h1 class="home-title">HSK 4 · แบบฝึกหัดคำศัพท์ 1,000 คำ</h1>' +
+                '<p class="home-subtitle">เลือกชุดคำศัพท์ 20 ชุด (ชุดละ 50 คำ) พร้อมตัวช่วยทบทวนคำที่ตอบผิด</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="header-actions">' +
+              '<button type="button" id="theme-toggle-btn" class="btn btn-header" data-theme-toggle aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+              '<button type="button" id="reset-stats-btn" class="btn btn-header">ล้างสถิติ</button>' +
+            '</div>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container home-main">' +
+          '<section class="summary-strip" aria-label="สรุปสถิติรวม">' +
+            '<div class="stat-card"><p class="stat-label">ชุดที่ทำแล้ว</p><p class="stat-value">' + completedSets + ' / 20 ชุด</p></div>' +
+            '<div class="stat-card"><p class="stat-label">จำนวนครั้งที่ทำรวม</p><p class="stat-value">' + totalAttempts + ' ครั้ง</p></div>' +
+            '<div class="stat-card"><p class="stat-label">ค่าเฉลี่ยคะแนนสูงสุด</p><p class="stat-value">' + avgBestPct + '</p></div>' +
+          '</section>' +
+          '<section class="controls-bar" aria-label="ตั้งค่าการทำข้อสอบ">' +
+            '<div class="switch-row">' +
+              '<div class="switch-text">' +
+                '<span id="shuffle-label" class="switch-title">สลับลำดับข้อในชุดคำถาม</span>' +
+                '<span class="switch-hint">เมื่อเปิดใช้งาน ระบบจะสุ่มลำดับคำถามทั้ง 50 ข้อทุกครั้งที่เริ่มชุดใหม่</span>' +
+              '</div>' +
+              '<button type="button" id="shuffle-toggle" class="switch-btn" role="switch" aria-checked="' + (state.data.shuffle ? 'true' : 'false') + '" aria-labelledby="shuffle-label">' +
+                '<span class="switch-thumb" aria-hidden="true"></span>' +
+              '</button>' +
+            '</div>' +
+          '</section>' +
+          '<section aria-label="รายการชุดคำศัพท์ทั้งหมด 20 ชุด">' +
+            '<h2 class="section-heading">ชุดแบบฝึกหัดทั้งหมด (ชุดที่ 1–20)</h2>' +
+            '<div class="sets-grid">' + cardsHtml.join('') + '</div>' +
+          '</section>' +
+        '</main>';
+
+      syncThemeToggleButtons();
+
+      document.getElementById('theme-toggle-btn').addEventListener('click', toggleTheme);
+      document.getElementById('reset-stats-btn').addEventListener('click', () => {
+        resetDialog.showModal();
+      });
+
+      const shuffleBtn = document.getElementById('shuffle-toggle');
+      shuffleBtn.addEventListener('click', () => {
+        state.data.shuffle = !state.data.shuffle;
+        shuffleBtn.setAttribute('aria-checked', state.data.shuffle ? 'true' : 'false');
+        saveQuizData(state.data);
+      });
+
+      const grid = appEl.querySelector('.sets-grid');
+      grid.addEventListener('click', (e) => {
+        const actionBtn = e.target.closest('button[data-action]');
+        if (actionBtn) {
+          const action = actionBtn.dataset.action;
+          if (action === 'resume-set') {
+            resumeSet();
+          } else if (action === 'start-set' || action === 'restart-set') {
+            const setId = Number(actionBtn.dataset.setId);
+            startNewSet(setId);
+          }
+          return;
+        }
+        const clickableCard = e.target.closest('.set-card.is-clickable');
+        if (clickableCard) {
+          const setId = Number(clickableCard.dataset.setCard);
+          startNewSet(setId);
+        }
+      });
+    }
+
+    function renderQuiz() {
+      const quiz = state.quiz;
+      if (!quiz) return;
+      state.screen = 'quiz';
+
+      const total = quiz.questions.length;
+      const answered = countAnswered(quiz.questions);
+      const startWord = (quiz.setId - 1) * WORDS_PER_SET + 1;
+      const endWord = quiz.setId * WORDS_PER_SET;
+      const headerLabel = quiz.mode === 'set'
+        ? 'ชุดที่ ' + quiz.setId + ' (#' + startWord + '–#' + endWord + ')'
+        : 'ทำซ้ำเฉพาะข้อที่ผิด · ชุดที่ ' + quiz.setId;
+
+      const isDark = getResolvedTheme() === 'dark';
+
+      const questionsHtml = quiz.questions.map((q, idx) => {
+        const entry = VOCAB_BY_ID.get(q.vocabId);
+        const posBadge = entry.pos
+          ? '<span class="q-pos">[' + escapeHtml(entry.pos) + ']</span>'
+          : '';
+
+        const optionsHtml = q.optionIds.map((oid, optIdx) => {
+          const optEntry = VOCAB_BY_ID.get(oid);
+          const isPressed = q.selectedIndex === optIdx;
+          return (
+            '<button type="button" class="choice-btn" data-q-index="' + idx + '" data-opt-index="' + optIdx + '" aria-pressed="' + (isPressed ? 'true' : 'false') + '">' +
+              '<span class="choice-letter" aria-hidden="true">' + OPTION_LETTERS[optIdx] + '</span>' +
+              '<span class="choice-hanzi" lang="zh-Hans">' + escapeHtml(optEntry.hanzi) + '</span>' +
+            '</button>'
+          );
+        }).join('');
+
+        return (
+          '<article class="question-card' + (q.selectedIndex !== null ? ' is-answered' : '') + '" id="q-card-' + idx + '" data-q-index="' + idx + '" tabindex="-1">' +
+            '<div class="q-header" id="q-prompt-' + idx + '">' +
+              '<span class="q-num">' + (idx + 1) + '.</span>' +
+              '<span class="q-pinyin" lang="zh-Latn">' + escapeHtml(entry.pinyin) + '</span>' +
+              posBadge +
+              '<span class="q-dash" aria-hidden="true">—</span>' +
+              '<span class="q-meaning">' + escapeHtml(entry.meaning) + '</span>' +
+            '</div>' +
+            '<p class="q-alert" id="q-alert-' + idx + '" hidden>กรุณาเลือกคำตอบสำหรับข้อนี้ก่อนส่ง</p>' +
+            '<div class="choices-grid" role="group" aria-labelledby="q-prompt-' + idx + '">' +
+              optionsHtml +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+
+      appEl.innerHTML =
+        '<header class="exam-sticky-header">' +
+          '<div class="container exam-header-inner">' +
+            '<div class="exam-row-top">' +
+              '<button type="button" id="back-home-btn" class="btn btn-secondary btn-compact">← หน้าหลัก</button>' +
+              '<div class="exam-title-wrap"><h1 id="exam-title" class="exam-title">' + escapeHtml(headerLabel) + '</h1></div>' +
+              '<button type="button" id="quiz-theme-toggle-btn" class="btn btn-secondary btn-compact" data-theme-toggle data-compact="true" aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+            '</div>' +
+            '<div class="exam-row-bottom">' +
+              '<div class="progress-wrap">' +
+                '<span id="exam-progress-text" class="progress-text">ตอบแล้ว ' + answered + ' / ' + total + ' ข้อ</span>' +
+                '<progress id="exam-progress-bar" value="' + answered + '" max="' + total + '"></progress>' +
+              '</div>' +
+              '<button type="button" id="jump-unanswered-btn" class="btn btn-secondary btn-compact">ไปข้อที่ยังไม่ตอบ</button>' +
+              '<button type="button" id="submit-exam-btn" class="btn btn-primary btn-compact">ส่งคำตอบ</button>' +
+            '</div>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container exam-main">' +
+          (quiz.mode === 'retry_wrong'
+            ? '<div class="mode-banner" role="note">โหมดทำซ้ำเฉพาะข้อที่ผิด (' + total + ' ข้อ) — คะแนนในโหมดนี้จะไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+            : '') +
+          '<div id="questions-list" class="questions-list">' + questionsHtml + '</div>' +
+          '<div class="exam-footer-submit">' +
+            '<button type="button" id="bottom-submit-btn" class="btn btn-primary">ส่งคำตอบ</button>' +
+          '</div>' +
+        '</main>';
+
+      syncThemeToggleButtons();
+
+      document.getElementById('quiz-theme-toggle-btn').addEventListener('click', toggleTheme);
+      document.getElementById('back-home-btn').addEventListener('click', exitQuizToHome);
+      document.getElementById('jump-unanswered-btn').addEventListener('click', handleJumpToUnanswered);
+      document.getElementById('submit-exam-btn').addEventListener('click', handleSubmitExam);
+      document.getElementById('bottom-submit-btn').addEventListener('click', handleSubmitExam);
+
+      const listEl = document.getElementById('questions-list');
+      listEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.choice-btn');
+        if (!btn) return;
+        const qIndex = Number(btn.dataset.qIndex);
+        const optIndex = Number(btn.dataset.optIndex);
+        selectOption(qIndex, optIndex);
+      });
+    }
+
+    function updateQuizProgressUI() {
+      if (!state.quiz) return;
+      const total = state.quiz.questions.length;
+      const answered = countAnswered(state.quiz.questions);
+      const textEl = document.getElementById('exam-progress-text');
+      const barEl = document.getElementById('exam-progress-bar');
+      if (textEl) textEl.textContent = 'ตอบแล้ว ' + answered + ' / ' + total + ' ข้อ';
+      if (barEl) {
+        barEl.max = total;
+        barEl.value = answered;
+      }
+    }
+
+    function selectOption(qIndex, optIndex) {
+      if (!state.quiz || state.isSubmitting) return;
+      const q = state.quiz.questions[qIndex];
+      if (!q) return;
+
+      q.selectedIndex = optIndex;
+      if (state.quiz.mode === 'set') {
+        state.data.inProgress = state.quiz;
+        saveQuizData(state.data);
+      }
+
+      const card = document.getElementById('q-card-' + qIndex);
+      if (card) {
+        card.classList.add('is-answered');
+        card.classList.remove('is-unanswered-alert');
+        const alertEl = document.getElementById('q-alert-' + qIndex);
+        if (alertEl) alertEl.hidden = true;
+        const group = card.querySelector('.choices-grid');
+        if (group) group.removeAttribute('aria-describedby');
+
+        const buttons = card.querySelectorAll('.choice-btn');
+        for (const b of buttons) {
+          const idx = Number(b.dataset.optIndex);
+          b.setAttribute('aria-pressed', idx === optIndex ? 'true' : 'false');
+        }
+      }
+
+      updateQuizProgressUI();
+    }
+
+    function clearUnansweredAlerts() {
+      const alerted = document.querySelectorAll('.question-card.is-unanswered-alert');
+      for (const card of alerted) {
+        card.classList.remove('is-unanswered-alert');
+        const qIndex = card.dataset.qIndex;
+        const alertEl = document.getElementById('q-alert-' + qIndex);
+        if (alertEl) alertEl.hidden = true;
+        const group = card.querySelector('.choices-grid');
+        if (group) group.removeAttribute('aria-describedby');
+      }
+    }
+
+    function focusAndScrollToQuestion(qIndex, withAlert) {
+      const card = document.getElementById('q-card-' + qIndex);
+      if (!card) return;
+      clearUnansweredAlerts();
+
+      if (withAlert) {
+        card.classList.add('is-unanswered-alert');
+        const alertEl = document.getElementById('q-alert-' + qIndex);
+        if (alertEl) alertEl.hidden = false;
+        const group = card.querySelector('.choices-grid');
+        if (group) group.setAttribute('aria-describedby', 'q-alert-' + qIndex);
+      }
+
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      card.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+      card.focus({ preventScroll: true });
+    }
+
+    function handleJumpToUnanswered() {
+      if (!state.quiz) return;
+      const firstIdx = state.quiz.questions.findIndex((q) => q.selectedIndex === null);
+      if (firstIdx === -1) {
+        const bottomBtn = document.getElementById('bottom-submit-btn');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (bottomBtn) {
+          bottomBtn.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+          bottomBtn.focus({ preventScroll: true });
+        }
+        announce('ตอบครบทุกข้อแล้ว พร้อมส่งคำตอบ');
+        return;
+      }
+      focusAndScrollToQuestion(firstIdx, false);
+      announce('ไปยังข้อที่ ' + (firstIdx + 1) + ' ที่ยังไม่ได้ตอบ');
+    }
+
+    function handleSubmitExam() {
+      if (!state.quiz || state.isSubmitting) return;
+      const questions = state.quiz.questions;
+      const firstUnanswered = questions.findIndex((q) => q.selectedIndex === null);
+
+      if (firstUnanswered !== -1) {
+        let remaining = 0;
+        for (const q of questions) {
+          if (q.selectedIndex === null) remaining++;
+        }
+        focusAndScrollToQuestion(firstUnanswered, true);
+        announce('ยังตอบไม่ครบ กรุณาทำข้อที่ ' + (firstUnanswered + 1) + ' (เหลืออีก ' + remaining + ' ข้อ)');
+        return;
+      }
+
+      state.isSubmitting = true;
+      const topSubmit = document.getElementById('submit-exam-btn');
+      const bottomSubmit = document.getElementById('bottom-submit-btn');
+      if (topSubmit) topSubmit.disabled = true;
+      if (bottomSubmit) bottomSubmit.disabled = true;
+
+      let correctCount = 0;
+      const wrongVocabIds = [];
+      for (const q of questions) {
+        if (q.selectedIndex === q.correctIndex) {
+          correctCount++;
+        } else {
+          wrongVocabIds.push(q.vocabId);
+        }
+      }
+
+      const total = questions.length;
+      const wrongCount = total - correctCount;
+      const percentage = Math.round((correctCount / total) * 100);
+      let isNewBest = false;
+
+      if (state.quiz.mode === 'set') {
+        state.data.inProgress = null;
+        const setKey = String(state.quiz.setId);
+        const prev = state.data.sets[setKey];
+        const previousBest = prev ? prev.bestScore : null;
+        isNewBest = correctCount > (previousBest ?? 0);
+        state.data.sets[setKey] = {
+          bestScore: prev ? Math.max(prev.bestScore, correctCount) : correctCount,
+          latestScore: correctCount,
+          attempts: (prev ? prev.attempts : 0) + 1
+        };
+        saveQuizData(state.data);
+      }
+
+      state.results = {
+        mode: state.quiz.mode,
+        setId: state.quiz.setId,
+        questions: questions.map((q) => ({
+          vocabId: q.vocabId,
+          optionIds: q.optionIds.slice(),
+          correctIndex: q.correctIndex,
+          selectedIndex: q.selectedIndex
+        })),
+        total,
+        correctCount,
+        wrongCount,
+        percentage,
+        isNewBest,
+        wrongVocabIds
+      };
+      state.quiz = null;
+      state.reviewFilter = 'all';
+      state.isSubmitting = false;
+      state.screen = 'results';
+      renderResults();
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      const heading = document.getElementById('results-heading');
+      if (heading) heading.focus({ preventScroll: true });
+    }
+
+    function formatChoiceDetail(entry) {
+      const posPart = entry.pos ? ' [' + escapeHtml(entry.pos) + ']' : '';
+      return (
+        '<span class="explain-hanzi" lang="zh-Hans">' + escapeHtml(entry.hanzi) + '</span> ' +
+        '(<span class="explain-pinyin" lang="zh-Latn">' + escapeHtml(entry.pinyin) + '</span>)' +
+        posPart +
+        ' — ' + escapeHtml(entry.meaning)
+      );
+    }
+
+    function renderReviewPanelHtml(res, filter) {
+      const items = [];
+      for (let i = 0; i < res.questions.length; i++) {
+        const q = res.questions[i];
+        const isCorrect = q.selectedIndex === q.correctIndex;
+        if (filter === 'wrong' && isCorrect) continue;
+        if (filter === 'correct' && !isCorrect) continue;
+        items.push({ index: i, q, isCorrect });
+      }
+
+      if (items.length === 0) {
+        const emptyText = filter === 'wrong'
+          ? 'ไม่มีข้อที่ตอบผิด — ยอดเยี่ยม!'
+          : 'ไม่มีข้อที่ตอบถูกในครั้งนี้';
+        return '<div class="empty-state">' + emptyText + '</div>';
+      }
+
+      return '<div class="questions-list">' + items.map(({ index, q, isCorrect }) => {
+        const entry = VOCAB_BY_ID.get(q.vocabId);
+        const posBadge = entry.pos
+          ? '<span class="q-pos">[' + escapeHtml(entry.pos) + ']</span>'
+          : '';
+
+        const choicesHtml = q.optionIds.map((oid, optIdx) => {
+          const optEntry = VOCAB_BY_ID.get(oid);
+          const isOptCorrect = optIdx === q.correctIndex;
+          const isOptUserWrong = !isCorrect && optIdx === q.selectedIndex;
+          let cls = 'review-choice';
+          let mark = '';
+          if (isOptCorrect) {
+            cls += ' is-correct-opt';
+            mark = '<span class="review-mark" aria-label="คำตอบที่ถูก">✓</span>';
+          } else if (isOptUserWrong) {
+            cls += ' is-wrong-opt';
+            mark = '<span class="review-mark" aria-label="คำตอบที่เลือก (ผิด)">✗</span>';
+          }
+          return (
+            '<div class="' + cls + '">' +
+              '<div class="review-choice-main">' +
+                '<span class="choice-letter" aria-hidden="true">' + OPTION_LETTERS[optIdx] + '</span>' +
+                '<span class="choice-hanzi" lang="zh-Hans">' + escapeHtml(optEntry.hanzi) + '</span>' +
+              '</div>' +
+              mark +
+            '</div>'
+          );
+        }).join('');
+
+        let explanationHtml = '';
+        if (!isCorrect) {
+          const wrongEntry = VOCAB_BY_ID.get(q.optionIds[q.selectedIndex]);
+          explanationHtml =
+            '<div class="explanation-box">' +
+              '<div class="explain-row explain-wrong"><strong>คำตอบที่เลือก:</strong> ' + formatChoiceDetail(wrongEntry) + '</div>' +
+              '<div class="explain-row explain-correct"><strong>คำตอบที่ถูก:</strong> ' + formatChoiceDetail(entry) + '</div>' +
+            '</div>';
+        }
+
+        return (
+          '<article class="review-card ' + (isCorrect ? 'is-correct-card' : 'is-wrong-card') + '">' +
+            '<div class="review-card-top">' +
+              '<span class="q-num">ข้อที่ ' + (index + 1) + '</span>' +
+              '<span class="review-status ' + (isCorrect ? 'correct' : 'wrong') + '">' + (isCorrect ? '✓ ตอบถูก' : '✗ ตอบผิด') + '</span>' +
+            '</div>' +
+            '<div class="q-header">' +
+              '<span class="q-pinyin" lang="zh-Latn">' + escapeHtml(entry.pinyin) + '</span>' +
+              posBadge +
+              '<span class="q-dash" aria-hidden="true">—</span>' +
+              '<span class="q-meaning">' + escapeHtml(entry.meaning) + '</span>' +
+            '</div>' +
+            '<div class="choices-grid">' + choicesHtml + '</div>' +
+            explanationHtml +
+          '</article>'
+        );
+      }).join('') + '</div>';
+    }
+
+    function renderResults() {
+      const res = state.results;
+      if (!res) return;
+      state.screen = 'results';
+
+      const isDark = getResolvedTheme() === 'dark';
+      const titleText = res.mode === 'set'
+        ? 'สรุปผลคะแนน · ชุดที่ ' + res.setId
+        : 'สรุปผลคะแนน · ทำซ้ำเฉพาะข้อที่ผิด (ชุดที่ ' + res.setId + ')';
+
+      const tabConfigs = [
+        { id: 'tab-all', filter: 'all', label: 'ทั้งหมด (' + res.total + ')' },
+        { id: 'tab-wrong', filter: 'wrong', label: 'เฉพาะข้อที่ผิด (' + res.wrongCount + ')' },
+        { id: 'tab-correct', filter: 'correct', label: 'เฉพาะข้อที่ถูก (' + res.correctCount + ')' }
+      ];
+
+      const tabsHtml = tabConfigs.map((t) => {
+        const selected = state.reviewFilter === t.filter;
+        return (
+          '<button type="button" role="tab" id="' + t.id + '" class="review-tab" data-filter="' + t.filter + '" aria-selected="' + (selected ? 'true' : 'false') + '" tabindex="' + (selected ? '0' : '-1') + '">' +
+            t.label +
+          '</button>'
+        );
+      }).join('');
+
+      const activeTabId = tabConfigs.find((t) => t.filter === state.reviewFilter)?.id || 'tab-all';
+
+      appEl.innerHTML =
+        '<header class="results-topbar">' +
+          '<div class="container results-topbar-inner">' +
+            '<button type="button" id="results-top-home-btn" class="btn btn-secondary btn-compact">← กลับหน้าหลัก</button>' +
+            '<button type="button" id="results-theme-toggle-btn" class="btn btn-secondary btn-compact" data-theme-toggle aria-pressed="' + (isDark ? 'true' : 'false') + '"></button>' +
+          '</div>' +
+        '</header>' +
+        '<main class="container results-main">' +
+          '<section class="score-card" aria-labelledby="results-heading">' +
+            '<div class="score-card-top">' +
+              '<h1 id="results-heading" class="score-heading" tabindex="-1">' + escapeHtml(titleText) + '</h1>' +
+              (res.mode === 'set' && res.isNewBest ? '<span class="new-best-badge">★ สถิติใหม่!</span>' : '') +
+            '</div>' +
+            (res.mode === 'retry_wrong'
+              ? '<div class="mode-banner" role="note">โหมดทำซ้ำเฉพาะข้อที่ผิด — คะแนนนี้ไม่บันทึกทับสถิติชุด 50 ข้อ</div>'
+              : '') +
+            '<div class="score-metrics">' +
+              '<span class="score-big">' + res.correctCount + ' / ' + res.total + '</span>' +
+              '<span class="score-pct">' + res.percentage + '%</span>' +
+            '</div>' +
+            '<div class="score-breakdown">' +
+              '<span class="pill pill-correct">ถูก ' + res.correctCount + ' ข้อ</span>' +
+              '<span class="pill pill-wrong">ผิด ' + res.wrongCount + ' ข้อ</span>' +
+            '</div>' +
+            '<div class="results-actions">' +
+              (res.wrongCount > 0
+                ? '<button type="button" id="retry-wrong-btn" class="btn btn-primary">ทำซ้ำเฉพาะข้อที่ผิด (' + res.wrongCount + ' ข้อ)</button>'
+                : '') +
+              '<button type="button" id="retake-set-btn" class="btn ' + (res.wrongCount > 0 ? 'btn-secondary' : 'btn-primary') + '">ทำชุดนี้ใหม่ทั้งหมด</button>' +
+              (res.setId < TOTAL_SETS
+                ? '<button type="button" id="next-set-btn" class="btn btn-secondary">ชุดถัดไป →</button>'
+                : '') +
+              '<button type="button" id="results-home-btn" class="btn btn-secondary">กลับหน้าหลัก</button>' +
+            '</div>' +
+          '</section>' +
+          '<section aria-label="เฉลยและทบทวนคำศัพท์">' +
+            '<div id="review-tablist" class="review-tablist" role="tablist" aria-label="ตัวกรองข้อสอบ">' +
+              tabsHtml +
+            '</div>' +
+            '<div id="review-tabpanel" role="tabpanel" aria-labelledby="' + activeTabId + '">' +
+              renderReviewPanelHtml(res, state.reviewFilter) +
+            '</div>' +
+          '</section>' +
+        '</main>';
+
+      syncThemeToggleButtons();
+
+      document.getElementById('results-theme-toggle-btn').addEventListener('click', toggleTheme);
+      document.getElementById('results-top-home-btn').addEventListener('click', renderHome);
+      document.getElementById('results-home-btn').addEventListener('click', renderHome);
+      document.getElementById('retake-set-btn').addEventListener('click', () => startNewSet(res.setId));
+
+      const retryBtn = document.getElementById('retry-wrong-btn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', () => startRetryWrong(res.setId, res.wrongVocabIds));
+      }
+
+      const nextSetBtn = document.getElementById('next-set-btn');
+      if (nextSetBtn) {
+        nextSetBtn.addEventListener('click', () => startNewSet(res.setId + 1));
+      }
+
+      const tablist = document.getElementById('review-tablist');
+      const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+      const tabpanel = document.getElementById('review-tabpanel');
+
+      function activateTab(tab, moveFocus) {
+        state.reviewFilter = tab.dataset.filter;
+        for (const t of tabs) {
+          const isSel = t === tab;
+          t.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          t.tabIndex = isSel ? 0 : -1;
+        }
+        tabpanel.setAttribute('aria-labelledby', tab.id);
+        tabpanel.innerHTML = renderReviewPanelHtml(res, state.reviewFilter);
+        if (moveFocus) {
+          tab.focus();
+        }
+      }
+
+      tablist.addEventListener('click', (e) => {
+        const tab = e.target.closest('[role="tab"]');
+        if (tab) activateTab(tab, false);
+      });
+
+      tablist.addEventListener('keydown', (e) => {
+        const currentIdx = tabs.indexOf(document.activeElement);
+        if (currentIdx === -1) return;
+        let nextIdx = -1;
+        if (e.key === 'ArrowRight') {
+          nextIdx = (currentIdx + 1) % tabs.length;
+        } else if (e.key === 'ArrowLeft') {
+          nextIdx = (currentIdx - 1 + tabs.length) % tabs.length;
+        } else if (e.key === 'Home') {
+          nextIdx = 0;
+        } else if (e.key === 'End') {
+          nextIdx = tabs.length - 1;
+        }
+        if (nextIdx !== -1) {
+          e.preventDefault();
+          activateTab(tabs[nextIdx], true);
+        }
+      });
+    }
+
+    resetDialog.addEventListener('close', () => {
+      const action = resetDialog.returnValue;
+      resetDialog.returnValue = '';
+      if (action === 'confirm') {
+        clearAllQuizData();
+        renderHome();
+      }
+    });
+
+    colorSchemeMedia.addEventListener('change', () => {
+      if (!document.documentElement.dataset.theme) {
+        syncThemeToggleButtons();
+      }
+    });
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === THEME_KEY) {
+        applyThemePreference(e.newValue === 'light' || e.newValue === 'dark' ? e.newValue : null);
+      } else if (e.key === STORAGE_KEY) {
+        state.data = loadQuizData();
+        if (state.screen === 'home') {
+          renderHome();
+        }
+      }
+    });
+
+    if (state.data.inProgress && state.data.inProgress.active === true && state.data.inProgress.mode === 'set') {
+      state.quiz = state.data.inProgress;
+      renderQuiz();
+    } else {
+      renderHome();
+    }
+  </script>
+</body>
+</html>
